@@ -1,0 +1,16 @@
+{
+  "doc_id": "tasks-intro_2659621f81d9",
+  "title": "Drop a task owner role \u00b6",
+  "content": "When you delete the owner role of a task, the task transfers ownership to the role that dropped the owner role. When a task transfers\nownership, it is automatically paused and new task runs aren\u2019t scheduled until the new owner resumes the task. If you drop the role while the task is running, the task run completes processing under the dropped role.",
+  "section_type": "guide",
+  "source_system": "snowflake",
+  "heading_depth": 4,
+  "chunk_position": 0.7708,
+  "url": "https://docs.snowflake.com/en/user-guide/tasks-intro",
+  "url_depth": 3,
+  "has_code_block": false,
+  "has_table": false,
+  "doc_length_tokens": 62,
+  "last_updated": null,
+  "parent_doc_id": "tasks-intro_22cdaf82db39"
+}

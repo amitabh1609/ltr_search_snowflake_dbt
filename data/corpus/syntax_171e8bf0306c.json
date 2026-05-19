@@ -1,0 +1,16 @@
+{
+  "doc_id": "syntax_171e8bf0306c",
+  "title": "Specifying resources \u200b",
+  "content": "By default, dbt run executes all of the models in the dependency graph; dbt seed creates all seeds, dbt snapshot performs every snapshot. The --select flag is used to specify a subset of nodes to execute. ```dbt run``` ```dbt seed``` ```dbt snapshot``` ```--select``` To follow POSIX standards and make things easier to understand, we recommend CLI users use quotes when passing arguments to the --select or --exclude option (including single or multiple space-delimited, or comma-delimited arguments). Not using quotes might not work reliably on all operating systems, terminals, and user interfaces. For example, dbt run --select \"my_dbt_project_name\" runs all models in your project. ```--select``` ```--exclude``` ```dbt run --select \"my_dbt_project_name\"```",
+  "section_type": "reference",
+  "source_system": "dbt",
+  "heading_depth": 2,
+  "chunk_position": 0.25,
+  "url": "https://docs.getdbt.com/reference/node-selection/syntax",
+  "url_depth": 3,
+  "has_code_block": true,
+  "has_table": false,
+  "doc_length_tokens": 109,
+  "last_updated": null,
+  "parent_doc_id": "syntax_4696531ebbff"
+}

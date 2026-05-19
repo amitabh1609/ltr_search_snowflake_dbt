@@ -1,0 +1,16 @@
+{
+  "doc_id": "tasks-intro_ff774b72098a",
+  "title": "View the task history for your account \u00b6",
+  "content": "To view task history, see either the TASK_HISTORY table function or the Tasks page on Snowsight . For information about required privileges, see Viewing task history . To view the run history for a single task: Query the TASK_HISTORY table function (in the Snowflake Information Schema ). To view details on a task graph run that is currently scheduled or is running: Query the CURRENT_TASK_GRAPHS table function (in the Snowflake Information Schema ). To view the history for task graph runs that completed successfully, failed, or were cancelled in the past 60 minutes: Query the COMPLETE_TASK_GRAPHS table function (in the Snowflake Information Schema ). Query the COMPLETE_TASK_GRAPHS view view (in Account Usage ).",
+  "section_type": "guide",
+  "source_system": "snowflake",
+  "heading_depth": 2,
+  "chunk_position": 0.4792,
+  "url": "https://docs.snowflake.com/en/user-guide/tasks-intro",
+  "url_depth": 3,
+  "has_code_block": false,
+  "has_table": false,
+  "doc_length_tokens": 113,
+  "last_updated": null,
+  "parent_doc_id": "tasks-intro_22cdaf82db39"
+}

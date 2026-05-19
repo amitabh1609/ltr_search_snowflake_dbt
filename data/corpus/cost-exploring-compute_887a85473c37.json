@@ -1,0 +1,16 @@
+{
+  "doc_id": "cost-exploring-compute_887a85473c37",
+  "title": "Feature-specific cost views \u00b6",
+  "content": "USAGE_HISTORY Warehouses Estimated usage associated with fulfilling data products to other regions by using Cross-Cloud Auto-Fulfillment.\nRefer to the SERVICE_TYPE of REPLICATION. MATERIALIZED_VIEW_REFRESH_\nHISTORY Serverless Credits consumed the refreshing of materialized views. OPENFLOW_USAGE_HISTORY Openflow Credits consumed by Openflow runtimes.\nThis view is available in the ACCOUNT_USAGE schema only. PIPE_USAGE_HISTORY Serverless Credits consumed by Snowpipe. QUERY_ACCELERATION_HISTORY Serverless Credits consumed by the query acceleration service. QUERY_ATTRIBUTION_HISTORY Warehouses Credits consumed per query for warehouse usage. REPLICATION_USAGE_HISTORY Serverless Credits consumed and number of bytes transferred during database replication. If possible, use the DATABASE_REPLICATION_USAGE_HISTORY view instead. REPLICATION_GROUP_USAGE_\nHISTORY Serverless Credits consumed and number of bytes transferred during replication for a specific replication group. SEARCH_OPTIMIZATION_HISTORY Serverless Credits consumed by the search optimization service. SERVERLESS_ALERT_HISTORY Serverless Credits consumed by serverless alerts. SERVERLESS_TASK_HISTORY Serverless Credits consumed by serverless tasks. SNOWFLAKE_INTELLIGENCE_USAGE_HISTORY Serverless Credits consumed by Snowflake Intelligence. SNOWPIPE_STREAMING_FILE_\nMIGRATION_HISTORY Serverless Credits consumed by Snowpipe Streaming compute (does not include client costs). WAREHOUSE_METERING_HISTORY Warehouses Cloud Services Hourly credit usage of each warehouse, including the cloud services cost associated with using the warehouse. Warehouses Serverless Cloud Services ARCHIVE_STORAGE_DATA_\nRETRIEVAL_USAGE_HISTORY Bytes retrieved from archive storage for storage lifecycle policies.\nSee Billing for storage lifecycle policies for more information. CATALOG_LINKED_DATABASE_\nUSAGE_HISTORY CORTEX_ANALYST_\nUSAGE_HISTORY CORTEX_FINE_TUNING_\nUSAGE_HISTORY CORTEX_FUNCTIONS_\nQUERY_USAGE_HISTORY CORTEX_FUNCTIONS_\nDOCUMENT_PROCESSING_USAGE_HISTORY CORTEX_FUNCTIONS_\nUSAGE_HISTORY CORTEX_REST_API_\nUSAGE_HISTORY CORTEX_SEARCH_DAILY_\nUSAGE_HISTORY CORTEX_SEARCH_SERVING_\nUSAGE_HISTORY DATA_QUALITY_MONITORING_\nUSAGE_HISTORY DATABASE_REPLICATION_USAGE_\nHISTORY DOCUMENT_AI_\nUSAGE_HISTORY LISTING_AUTO_FULFILLMENT_\nREFRESH_DAILY LISTING_AUTO_FULFILLMENT_\nUSAGE_HISTORY Estimated usage associated with fulfilling data products to other regions by using Cross-Cloud Auto-Fulfillment.\nRefer to the SERVICE_TYPE of REPLICATION. MATERIALIZED_VIEW_REFRESH_\nHISTORY Credits consumed by Openflow runtimes.",
+  "section_type": "guide",
+  "source_system": "snowflake",
+  "heading_depth": 3,
+  "chunk_position": 0.2444,
+  "url": "https://docs.snowflake.com/en/user-guide/cost-exploring-compute",
+  "url_depth": 3,
+  "has_code_block": false,
+  "has_table": false,
+  "doc_length_tokens": 251,
+  "last_updated": null,
+  "parent_doc_id": "cost-exploring-compute_3adfcdc7b0e3"
+}

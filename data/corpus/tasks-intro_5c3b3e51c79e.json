@@ -1,0 +1,16 @@
+{
+  "doc_id": "tasks-intro_5c3b3e51c79e",
+  "title": "(For testing only) Allow a user to impersonate another user directly \u00b6",
+  "content": ". In the following example, the user Jane grants access to the user Billy: Copy code Expand code block --Logged in as Jane or account admin GRANT ROLE janes_role to USER billy ; Show less See more Scroll to top Grant the role to another user. In the following example, the user Jane grants access to the user Billy: ```--Logged in as Jane or account admin GRANT ROLE janes_role to USER billy ;``` The other user modifies the task. In the following example, the user Billy modifies the task: Copy code Expand code block -- Logged in as billy USE ROLE janes_role ; ALTER TASK janes_task SET EXECUTE AS USER jane ; Show less See more Scroll to top The other user modifies the task. In the following example, the user Billy modifies the task: ```-- Logged in as billy USE ROLE janes_role ; ALTER TASK janes_task SET EXECUTE AS USER jane ;``` Review the logs. The SHOW GRANTS TO ROLE command would show that Jane granted the role to Billy. The QUERY_HISTORY view would then show that Billy modified the task. Future task runs would still appear as run by Jane. Copy code Expand code block USE ROLE ACCOUNTADMIN ; SHOW GRANTS TO ROLE janes_role ; QUERY_HISTORY ( ) WHERE QUERY_TEXT ILIKE '%janes_task%' ; Show less See more Scroll to top Review the logs. The SHOW GRANTS TO ROLE command would show that Jane granted the role to Billy. The QUERY_HISTORY view would then show that Billy modified the task. Future task runs would still appear as run by Jane. ```USE ROLE ACCOUNTADMIN ; SHOW GRANTS TO ROLE janes_role ; QUERY_HISTORY ( ) WHERE QUERY_TEXT ILIKE '%janes_task%' ;```",
+  "section_type": "guide",
+  "source_system": "snowflake",
+  "heading_depth": 4,
+  "chunk_position": 0.9271,
+  "url": "https://docs.snowflake.com/en/user-guide/tasks-intro",
+  "url_depth": 3,
+  "has_code_block": true,
+  "has_table": false,
+  "doc_length_tokens": 279,
+  "last_updated": null,
+  "parent_doc_id": "tasks-intro_22cdaf82db39"
+}

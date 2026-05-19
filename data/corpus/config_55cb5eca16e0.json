@@ -1,0 +1,16 @@
+{
+  "doc_id": "config_55cb5eca16e0",
+  "title": "config.meta_get \u200b",
+  "content": "This functionality is available starting in dbt Core v1.10 and in the dbt Fusion engine . Args : name : The name of the configuration variable to retrieve from meta (required) default : The default value to use if this configuration is not provided (optional) name : The name of the configuration variable to retrieve from meta (required) ```name``` ```meta``` default : The default value to use if this configuration is not provided (optional) ```default``` The config.meta_get function retrieves custom configurations stored under the meta dictionary. Unlike config.get() , this function exclusively checks config.meta and won't result in a deprecation warning. ```config.meta_get``` ```meta``` ```config.get()``` ```config.meta``` Use this function when accessing custom configurations that you've defined under meta in your model or resource configuration - it's equivalent to writing config.get('meta').get() . ```meta``` ```config.get('meta').get()``` Note that config.meta_get is not yet supported in Python models. In the meantime, Python models should continue using dbt.config.get(\"meta\").get(\"<key>\") to access custom meta configurations. dbt.config.get_meta(\"<key>\") is an alias for dbt.config.get(\"meta\").get(\"<key>\") . ```config.meta_get``` ```dbt.config.get(\"meta\").get(\"<key>\")``` ```dbt.config.get_meta(\"<key>\")``` ```dbt.config.get(\"meta\").get(\"<key>\")``` Example usage: ```{ % materialization custom_materialization , default - % } -- Retrieve a custom config from meta, returns None if not found { % - set custom_setting = config . meta_get ( 'custom_setting' ) - % } -- Retrieve with a default value { % - set custom_setting = config . meta_get ( 'custom_setting' , default = 'default_value' ) - % } . . .``` ```{ % materialization custom_materialization , default - % } -- Retrieve a custom config from meta, returns None if not found { % - set custom_setting = config . meta_get ( 'custom_setting' ) - % } -- Retrieve with a default value { % - set custom_setting = config . meta_get ( 'custom_setting' , default = 'default_value' ) - % } . . .``` Example model configuration: ```models : - name : my_model config : meta : custom_setting : \"my_value\"``` ```models : - name : my_model config : meta : custom_setting : \"my_value\"```",
+  "section_type": "reference",
+  "source_system": "dbt",
+  "heading_depth": 2,
+  "chunk_position": 0.5714,
+  "url": "https://docs.getdbt.com/reference/dbt-jinja-functions/config",
+  "url_depth": 3,
+  "has_code_block": true,
+  "has_table": false,
+  "doc_length_tokens": 326,
+  "last_updated": null,
+  "parent_doc_id": "config_b063c577c789"
+}

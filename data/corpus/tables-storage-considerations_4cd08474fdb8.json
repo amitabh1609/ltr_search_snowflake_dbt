@@ -1,0 +1,16 @@
+{
+  "doc_id": "tables-storage-considerations_4cd08474fdb8",
+  "title": "Managing costs for large, high-churn tables \u00b6",
+  "content": "In data platforms, tables are typically either fact or dimension tables, which have different usage patterns and, therefore, different storage considerations: Fact tables are typically very large in size and experience a low degree of churn (row updates or deletes). Most changes to fact tables are inserts of new data or, in some cases, deletions of\nolder data. CDP is ideal for fact tables as it provides full data protection at a very low storage cost. Dimension tables have a different update pattern. Row updates and deletions are much more common in dimension tables. When one or more rows of a table are updated or deleted, the underlying\nmicro-partitions that store this data begin the life-cycle transitions associated with CDP. For high-churn dimension tables, the resulting storage associated with Time Travel and Fail-safe data\ncan be much larger than the active table storage. Fact tables are typically very large in size and experience a low degree of churn (row updates or deletes). Most changes to fact tables are inserts of new data or, in some cases, deletions of\nolder data. CDP is ideal for fact tables as it provides full data protection at a very low storage cost. Dimension tables have a different update pattern. Row updates and deletions are much more common in dimension tables. When one or more rows of a table are updated or deleted, the underlying\nmicro-partitions that store this data begin the life-cycle transitions associated with CDP. For high-churn dimension tables, the resulting storage associated with Time Travel and Fail-safe data\ncan be much larger than the active table storage. For the vast majority of dimension tables, the CDP storage cost associated with these updates are reasonable. Dimension tables are usually small in size and even if frequently updated, the cost of\nstorage in Snowflake is inexpensive and the benefits of CDP far outweigh the costs. For some larger, high-churn dimension tables, the storage costs associated with CDP can be significant. When multiple updates are made to a table, all of the impacted micro-partitions are re-created\nand then they transition through the CDP storage life-cycle. High-churn dimension tables can be identified by calculating the ratio of FAILSAFE_BYTES divided by ACTIVE_BYTES in the TABLE_STORAGE_METRICS view. Any table with a large ratio is considered to be a high-churn table. Because storage in Snowflake is inexpensive and most high-churn tables consume a modest amount of total storage, even if",
+  "section_type": "guide",
+  "source_system": "snowflake",
+  "heading_depth": 2,
+  "chunk_position": 0.9167,
+  "url": "https://docs.snowflake.com/en/user-guide/tables-storage-considerations",
+  "url_depth": 3,
+  "has_code_block": false,
+  "has_table": false,
+  "doc_length_tokens": 401,
+  "last_updated": null,
+  "parent_doc_id": "tables-storage-considerations_b33bd928a4c4"
+}

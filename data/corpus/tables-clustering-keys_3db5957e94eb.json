@@ -1,0 +1,16 @@
+{
+  "doc_id": "tables-clustering-keys_3db5957e94eb",
+  "title": "Changing the Clustering Key for a Table \u00b6",
+  "content": ". ] )``` For example: ```-- cluster by base columns ALTER TABLE t1 CLUSTER BY ( c1 , c3 ) ; SHOW TABLES LIKE 't1' ; +-------------------------------+------+---------------+-------------+-------+---------+----------------+------+-------+----------+----------------+----------------------+ | created_on | name | database_name | schema_name | kind | comment | cluster_by | rows | bytes | owner | retention_time | automatic_clustering | |-------------------------------+------+---------------+-------------+-------+---------+----------------+------+-------+----------+----------------+----------------------| | 2019 - 06 - 20 12 : 06 : 07.517 - 0700 | T1 | TESTDB | PUBLIC | TABLE | | LINEAR ( C1 , C3 ) | 0 | 0 | SYSADMIN | 1 | ON | +-------------------------------+------+---------------+-------------+-------+---------+----------------+------+-------+----------+----------------+----------------------+ -- cluster by expressions ALTER TABLE T2 CLUSTER BY ( SUBSTRING ( C2 , 5 , 15 ) , TO_DATE ( C1 ) ) ; SHOW TABLES LIKE 't2' ; +-------------------------------+------+---------------+-------------+-------+---------+------------------------------------------------+------+-------+----------+----------------+----------------------+ | created_on | name | database_name | schema_name | kind | comment | cluster_by | rows | bytes | owner | retention_time | automatic_clustering | |-------------------------------+------+---------------+-------------+-------+---------+------------------------------------------------+------+-------+----------+----------------+----------------------| | 2019 - 06 - 20 12 : 07 : 51.307 - 0700 | T2 | TESTDB | PUBLIC | TABLE | | LINEAR ( SUBSTRING ( C2 , 5 , 15 ) , CAST ( C1 AS DATE ) ) | 0 | 0 | SYSADMIN | 1 | ON | +-------------------------------+------+---------------+-------------+-------+---------+------------------------------------------------+------+-------+----------+----------------+----------------------+ -- cluster by paths in variant columns ALTER TABLE T3 CLUSTER BY ( v : \"Data\" :name ::string , v : \"Data\" :id ::number ) ; SHOW TABLES LIKE 'T3' ; +-------------------------------+------+---------------+-------------+-------+---------+------------------------------------------------------------------------------+------+-------+----------+----------------+----------------------+ | created_on | name | database_name | schema_name | kind | comment | cluster_by | rows | bytes | owner | retention_time | automatic_clustering |",
+  "section_type": "guide",
+  "source_system": "snowflake",
+  "heading_depth": 3,
+  "chunk_position": 0.8222,
+  "url": "https://docs.snowflake.com/en/user-guide/tables-clustering-keys",
+  "url_depth": 3,
+  "has_code_block": true,
+  "has_table": false,
+  "doc_length_tokens": 261,
+  "last_updated": null,
+  "parent_doc_id": "tables-clustering-keys_2db85972795c"
+}

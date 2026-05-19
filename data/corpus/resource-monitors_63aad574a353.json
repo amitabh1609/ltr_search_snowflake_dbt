@@ -1,0 +1,16 @@
+{
+  "doc_id": "resource-monitors_63aad574a353",
+  "title": "DDL for resource monitors \u00b6",
+  "content": "Snowflake provides the following DDL commands for creating and using/managing resource monitors: CREATE RESOURCE MONITOR ALTER RESOURCE MONITOR SHOW RESOURCE MONITORS DROP RESOURCE MONITOR CREATE RESOURCE MONITOR ALTER RESOURCE MONITOR SHOW RESOURCE MONITORS DROP RESOURCE MONITOR In addition, the following DDL commands can be used to assign a resource monitor to a warehouse and determine whether a warehouse is assigned to\na monitor: CREATE WAREHOUSE or ALTER WAREHOUSE SHOW WAREHOUSES CREATE WAREHOUSE or ALTER WAREHOUSE SHOW WAREHOUSES",
+  "section_type": "guide",
+  "source_system": "snowflake",
+  "heading_depth": 2,
+  "chunk_position": 0.4545,
+  "url": "https://docs.snowflake.com/en/user-guide/resource-monitors",
+  "url_depth": 3,
+  "has_code_block": false,
+  "has_table": false,
+  "doc_length_tokens": 77,
+  "last_updated": null,
+  "parent_doc_id": "resource-monitors_b5d67d8bad28"
+}

@@ -1,0 +1,16 @@
+{
+  "doc_id": "tasks-intro_d3a573dc0f81",
+  "title": "Create a custom role to administer tasks \u00b6",
+  "content": "Create a custom role, grant it the EXECUTE TASK privilege, and then grant this custom role to any task owner role to allow altering their own\ntasks. To remove the ability for the task owner role to run the task, revoke this custom role from the task owner role. For example, create a custom role name taskadmin and grant that role the EXECUTE TASK privilege. Assign the taskadmin role to a\ntask owner role named myrole : ```taskadmin``` ```taskadmin``` ```myrole``` ```USE ROLE securityadmin ; CREATE ROLE taskadmin ;``` ```from snowflake.core.role import Role\n\nroot.session.use_role( \"securityadmin\" )\n\nroot.roles.create(Role(name= \"taskadmin\" ))``` Set the active role to ACCOUNTADMIN before granting the account-level privileges to the new role ```USE ROLE accountadmin ; GRANT EXECUTE TASK , EXECUTE MANAGED TASK ON ACCOUNT TO ROLE taskadmin ;``` ```root.session.use_role( \"accountadmin\" )\n\nroot.roles[ 'taskadmin' ].grant_privileges(\n    privileges=[ \"EXECUTE TASK\" , \"EXECUTE MANAGED TASK\" ], securable_type= \"account\" )``` Set the active role to SECURITYADMIN to show that this role can grant a role to another role ```USE ROLE securityadmin ; GRANT ROLE taskadmin TO ROLE myrole ;``` ```from snowflake.core.role import Securable\n\nroot.session.use_role( \"securityadmin\" )\n\nroot.roles[ 'myrole' ].grant_role(role_type= \"ROLE\" , role=Securable(name= 'taskadmin' ))``` For more information about how to create custom roles and role hierarchies, see Configuring access control .",
+  "section_type": "guide",
+  "source_system": "snowflake",
+  "heading_depth": 4,
+  "chunk_position": 0.75,
+  "url": "https://docs.snowflake.com/en/user-guide/tasks-intro",
+  "url_depth": 3,
+  "has_code_block": true,
+  "has_table": false,
+  "doc_length_tokens": 208,
+  "last_updated": null,
+  "parent_doc_id": "tasks-intro_22cdaf82db39"
+}

@@ -1,0 +1,16 @@
+{
+  "doc_id": "tables-clustering-keys_495ec8999a07",
+  "title": "Considerations for Choosing Clustering for a Table \u00b6",
+  "content": "or sort on, the same few column(s). If your goal is primarily to reduce overall costs, then each clustered table should have a high ratio of queries to DML operations\n(INSERT/UPDATE/DELETE). This typically means that the table is queried frequently and updated infrequently. If you want to\ncluster a table that experiences a lot of DML, then consider grouping DML statements in large, infrequent batches. Also, before choosing to cluster a table, Snowflake strongly recommends that you test a representative set of queries on\nthe table to establish some performance baselines.",
+  "section_type": "guide",
+  "source_system": "snowflake",
+  "heading_depth": 2,
+  "chunk_position": 0.3,
+  "url": "https://docs.snowflake.com/en/user-guide/tables-clustering-keys",
+  "url_depth": 3,
+  "has_code_block": false,
+  "has_table": false,
+  "doc_length_tokens": 91,
+  "last_updated": null,
+  "parent_doc_id": "tables-clustering-keys_2db85972795c"
+}

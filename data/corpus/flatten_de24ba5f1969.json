@@ -1,0 +1,16 @@
+{
+  "doc_id": "flatten_de24ba5f1969",
+  "title": "Arguments \u00b6",
+  "content": "Required: ```INPUT => expr``` The expression that will be flattened into rows. The expression must be of data type VARIANT, OBJECT, or ARRAY. Optional: ```PATH => constant_expr``` The path to the element within a VARIANT data structure that needs to be flattened. Can be a zero-length string (that is, an empty path) if the\noutermost element is to be flattened. Default: Zero-length string (empty path) ```OUTER => TRUE | FALSE``` If FALSE , any input rows that can\u2019t be expanded, either because they can\u2019t be accessed in the path or because they have zero fields or entries, are completely omitted from the output. If TRUE , exactly one row is generated for zero-row expansions (with NULL in the KEY, INDEX, and VALUE columns). If FALSE , any input rows that can\u2019t be expanded, either because they can\u2019t be accessed in the path or because they have zero fields or entries, are completely omitted from the output. ```FALSE``` If TRUE , exactly one row is generated for zero-row expansions (with NULL in the KEY, INDEX, and VALUE columns). ```TRUE``` Default: FALSE ```FALSE``` Note A zero-row expansion of an empty compound displays NULL in the THIS output column, distinguishing it from an attempt to expand a non-existing or wrong kind of compound. ```THIS``` ```RECURSIVE => TRUE | FALSE``` If FALSE , only the element referenced by PATH is expanded. If TRUE , the expansion is performed for all sub-elements recursively. If FALSE , only the element referenced by PATH is expanded. ```FALSE``` ```PATH``` If TRUE , the expansion is performed for all sub-elements recursively. ```TRUE``` Default: FALSE ```FALSE``` ```MODE => 'OBJECT' | 'ARRAY' | 'BOTH'``` Specifies whether only objects, arrays, or both should be flattened. Default: BOTH ```BOTH```",
+  "section_type": "reference",
+  "source_system": "snowflake",
+  "heading_depth": 2,
+  "chunk_position": 0.375,
+  "url": "https://docs.snowflake.com/en/sql-reference/functions/flatten",
+  "url_depth": 4,
+  "has_code_block": true,
+  "has_table": false,
+  "doc_length_tokens": 286,
+  "last_updated": null,
+  "parent_doc_id": "flatten_ca50a7997a17"
+}

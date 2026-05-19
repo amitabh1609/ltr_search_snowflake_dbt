@@ -1,0 +1,16 @@
+{
+  "doc_id": "cost-exploring-compute_ccfa3f7ae50b",
+  "title": "Compute for Snowflake Notebooks \u00b6",
+  "content": "This query retrieves runtime history for a specific notebook, including credit usage and execution timestamps. Use this data to understand how\noften and how long a notebook runs, and to identify patterns or spikes in credit consumption by hour. ```SELECT * FROM snowflake . account_usage . notebooks_container_runtime_history WHERE notebook_name = '<example_nb_name>' ;``` This query shows the total credits consumed by a specific notebook. Use this to estimate a notebook\u2019s cost and identify high-cost notebooks. ```SELECT notebook_name , SUM ( credits ) AS total_credits FROM snowflake . account_usage . notebooks_container_runtime_history WHERE notebook_name = '<example_nb_name>' GROUP BY notebook_name ;``` This query shows the total credits consumed by each notebook running on a specific compute pool. Use this to break down compute usage by\nnotebook, which can help identify which notebooks contribute most to the compute pool\u2019s overall cost. ```SELECT notebook_name , SUM ( credits ) AS total_credits FROM snowflake . account_usage . notebooks_container_runtime_history WHERE compute_pool_name = '<example_cp_name>' GROUP BY notebook_name ;``` This query returns a list of users who have executed a specific notebook. Use this to understand usage patterns, or identify collaborators\nand consumers of shared notebooks. ```SELECT DISTINCT user_name FROM snowflake . account_usage . notebooks_container_runtime_history WHERE notebook_name = '<example_nb_name>' ;``` Was this page helpful? On this page Viewing credit usage Querying data for compute cost Viewing credit usage Querying data for compute cost Related content Understanding compute cost Exploring overall cost Attributing cost Understanding compute cost Exploring overall cost Attributing cost",
+  "section_type": "guide",
+  "source_system": "snowflake",
+  "heading_depth": 4,
+  "chunk_position": 0.9667,
+  "url": "https://docs.snowflake.com/en/user-guide/cost-exploring-compute",
+  "url_depth": 3,
+  "has_code_block": true,
+  "has_table": false,
+  "doc_length_tokens": 241,
+  "last_updated": null,
+  "parent_doc_id": "cost-exploring-compute_3adfcdc7b0e3"
+}

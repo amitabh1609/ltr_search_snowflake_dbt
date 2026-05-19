@@ -1,0 +1,16 @@
+{
+  "doc_id": "dbt-commands_6748ca1f6fbf",
+  "title": "Available commands \u200b",
+  "content": ". N/A dbt CLI Requires dbt v1.5 or higher list Lists resources defined in a dbt project \u2705 All tools All supported versions parse Parses a project and writes detailed timing info \u2705 All tools All supported versions reattach Reattaches to the most recent invocation to retrieve logs and artifacts. N/A dbt CLI Requires dbt v1.6 or higher retry Retry the last run dbt command from the point of failure \u2705 All tools Requires dbt v1.6 or higher run Runs the models in a project \u274c All tools All supported versions run-operation Invokes a macro, including running arbitrary maintenance SQL against the database \u274c All tools All supported versions seed Loads CSV files into the database \u274c All tools All supported versions show Previews table rows post-transformation \u2705 All tools All supported versions snapshot Executes \"snapshot\" jobs defined in a project \u274c All tools All supported versions source Provides tools for working with source data (including validating that sources are \"fresh\") \u2705 All tools All supported versions test Executes tests defined in a project \u2705 All tools All supported versions Fusion flag --warn-error not yet supported ```--write-catalog``` ```dbt``` ```--warn-error``` Loading table... Note, use the --version flag to display the installed dbt Core or dbt CLI version. (Not applicable for the Studio IDE ). Available on all supported versions . Was this page helpful? Yes No Privacy policy Create a GitHub issue This site is protected by reCAPTCHA and the Google Privacy Policy and Terms of Service apply. ```--version```",
+  "section_type": "reference",
+  "source_system": "dbt",
+  "heading_depth": 2,
+  "chunk_position": 0.7,
+  "url": "https://docs.getdbt.com/reference/dbt-commands",
+  "url_depth": 2,
+  "has_code_block": true,
+  "has_table": false,
+  "doc_length_tokens": 248,
+  "last_updated": null,
+  "parent_doc_id": "dbt-commands_c76f9825c60e"
+}

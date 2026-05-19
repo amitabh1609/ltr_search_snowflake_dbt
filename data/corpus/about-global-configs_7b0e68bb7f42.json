@@ -1,0 +1,16 @@
+{
+  "doc_id": "about-global-configs_7b0e68bb7f42",
+  "title": "Available flags \u200b",
+  "content": "Because the values of flags can differ across invocations, we strongly advise against using flags as an input to configurations or dependencies ( ref + source ) that dbt resolves during parsing . ```flags``` ```flags``` ```ref``` ```source```",
+  "section_type": "reference",
+  "source_system": "dbt",
+  "heading_depth": 2,
+  "chunk_position": 0.5714,
+  "url": "https://docs.getdbt.com/reference/global-configs/about-global-configs",
+  "url_depth": 3,
+  "has_code_block": true,
+  "has_table": false,
+  "doc_length_tokens": 37,
+  "last_updated": null,
+  "parent_doc_id": "about-global-configs_4bd14ce9ede5"
+}

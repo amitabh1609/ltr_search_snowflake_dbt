@@ -1,0 +1,16 @@
+{
+  "doc_id": "tables-clustering-micropartiti_c850fe72c62a",
+  "title": "Query Pruning \u00b6",
+  "content": "The micro-partition metadata maintained by Snowflake enables precise pruning of columns in micro-partitions at query run-time, including columns containing semi-structured data. In other words, a query that\nspecifies a filter predicate on a range of values that accesses 10% of the values in the range should ideally only scan 10% of the micro-partitions. For example, assume a large table contains one year of historical data with date and hour columns. Assuming uniform distribution of the data, a query targeting a particular hour would ideally scan 1/8760th\nof the micro-partitions in the table and then only scan the portion of the micro-partitions that contain the data for the hour column; Snowflake uses columnar scanning of partitions so that\nan entire partition is not scanned if a query only filters by one column. In other words, the closer the ratio of scanned micro-partitions and columnar data is to the ratio of actual data selected, the more efficient is the pruning performed on the table. For time-series data, this level of pruning enables potentially sub-second response times for queries within ranges (i.e. \u201cslices\u201d) as fine-grained as one hour or even less. Not all predicate expressions can be used to prune. For example, Snowflake does not prune micro-partitions based on a predicate with a subquery, even if the subquery results in a constant.",
+  "section_type": "guide",
+  "source_system": "snowflake",
+  "heading_depth": 3,
+  "chunk_position": 0.5,
+  "url": "https://docs.snowflake.com/en/user-guide/tables-clustering-micropartitions",
+  "url_depth": 3,
+  "has_code_block": false,
+  "has_table": false,
+  "doc_length_tokens": 219,
+  "last_updated": null,
+  "parent_doc_id": "tables-clustering-micropartiti_696a94c923b9"
+}

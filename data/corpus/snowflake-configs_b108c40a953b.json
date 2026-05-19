@@ -1,0 +1,16 @@
+{
+  "doc_id": "snowflake-configs_b108c40a953b",
+  "title": "Query tags \u200b",
+  "content": "Query tags are a Snowflake\nparameter that can be quite useful later on when searching in the QUERY_HISTORY view . dbt supports setting a default query tag for the duration of its Snowflake connections in your profile . You can set more precise values (and override the default) for subsets of models by setting",
+  "section_type": "reference",
+  "source_system": "dbt",
+  "heading_depth": 2,
+  "chunk_position": 0.5484,
+  "url": "https://docs.getdbt.com/reference/resource-configs/snowflake-configs",
+  "url_depth": 3,
+  "has_code_block": false,
+  "has_table": false,
+  "doc_length_tokens": 54,
+  "last_updated": null,
+  "parent_doc_id": "snowflake-configs_630692246a83"
+}

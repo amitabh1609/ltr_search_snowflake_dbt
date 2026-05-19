@@ -1,0 +1,16 @@
+{
+  "doc_id": "snapshot-configs_b5f95e0477f8",
+  "title": "Snapshot configuration migration \u200b",
+  "content": "The latest snapshot configurations introduced in dbt Core v1.9 (such as snapshot_meta_column_names , dbt_valid_to_current , and hard_deletes ) are best suited for new snapshots, but you can also adopt them in existing snapshots by migrating your table schema and configs carefully to avoid any inconsistencies in your snapshots. ```snapshot_meta_column_names``` ```dbt_valid_to_current``` ```hard_deletes``` Here's how you can do it: In your data platform, create a backup snapshot table. You can copy it to a new table: create table my_snapshot_table_backup as select * from my_snapshot_table ; This allows you to restore your snapshot if anything goes wrong during migration. If you want to use the new configs, add required columns to your existing snapshot table using alter statements as needed. Here's an example of what to add if you're going to use dbt_valid_to_current and snapshot_meta_column_names : alter table my_snapshot_table add column dbt_valid_from timestamp , add column dbt_valid_to timestamp ; Then update your snapshot config: snapshots : - name : orders_snapshot relation : source('something' , 'orders') config : strategy : timestamp updated_at : updated_at unique_key : id dbt_valid_to_current : \"to_date('9999-12-31')\" snapshot_meta_column_names : dbt_valid_from : start_date dbt_valid_to : end_date Test each change before adopting multiple new configs by running dbt snapshot in development or staging. Confirm if the snapshot run completes without errors, the new columns are created, and historical logic behaves as you\u2019d expect. The table should look like this: id start_date end_date updated_at 1 2024-10-01 09:00:00 2024-10-03 08:00:00 2024-10-01 09:00:00 2 2024-10-03 08:00:00 9999-12-31 00:00:00 2024-10-03 08:00:00 3 2024-10-02 11:15:00 9999-12-31 00:00:00 2024-10-02 11:15:00 Loading table... In your data platform, create a backup snapshot table. You can copy it to a new table: create table my_snapshot_table_backup as select * from my_snapshot_table ; This allows you to restore your snapshot if anything goes wrong during migration. In your data platform, create a backup snapshot table. You can copy it to a new table: ```create table my_snapshot_table_backup as select * from my_snapshot_table ;``` ```create table my_snapshot_table_backup as select * from my_snapshot_table ;``` This allows you to restore your snapshot if anything goes wrong during migration. If you want to use the new configs, add required columns to your existing snapshot table using alter statements as needed",
+  "section_type": "reference",
+  "source_system": "dbt",
+  "heading_depth": 3,
+  "chunk_position": 0.3333,
+  "url": "https://docs.getdbt.com/reference/snapshot-configs",
+  "url_depth": 2,
+  "has_code_block": true,
+  "has_table": false,
+  "doc_length_tokens": 361,
+  "last_updated": null,
+  "parent_doc_id": "snapshot-configs_c6946ebce9c5"
+}

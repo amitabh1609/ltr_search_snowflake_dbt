@@ -1,0 +1,16 @@
+{
+  "doc_id": "resource-monitors_2b8bf1d2b0ac",
+  "title": "Enabling receipt of notifications \u00b6",
+  "content": "the ACCOUNTADMIN role in the following cases: If there is a resource monitor assigned to the account and the account administrator has the OWNERSHIP privilege\non the account monitor. If there are warehouse monitors in the account. All account administrators can receive notifications for warehouse monitors. If you haven\u2019t verified your email address, the Notifications option isn\u2019t available until you verify your email. In Notifications , the Enable notifications from resource monitors option is only available to users with\nthe ACCOUNTADMIN role in the following cases: If there is a resource monitor assigned to the account and the account administrator has the OWNERSHIP privilege\non the account monitor. If there are warehouse monitors in the account. All account administrators can receive notifications for warehouse monitors. If there is a resource monitor assigned to the account and the account administrator has the OWNERSHIP privilege\non the account monitor. If there are warehouse monitors in the account. All account administrators can receive notifications for warehouse monitors. If there is a resource monitor assigned to the account and the account administrator has the OWNERSHIP privilege\non the account monitor. If there are warehouse monitors in the account. All account administrators can receive notifications for warehouse monitors.",
+  "section_type": "guide",
+  "source_system": "snowflake",
+  "heading_depth": 2,
+  "chunk_position": 0.5682,
+  "url": "https://docs.snowflake.com/en/user-guide/resource-monitors",
+  "url_depth": 3,
+  "has_code_block": false,
+  "has_table": false,
+  "doc_length_tokens": 203,
+  "last_updated": null,
+  "parent_doc_id": "resource-monitors_b5d67d8bad28"
+}

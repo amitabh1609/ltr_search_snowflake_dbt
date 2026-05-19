@@ -1,0 +1,16 @@
+{
+  "doc_id": "tasks-intro_d011595656db",
+  "title": "Automatically suspend tasks after failed runs \u00b6",
+  "content": "Optionally suspend tasks automatically after a specified number of consecutive runs that either fail or time out.\nThis feature can reduce costs by suspending tasks that consume Snowflake credits but fail to run to completion. Set the SUSPEND_TASK_AFTER_NUM_FAILURES = num parameter on a task. When the parameter\nis set to a value greater than 0 , tasks are automatically suspended after the specified number of consecutive task runs either fail or time out. ```SUSPEND_TASK_AFTER_NUM_FAILURES = num``` ```0``` The parameter can be set when creating a task using CREATE TASK or later using ALTER TASK . You can also change this value in Snowsight. The SUSPEND_TASK_AFTER_NUM_FAILURES parameter can also be set at the account, database, or schema level.\nThe setting applies to all tasks contained in the modified object.\nNote that explicitly setting the parameter at a lower level overrides the parameter value set at a higher level.",
+  "section_type": "guide",
+  "source_system": "snowflake",
+  "heading_depth": 3,
+  "chunk_position": 0.3542,
+  "url": "https://docs.snowflake.com/en/user-guide/tasks-intro",
+  "url_depth": 3,
+  "has_code_block": true,
+  "has_table": false,
+  "doc_length_tokens": 147,
+  "last_updated": null,
+  "parent_doc_id": "tasks-intro_22cdaf82db39"
+}

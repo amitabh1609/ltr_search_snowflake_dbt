@@ -1,0 +1,16 @@
+{
+  "doc_id": "parse_json_e1f5174ffcb4",
+  "title": "Usage notes \u00b6",
+  "content": "key-value pairs. TO_JSON and PARSE_JSON are (almost) converse or reciprocal functions. The PARSE_JSON function takes a string as input and returns a JSON-compatible VARIANT . The TO_JSON function takes a JSON-compatible VARIANT and returns a string. The following is (conceptually) true if X is a string containing valid JSON: X = TO_JSON(PARSE_JSON(X)); For example, the following is (conceptually) true: '{\"pi\":3.14,\"e\":2.71}' = TO_JSON(PARSE_JSON('{\"pi\":3.14,\"e\":2.71}')) However, the functions are not perfectly reciprocal because: Empty strings, and strings with only whitespace, are not handled reciprocally. For example, the return value of PARSE_JSON('') is NULL, but the return value of TO_JSON(NULL) is NULL, not the reciprocal '' . The order of the key-value pairs in the string produced by TO_JSON is not predictable. The string produced by TO_JSON can have less whitespace than the string passed to PARSE_JSON. For example, the following are equivalent JSON, but not equivalent strings: {\"pi\": 3.14, \"e\": 2.71} {\"e\":2.71,\"pi\":3.14} TO_JSON and PARSE_JSON are (almost) converse or reciprocal functions. The PARSE_JSON function takes a string as input and returns a JSON-compatible VARIANT . The TO_JSON function takes a JSON-compatible VARIANT and returns a string. The following is (conceptually) true if X is a string containing valid JSON: X = TO_JSON(PARSE_JSON(X)); For example, the following is (conceptually) true: '{\"pi\":3.14,\"e\":2.71}' = TO_JSON(PARSE_JSON('{\"pi\":3.14,\"e\":2.71}')) However, the functions are not perfectly reciprocal because: Empty strings, and strings with only whitespace, are not handled reciprocally. For example, the return value of PARSE_JSON('') is NULL, but the return value of TO_JSON(NULL) is NULL, not the reciprocal '' . The order of the key-value pairs in the string produced by TO_JSON is not predictable. The string produced by TO_JSON can have less whitespace than the string passed to PARSE_JSON. For example, the following are equivalent JSON, but not equivalent strings: {\"pi\": 3.14, \"e\": 2.71} {\"e\":2.71,\"pi\":3.14} TO_JSON and PARSE_JSON are (almost) converse or reciprocal functions. The PARSE_JSON function takes a string as input and returns a JSON-compatible VARIANT . The TO_JSON function takes a JSON-compatible VARIANT and returns a string. The PARSE_JSON function takes a string as input and returns a JSON-compatible VARIANT . The TO_JSON function takes a JSON-compatible VARIANT and returns a string",
+  "section_type": "reference",
+  "source_system": "snowflake",
+  "heading_depth": 2,
+  "chunk_position": 0.4103,
+  "url": "https://docs.snowflake.com/en/sql-reference/functions/parse_json",
+  "url_depth": 4,
+  "has_code_block": false,
+  "has_table": false,
+  "doc_length_tokens": 355,
+  "last_updated": null,
+  "parent_doc_id": "parse_json_33118f2e3a22"
+}

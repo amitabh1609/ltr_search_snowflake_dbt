@@ -1,0 +1,16 @@
+{
+  "doc_id": "materializations_9f6812dcbb8a",
+  "title": "Python materializations \u200b",
+  "content": "Python models support two materializations: table incremental table ```table``` incremental ```incremental``` Incremental Python models support all the same incremental strategies as their SQL counterparts. The specific strategies supported depend on your adapter. Python models can't be materialized as view or ephemeral . Python isn't supported for non-model resource types (like tests and snapshots). ```view``` ```ephemeral``` For incremental models, like SQL models, you will need to filter incoming tables to only new rows of data: Snowpark PySpark Snowpark PySpark PySpark ```import snowflake . snowpark . functions as F def model ( dbt , session ) : dbt . config ( materialized = \"incremental\" ) df = dbt . ref ( \"upstream_table\" ) if dbt . is_incremental : # only new rows compared to max in current table max_from_this = f\"select max(updated_at) from { dbt . this } \" df = df . filter ( df . updated_at >= session . sql ( max_from_this ) . collect ( ) [ 0 ] [ 0 ] ) # or only rows from the past 3 days df = df . filter ( df . updated_at >= F . dateadd ( \"day\" , F . lit ( - 3 ) , F . current_timestamp ( ) ) ) . . . return df``` ```import snowflake . snowpark . functions as F def model ( dbt , session ) : dbt . config ( materialized = \"incremental\" ) df = dbt . ref ( \"upstream_table\" ) if dbt . is_incremental : # only new rows compared to max in current table max_from_this = f\"select max(updated_at) from { dbt . this } \" df = df . filter ( df . updated_at >= session . sql ( max_from_this ) . collect ( ) [ 0 ] [ 0 ] ) # or only rows from the past 3 days df = df . filter ( df . updated_at >= F . dateadd ( \"day\" , F . lit ( - 3 ) , F . current_timestamp ( ) ) ) . . . return df``` ```import pyspark . sql . functions as F def model ( dbt , session ) : dbt . config ( materialized = \"incremental\" ) df = dbt . ref ( \"upstream_table\" ) if dbt . is_incremental : # only new rows compared to max in current table max_from_this = f\"select max(updated_at) from { dbt . this } \" df = df . filter ( df . updated_at >= session . sql ( max_from_this ) . collect ( ) [ 0 ] [ 0 ] ) # or only rows from the past 3 days df = df . filter ( df . updated_at >= F . date_add ( F . current_timestamp ( ) , F . lit ( - 3 ) ) ) . . . return df``` ```import pyspark . sql . functions as F def model ( dbt , session ) : dbt . config ( materialized = \"incremental\" ) df = dbt . ref ( \"upstream_table\" ) if dbt . is_incremental : # only new rows compared to max in current table max_from_this = f\"select max(updated_at) from { dbt . this } \" df = df . filter ( df",
+  "section_type": "guide",
+  "source_system": "dbt",
+  "heading_depth": 2,
+  "chunk_position": 0.8333,
+  "url": "https://docs.getdbt.com/docs/build/materializations",
+  "url_depth": 3,
+  "has_code_block": true,
+  "has_table": false,
+  "doc_length_tokens": 532,
+  "last_updated": null,
+  "parent_doc_id": "materializations_303aab121b77"
+}

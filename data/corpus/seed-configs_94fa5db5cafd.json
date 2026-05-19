@@ -1,0 +1,16 @@
+{
+  "doc_id": "seed-configs_94fa5db5cafd",
+  "title": "Example seed configuration \u200b",
+  "content": "The following is a valid seed configuration for a project with: name: jaffle_shop A seed file at seeds/country_codes.csv , and A seed file at seeds/marketing/utm_parameters.csv name: jaffle_shop ```name: jaffle_shop``` A seed file at seeds/country_codes.csv , and ```seeds/country_codes.csv``` A seed file at seeds/marketing/utm_parameters.csv ```seeds/marketing/utm_parameters.csv``` ```name : jaffle_shop ... seeds : jaffle_shop : +enabled : true +schema : seed_data # This configures seeds/country_codes.csv country_codes : # Override column types +column_types : country_code : varchar(2) country_name : varchar(32) marketing : +schema : marketing # this will take precedence``` ```name : jaffle_shop ... seeds : jaffle_shop : +enabled : true +schema : seed_data # This configures seeds/country_codes.csv country_codes : # Override column types +column_types : country_code : varchar(2) country_name : varchar(32) marketing : +schema : marketing # this will take precedence```",
+  "section_type": "reference",
+  "source_system": "dbt",
+  "heading_depth": 2,
+  "chunk_position": 0.7778,
+  "url": "https://docs.getdbt.com/reference/seed-configs",
+  "url_depth": 2,
+  "has_code_block": true,
+  "has_table": false,
+  "doc_length_tokens": 127,
+  "last_updated": null,
+  "parent_doc_id": "seed-configs_6f80eb016df7"
+}

@@ -1,0 +1,16 @@
+{
+  "doc_id": "resource-monitors_c93ef29102d9",
+  "title": "Actions \u00b6",
+  "content": "Also referred to as triggers , each action specifies a threshold, as a percentage of the credit quota for the resource monitor, and the\naction to perform when the threshold is reached within the specified interval. Note that actions support thresholds greater than 100 . ```100``` Resource monitors support the following actions: Send a notification and suspend all assigned warehouses after all statements being executed by the warehouse(s) have completed. Send a notification and suspend all assigned warehouses immediately, which cancels any statements being executed by the warehouses\nat the time. Perform no action on warehouses, but send a notification. Notifications are sent to all account administrators with notifications enabled. Email notifications for resource monitors that monitor\nwarehouses are also sent to any non-administrator user that is enabled to receive those notifications. Note Non-administrator users can only receive email notifications for warehouse monitors. Each resource monitor can have the following actions: One Suspend action. One Suspend Immediate action. Up to five Notify actions. One Suspend action. One Suspend Immediate action. Up to five Notify actions. Note A resource monitor must have at least one action defined; if no actions have been defined, nothing happens when the used credits reach\nthe threshold.",
+  "section_type": "guide",
+  "source_system": "snowflake",
+  "heading_depth": 3,
+  "chunk_position": 0.2727,
+  "url": "https://docs.snowflake.com/en/user-guide/resource-monitors",
+  "url_depth": 3,
+  "has_code_block": true,
+  "has_table": false,
+  "doc_length_tokens": 201,
+  "last_updated": null,
+  "parent_doc_id": "resource-monitors_b5d67d8bad28"
+}

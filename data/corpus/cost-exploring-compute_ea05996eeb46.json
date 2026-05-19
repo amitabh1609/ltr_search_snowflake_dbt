@@ -1,0 +1,16 @@
+{
+  "doc_id": "cost-exploring-compute_ea05996eeb46",
+  "title": "Compute for serverless tasks \u00b6",
+  "content": "This query lists the current credit usage for all serverless tasks: ```SELECT start_time , end_time , task_id , task_name , credits_used , schema_id , schema_name , database_id , database_name FROM snowflake . account_usage . serverless_task_history ORDER BY start_time , task_id ;```",
+  "section_type": "guide",
+  "source_system": "snowflake",
+  "heading_depth": 4,
+  "chunk_position": 0.5667,
+  "url": "https://docs.snowflake.com/en/user-guide/cost-exploring-compute",
+  "url_depth": 3,
+  "has_code_block": true,
+  "has_table": false,
+  "doc_length_tokens": 41,
+  "last_updated": null,
+  "parent_doc_id": "cost-exploring-compute_3adfcdc7b0e3"
+}

@@ -1,0 +1,16 @@
+{
+  "doc_id": "project-variables_903943a4e62c",
+  "title": "Project variables",
+  "content": "dbt provides a mechanism called variables to provide data to models for compilation. Variables allow you to define configurable values for your project instead of hardcoding them in SQL. You might use variables to configure timezones , set reporting date ranges, avoid hardcoding table names , or otherwise control how models are compiled. To use a variable in a model, hook, or macro, use the {{ var('...') }} function. The var() function retrieves the value defined in your project or passed using --vars . For more information, see About var function . ```{{ var('...') }}``` ```var()``` ```--vars``` Note, refer to YAML tips for more YAML information.",
+  "section_type": "guide",
+  "source_system": "dbt",
+  "heading_depth": 1,
+  "chunk_position": 0.1667,
+  "url": "https://docs.getdbt.com/docs/build/project-variables",
+  "url_depth": 3,
+  "has_code_block": true,
+  "has_table": false,
+  "doc_length_tokens": 106,
+  "last_updated": null,
+  "parent_doc_id": "project-variables_d55deb1753b9"
+}

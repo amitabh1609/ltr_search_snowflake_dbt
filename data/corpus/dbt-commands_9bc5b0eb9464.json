@@ -1,0 +1,16 @@
+{
+  "doc_id": "dbt-commands_9bc5b0eb9464",
+  "title": "Available commands \u200b",
+  "content": "The following sections outline the commands supported by dbt and their relevant flags. They are available in all tools and all supported versions unless noted otherwise. You can run these commands in your specific tool by prefixing them with dbt \u2014 for example, to run the test command, type dbt test . ```dbt``` ```test``` ```dbt test``` For information about selecting models on the command line, refer to Model selection syntax . Commands with a ('\u274c') indicate write commands, commands with a ('\u2705') indicate read commands, and commands with a (N/A) indicate it's not relevant to the parallelization of dbt commands. Some commands are not yet supported in the dbt Fusion engine or have limited functionality. See the Fusion supported features page for details. Command Description Parallel execution Caveats build Builds and tests all selected resources (models, seeds, tests, and more) \u274c All tools All supported versions cancel Cancels the most recent invocation. N/A dbt CLI Requires dbt v1.6 or higher clean Deletes artifacts present in the dbt project \u2705 All tools All supported versions clone Clones selected models from the specified state \u274c All tools Requires dbt v1.6 or higher compile Compiles (but does not run) the models in a project \u2705 All tools All supported versions debug Debugs dbt connections and projects \u2705 All tools All supported versions deps Downloads dependencies for a project \u2705 All tools All supported versions docs Generates documentation for a project \u2705 All tools All supported versions Fusion uses --write-catalog flag instead environment Enables you to interact with your dbt platform environment. N/A dbt CLI Requires dbt v1.5 or higher help Displays help information for any command N/A dbt Core , dbt CLI All supported versions init Initializes a new dbt project \u2705 Fusion dbt Core All supported versions invocation Enables users to debug long-running sessions by interacting with active invocations. N/A dbt CLI Requires dbt v1.5 or higher list Lists resources defined in a dbt project \u2705 All tools All supported versions parse Parses a project and writes detailed timing info \u2705 All tools All supported versions reattach Reattaches to the most recent invocation to retrieve logs and artifacts",
+  "section_type": "reference",
+  "source_system": "dbt",
+  "heading_depth": 2,
+  "chunk_position": 0.6,
+  "url": "https://docs.getdbt.com/reference/dbt-commands",
+  "url_depth": 2,
+  "has_code_block": true,
+  "has_table": false,
+  "doc_length_tokens": 356,
+  "last_updated": null,
+  "parent_doc_id": "dbt-commands_c76f9825c60e"
+}

@@ -1,0 +1,16 @@
+{
+  "doc_id": "seeds_34faf62558ba",
+  "title": "Related reference docs \u200b",
+  "content": "Seed configurations Seed properties seed command Seed configurations Seed properties seed command ```seed```",
+  "section_type": "guide",
+  "source_system": "dbt",
+  "heading_depth": 2,
+  "chunk_position": 0.1111,
+  "url": "https://docs.getdbt.com/docs/build/seeds",
+  "url_depth": 3,
+  "has_code_block": true,
+  "has_table": false,
+  "doc_length_tokens": 13,
+  "last_updated": null,
+  "parent_doc_id": "seeds_40653c6bab9c"
+}

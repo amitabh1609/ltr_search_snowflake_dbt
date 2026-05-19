@@ -1,0 +1,16 @@
+{
+  "doc_id": "warehouses-considerations_86cd0179585e",
+  "title": "Selecting an initial warehouse size \u00b6",
+  "content": "The initial size you select for a warehouse depends on the task the warehouse is performing and the workload it processes. For example: For data loading, the warehouse size should match the number of files being loaded and the amount of data in each file. For more information,\nsee Planning a data load . For queries in small-scale testing environments, smaller warehouses sizes (X-Small, Small, Medium) may be sufficient. For queries in large-scale production environments, larger warehouse sizes (Large, X-Large, 2X-Large, etc.) may be more cost effective. For data loading, the warehouse size should match the number of files being loaded and the amount of data in each file. For more information,\nsee Planning a data load . For queries in small-scale testing environments, smaller warehouses sizes (X-Small, Small, Medium) may be sufficient. For queries in large-scale production environments, larger warehouse sizes (Large, X-Large, 2X-Large, etc.) may be more cost effective. However, note that per-second credit billing and auto-suspend give you the flexibility to start with larger sizes and then adjust the size\nto match your workloads. You can decrease the size of a warehouse at any time. Also, larger is not necessarily faster for smaller, more basic queries. Small/simple queries typically do not need an X-Large (or larger)\nwarehouse because they do not necessarily benefit from the additional resources, regardless of the number of queries being processed\nconcurrently. In general, you should try to match the size of the warehouse to the expected size and complexity of the queries to be\nprocessed by the warehouse. Tip Experiment by running the same queries against warehouses of multiple sizes (for example, X-Large, Large, Medium). The queries you experiment\nwith should be of a size and complexity that you know will typically complete within 5 to 10 minutes (or less).",
+  "section_type": "guide",
+  "source_system": "snowflake",
+  "heading_depth": 3,
+  "chunk_position": 0.4286,
+  "url": "https://docs.snowflake.com/en/user-guide/warehouses-considerations",
+  "url_depth": 3,
+  "has_code_block": false,
+  "has_table": false,
+  "doc_length_tokens": 298,
+  "last_updated": null,
+  "parent_doc_id": "warehouses-considerations_4be2ed55638b"
+}

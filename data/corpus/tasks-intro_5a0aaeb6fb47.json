@@ -1,0 +1,16 @@
+{
+  "doc_id": "tasks-intro_5a0aaeb6fb47",
+  "title": "Target completion interval \u00b6",
+  "content": "You can set an earlier target for a serverless task to complete.\nA target completion interval is required for serverless triggered tasks . When set, Snowflake estimates and scales resources to complete within the target completion interval.\nWhen a task is already at its maximum warehouse size and is running too long, the target completion interval is ignored. In the following example, a task runs every day at midnight, with a target of completing by 2 a.m.\nThe start time and time zone are defined by USING CRON .\nIf the task gets to the largest warehouse size, it may run as long as three hours before finally triggering a timeout. ```CREATE TASK SCHEDULED_T3 SCHEDULE = 'USING CRON 0 * * * * America/Los_Angeles' TARGET_COMPLETION_INTERVAL = '120 MINUTE' SERVERLESS_TASK_MAX_STATEMENT_SIZE = 'LARGE' USER_TASK_TIMEOUT_MS = 10800000 -- (3 hours) SUSPEND_TASK_AFTER_NUM_FAILURES = 3 AS SELECT 1 ;``` ```from datetime import timedelta from snowflake.core.task import Cron, Task\n\ntasks = root.databases[ \"TEST_DB\" ].schemas[ \"TEST_SCHEMA\" ].tasks\n\ntask = tasks.create(\n    Task(\n        name= \"SCHEDULED_T3\" ,\n        definition= \"SELECT 1\" ,\n        schedule=Cron( \"0 * * * *\" , \"America/Los_Angeles\" ),\n        target_completion_interval=timedelta(minutes= 120 ),\n        serverless_task_max_statement_size= \"LARGE\" ,\n        user_task_timeout_ms= 10800000 , # (3 hours) suspend_task_after_num_failures= 3 ,\n    ),\n)```",
+  "section_type": "guide",
+  "source_system": "snowflake",
+  "heading_depth": 4,
+  "chunk_position": 0.1667,
+  "url": "https://docs.snowflake.com/en/user-guide/tasks-intro",
+  "url_depth": 3,
+  "has_code_block": true,
+  "has_table": false,
+  "doc_length_tokens": 197,
+  "last_updated": null,
+  "parent_doc_id": "tasks-intro_22cdaf82db39"
+}

@@ -1,0 +1,16 @@
+{
+  "doc_id": "snowflake-configs_fe7a7c91b961",
+  "title": "Configuring virtual warehouses \u200b",
+  "content": "The default warehouse that dbt uses can be configured in your Profile for Snowflake connections. To override the warehouse that is used for specific models (or groups of models), use the snowflake_warehouse model configuration. This configuration can be used to specify a larger warehouse for certain models in order to control Snowflake costs and project build times. ```snowflake_warehouse``` Tests also supports the snowflake_warehouse configuration. This can be useful when you want to you run tests on a different Snowflake virtual warehouse than the one used to build models, for example, using a smaller warehouse for lightweight data tests while models run on a larger warehouse. ```snowflake_warehouse``` Project file Property file SQL file config Project file Property file SQL file config Property file SQL file config SQL file config The following example changes the warehouse for a group of models with a config argument in the YAML. dbt_project.yml name : my_project version : 1.0.0 ... models : +snowflake_warehouse : \"EXTRA_SMALL\" # default Snowflake virtual warehouse for all models in the project. my_project : clickstream : +snowflake_warehouse : \"EXTRA_LARGE\" # override the default Snowflake virtual warehouse for all models under the `clickstream` directory. snapshots : +snowflake_warehouse : \"EXTRA_LARGE\" # all Snapshot models are configured to use the `EXTRA_LARGE` warehouse. data_tests : +snowflake_warehouse : \"EXTRA_SMALL\" # all data tests are configured to use the `EXTRA_SMALL` warehouse. ```name : my_project version : 1.0.0 ... models : +snowflake_warehouse : \"EXTRA_SMALL\" # default Snowflake virtual warehouse for all models in the project. my_project : clickstream : +snowflake_warehouse : \"EXTRA_LARGE\" # override the default Snowflake virtual warehouse for all models under the `clickstream` directory. snapshots : +snowflake_warehouse : \"EXTRA_LARGE\" # all Snapshot models are configured to use the `EXTRA_LARGE` warehouse. data_tests : +snowflake_warehouse : \"EXTRA_SMALL\" # all data tests are configured to use the `EXTRA_SMALL` warehouse.``` ```name : my_project version : 1.0.0 ... models : +snowflake_warehouse : \"EXTRA_SMALL\" # default Snowflake virtual warehouse for all models in the project. my_project : clickstream : +snowflake_warehouse : \"EXTRA_LARGE\" # override the default Snowflake virtual warehouse for all models under the `clickstream` directory. snapshots : +snowflake_warehouse : \"EXTRA_LARGE\" # all Snapshot models are configured to use the `EXTRA_LARGE` warehouse",
+  "section_type": "reference",
+  "source_system": "dbt",
+  "heading_depth": 2,
+  "chunk_position": 0.8387,
+  "url": "https://docs.getdbt.com/reference/resource-configs/snowflake-configs",
+  "url_depth": 3,
+  "has_code_block": true,
+  "has_table": false,
+  "doc_length_tokens": 359,
+  "last_updated": null,
+  "parent_doc_id": "snowflake-configs_630692246a83"
+}

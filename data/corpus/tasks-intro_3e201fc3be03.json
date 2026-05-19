@@ -1,0 +1,16 @@
+{
+  "doc_id": "tasks-intro_3e201fc3be03",
+  "title": "Define compute resources \u00b6",
+  "content": "Tasks require compute resources to run statements and procedures.\nYou can choose between the following two models: Serverless tasks : Snowflake predicts resources that are needed and assigns them automatically. User-managed virtual warehouse model : You manage the compute resources using a virtual warehouse. Serverless tasks : Snowflake predicts resources that are needed and assigns them automatically. User-managed virtual warehouse model : You manage the compute resources using a virtual warehouse.",
+  "section_type": "guide",
+  "source_system": "snowflake",
+  "heading_depth": 2,
+  "chunk_position": 0.0625,
+  "url": "https://docs.snowflake.com/en/user-guide/tasks-intro",
+  "url_depth": 3,
+  "has_code_block": false,
+  "has_table": false,
+  "doc_length_tokens": 71,
+  "last_updated": null,
+  "parent_doc_id": "tasks-intro_22cdaf82db39"
+}

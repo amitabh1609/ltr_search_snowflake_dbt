@@ -1,0 +1,16 @@
+{
+  "doc_id": "data-load-overview_87d40b8fccb9",
+  "title": "Bulk vs continuous loading \u00b6",
+  "content": "Snowflake provides the following main solutions for data loading. The best solution may depend upon the volume of data to load and the frequency of loading.",
+  "section_type": "guide",
+  "source_system": "snowflake",
+  "heading_depth": 2,
+  "chunk_position": 0.1667,
+  "url": "https://docs.snowflake.com/en/user-guide/data-load-overview",
+  "url_depth": 3,
+  "has_code_block": false,
+  "has_table": false,
+  "doc_length_tokens": 26,
+  "last_updated": null,
+  "parent_doc_id": "data-load-overview_a76b77c2f1e9"
+}

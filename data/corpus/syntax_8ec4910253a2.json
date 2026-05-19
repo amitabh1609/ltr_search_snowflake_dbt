@@ -1,0 +1,16 @@
+{
+  "doc_id": "syntax_8ec4910253a2",
+  "title": "Troubleshoot with the ls command \u200b",
+  "content": "```ls``` Constructing and debugging your selection syntax can be challenging.  To get a \"preview\" of what will be selected, we recommend using the list command .  This command, when combined with your selection syntax, will output a list of the nodes that meet that selection criteria.  The dbt ls command supports all types of selection syntax arguments, for example: ```list``` ```dbt ls``` ```dbt ls --select \"path/to/my/models\" # Lists all models in a specific directory. dbt ls --select \"source_status:fresher+\" # Shows sources updated since the last dbt source freshness run. dbt ls --select state:modified+ # Displays nodes modified in comparison to a previous state. dbt ls --select \"result:<status>+\" state:modified+ --state ./<dbt-artifact-path> # Lists nodes that match certain result statuses and are modified.``` ```dbt ls --select \"path/to/my/models\" # Lists all models in a specific directory. dbt ls --select \"source_status:fresher+\" # Shows sources updated since the last dbt source freshness run. dbt ls --select state:modified+ # Displays nodes modified in comparison to a previous state. dbt ls --select \"result:<status>+\" state:modified+ --state ./<dbt-artifact-path> # Lists nodes that match certain result statuses and are modified.```",
+  "section_type": "reference",
+  "source_system": "dbt",
+  "heading_depth": 3,
+  "chunk_position": 0.75,
+  "url": "https://docs.getdbt.com/reference/node-selection/syntax",
+  "url_depth": 3,
+  "has_code_block": true,
+  "has_table": false,
+  "doc_length_tokens": 180,
+  "last_updated": null,
+  "parent_doc_id": "syntax_4696531ebbff"
+}

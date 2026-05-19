@@ -1,0 +1,16 @@
+{
+  "doc_id": "tables-clustering-micropartiti_ea2624c79d21",
+  "title": "Clustering Depth \u00b6",
+  "content": "The clustering depth for a populated table measures the average depth ( 1 or greater) of the overlapping micro-partitions for specified columns in a table. The smaller the average depth, the better\nclustered the table is with regards to the specified columns. ```1``` Clustering depth can be used for a variety of purposes, including: Monitoring the clustering \u201chealth\u201d of a large table, particularly over time as DML is performed on the table. Determining whether a large table would benefit from explicitly defining a clustering key . Monitoring the clustering \u201chealth\u201d of a large table, particularly over time as DML is performed on the table. Determining whether a large table would benefit from explicitly defining a clustering key . A table with no micro-partitions (i.e. an unpopulated/empty table) has a clustering depth of 0 . ```0``` Note The clustering depth for a table is not an absolute or precise measure of whether the table is well-clustered. Ultimately, query performance is the best indicator of how well-clustered a table is: If queries on a table are performing as needed or expected, the table is likely well-clustered. If query performance degrades over time, the table is likely no longer well-clustered and may benefit from clustering. If queries on a table are performing as needed or expected, the table is likely well-clustered. If query performance degrades over time, the table is likely no longer well-clustered and may benefit from clustering.",
+  "section_type": "guide",
+  "source_system": "snowflake",
+  "heading_depth": 3,
+  "chunk_position": 0.75,
+  "url": "https://docs.snowflake.com/en/user-guide/tables-clustering-micropartitions",
+  "url_depth": 3,
+  "has_code_block": true,
+  "has_table": false,
+  "doc_length_tokens": 236,
+  "last_updated": null,
+  "parent_doc_id": "tables-clustering-micropartiti_696a94c923b9"
+}

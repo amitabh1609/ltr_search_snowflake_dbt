@@ -1,0 +1,16 @@
+{
+  "doc_id": "data-types_3f6e803b7539",
+  "title": "Introduction",
+  "content": "Overview SQL data types reference Summary Numeric String & binary Logical Date & time Semi-structured Structured Unstructured Geospatial UUID Vector User-defined Unsupported Conversion SQL command reference Function and stored procedure reference Class reference Scripting reference General reference API reference Overview SQL data types reference Summary Numeric String & binary Logical Date & time Semi-structured Structured Unstructured Geospatial UUID Vector User-defined Unsupported Conversion Summary Numeric String & binary Logical Date & time Semi-structured Structured Unstructured Geospatial UUID Vector User-defined Unsupported Conversion Summary Numeric String & binary Logical Date & time Semi-structured Structured Unstructured Geospatial UUID Vector User-defined Unsupported Conversion Summary Numeric String & binary Logical Date & time Semi-structured Structured Unstructured Geospatial UUID Vector User-defined Unsupported Conversion SQL command reference Function and stored procedure reference Class reference Scripting reference General reference API reference",
+  "section_type": "reference",
+  "source_system": "snowflake",
+  "heading_depth": 1,
+  "chunk_position": 0.0,
+  "url": "https://docs.snowflake.com/en/sql-reference/data-types",
+  "url_depth": 3,
+  "has_code_block": false,
+  "has_table": false,
+  "doc_length_tokens": 132,
+  "last_updated": null,
+  "parent_doc_id": "data-types_3f6e803b7539"
+}

@@ -1,0 +1,16 @@
+{
+  "doc_id": "model-configs_d219b7f6268b",
+  "title": "Configuring models \u200b",
+  "content": "Model configurations are applied hierarchically. You can configure models from within an installed package and also from within your dbt project in the following ways, listed in order of precedence: Using a config() Jinja macro within a model. Using a config resource property in a .yml file. From the project YAML file ( dbt_project.yml ), under the models: key. In this case, the model that's nested the deepest will have the highest priority. Using a config() Jinja macro within a model. ```config()``` Using a config resource property in a .yml file. ```config``` ```.yml``` From the project YAML file ( dbt_project.yml ), under the models: key. In this case, the model that's nested the deepest will have the highest priority. ```dbt_project.yml``` ```models:``` The most specific configuration always takes precedence. In the project YAML file, for example, configurations applied to a marketing subdirectory will take precedence over configurations applied to the entire jaffle_shop project. To apply a configuration to a model or directory of models, define the resource path as nested dictionary keys. ```marketing``` ```jaffle_shop``` Model configurations in your root dbt project have higher precedence than configurations in installed packages. This enables you to override the configurations of installed packages, providing more control over your dbt runs.",
+  "section_type": "reference",
+  "source_system": "dbt",
+  "heading_depth": 2,
+  "chunk_position": 0.5556,
+  "url": "https://docs.getdbt.com/reference/model-configs",
+  "url_depth": 2,
+  "has_code_block": true,
+  "has_table": false,
+  "doc_length_tokens": 205,
+  "last_updated": null,
+  "parent_doc_id": "model-configs_b65d36012b1d"
+}

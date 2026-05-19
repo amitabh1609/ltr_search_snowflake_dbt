@@ -1,0 +1,16 @@
+{
+  "doc_id": "tables-storage-considerations_60380e52c2e9",
+  "title": "Temporary tables \u00b6",
+  "content": "Similar to other SQL databases, a temporary table exists only within a single user session and only within the duration of the session. Snowflake temporary tables have no Fail-safe and have a Time\nTravel retention period of only 0 or 1 day; however, the Time Travel period ends when the table is dropped. Thus, the maximum total CDP charges incurred for a temporary table are 1 day (or less if the table is explicitly dropped or dropped as a result of terminating the session). During this period, Time\nTravel can be performed on the table. Important A connection and a session are different concepts within Snowflake. When logged into Snowflake, one or more sessions may be created. A Snowflake session is only terminated if the user\nexplicitly terminates the session or the session times out due to inactivity after 4 hours. Disconnecting from Snowflake does not terminate the active sessions. Thus, a Snowflake session may be\nvery long-lived and any temporary tables created within that session will continue to exist until they are dropped or the session is terminated. To avoid unexpected storage costs for temporary tables, Snowflake recommends creating them as needed within a session and dropping them when they are no longer required.",
+  "section_type": "guide",
+  "source_system": "snowflake",
+  "heading_depth": 3,
+  "chunk_position": 0.75,
+  "url": "https://docs.snowflake.com/en/user-guide/tables-storage-considerations",
+  "url_depth": 3,
+  "has_code_block": false,
+  "has_table": false,
+  "doc_length_tokens": 205,
+  "last_updated": null,
+  "parent_doc_id": "tables-storage-considerations_b33bd928a4c4"
+}

@@ -1,0 +1,16 @@
+{
+  "doc_id": "tasks-intro_699411132dea",
+  "title": "Run tasks with user privileges \u00b6",
+  "content": "Tasks can be configured to run with the privileges of a specific user,\nin addition to privileges of the task owner role. Tasks that specify EXECUTE AS USER run on behalf of the named user, instead of the system service. Manage multi-role privileges : In situations where users have secondary roles, users can run a task using the combined privileges of their primary and secondary roles. This configuration ensures that the task has the necessary permissions to access all required resources. Leverage user-based data masking and row access policies : In situations where data governance policies consider the querying user, running a task as a user ensures the task is compatible with the applicable policies. Provide accountability for all operations : All instances of a task that are run with EXECUTE AS USER are attributed to the configured user instead of the SYSTEM user. This attribution helps maintain a clear audit trail for all operations. Manage multi-role privileges : In situations where users have secondary roles, users can run a task using the combined privileges of their primary and secondary roles. This configuration ensures that the task has the necessary permissions to access all required resources. Leverage user-based data masking and row access policies : In situations where data governance policies consider the querying user, running a task as a user ensures the task is compatible with the applicable policies. Provide accountability for all operations : All instances of a task that are run with EXECUTE AS USER are attributed to the configured user instead of the SYSTEM user. This attribution helps maintain a clear audit trail for all operations.",
+  "section_type": "guide",
+  "source_system": "snowflake",
+  "heading_depth": 3,
+  "chunk_position": 0.8125,
+  "url": "https://docs.snowflake.com/en/user-guide/tasks-intro",
+  "url_depth": 3,
+  "has_code_block": false,
+  "has_table": false,
+  "doc_length_tokens": 270,
+  "last_updated": null,
+  "parent_doc_id": "tasks-intro_22cdaf82db39"
+}

@@ -1,0 +1,16 @@
+{
+  "doc_id": "tables-clustering-keys_fdc2ad559acb",
+  "title": "Reclustering Example \u00b6",
+  "content": "Building on the clustering diagram from the previous topic, this diagram illustrates how reclustering a table can help reduce scanning of micro-partitions to improve\nquery performance: To start, table t1 is naturally clustered by date across micro-partitions 1-4. The query (in the diagram) requires scanning micro-partitions 1, 2, and 3. date and type are defined as the clustering key. When the table is reclustered, new micro-partitions (5-8) are created. After reclustering, the same query only scans micro-partition 5. To start, table t1 is naturally clustered by date across micro-partitions 1-4. ```t1``` ```date``` The query (in the diagram) requires scanning micro-partitions 1, 2, and 3. date and type are defined as the clustering key. When the table is reclustered, new micro-partitions (5-8) are created. ```date``` ```type``` After reclustering, the same query only scans micro-partition 5. In addition, after reclustering: Micro-partition 5 has reached a constant state (i.e. it cannot be improved by reclustering) and is therefore excluded when computing depth and overlap for future maintenance. In a well-clustered\nlarge table, most micro-partitions will fall into this category. The original micro-partitions (1-4) are marked as deleted, but are not purged from the system; they are retained for Time Travel and Fail-safe . Micro-partition 5 has reached a constant state (i.e. it cannot be improved by reclustering) and is therefore excluded when computing depth and overlap for future maintenance. In a well-clustered\nlarge table, most micro-partitions will fall into this category. The original micro-partitions (1-4) are marked as deleted, but are not purged from the system; they are retained for Time Travel and Fail-safe . Note This example illustrates the impact of reclustering on an extremely small scale. Extrapolated to a very large table (i.e. consisting of millions of micro-partitions or more), reclustering can have a\nsignificant impact on scanning and, therefore, query performance.",
+  "section_type": "guide",
+  "source_system": "snowflake",
+  "heading_depth": 3,
+  "chunk_position": 0.5333,
+  "url": "https://docs.snowflake.com/en/user-guide/tables-clustering-keys",
+  "url_depth": 3,
+  "has_code_block": true,
+  "has_table": false,
+  "doc_length_tokens": 301,
+  "last_updated": null,
+  "parent_doc_id": "tables-clustering-keys_2db85972795c"
+}

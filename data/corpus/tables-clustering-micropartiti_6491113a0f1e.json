@@ -1,0 +1,16 @@
+{
+  "doc_id": "tables-clustering-micropartiti_6491113a0f1e",
+  "title": "What is Data Clustering? \u00b6",
+  "content": "Typically, data stored in tables is sorted/ordered along natural dimensions (e.g. date and/or geographic regions). This \u201cclustering\u201d is a key factor in queries because table data that is not sorted or\nis only partially sorted may impact query performance, particularly on very large tables. In Snowflake, as data is inserted/loaded into a table, clustering metadata is collected and recorded for each micro-partition created during the process. Snowflake then leverages this clustering information\nto avoid unnecessary scanning of micro-partitions during querying, significantly accelerating the performance of queries that reference these columns. The following diagram illustrates a Snowflake table, t1 , with four columns sorted by date: ```t1``` The table consists of 24 rows stored across 4 micro-partitions, with the rows divided equally between each micro-partition. Within each micro-partition, the data is sorted and stored by column, which\nenables Snowflake to perform the following actions for queries on the table: First, prune micro-partitions that are not needed for the query. Then, prune by column within the remaining micro-partitions. First, prune micro-partitions that are not needed for the query. Then, prune by column within the remaining micro-partitions. Note that this diagram is intended only as a small-scale conceptual representation of the data clustering that Snowflake utilizes in micro-partitions. A typical Snowflake table may consist of thousands,\neven millions, of micro-partitions.",
+  "section_type": "guide",
+  "source_system": "snowflake",
+  "heading_depth": 2,
+  "chunk_position": 0.5833,
+  "url": "https://docs.snowflake.com/en/user-guide/tables-clustering-micropartitions",
+  "url_depth": 3,
+  "has_code_block": true,
+  "has_table": false,
+  "doc_length_tokens": 217,
+  "last_updated": null,
+  "parent_doc_id": "tables-clustering-micropartiti_696a94c923b9"
+}

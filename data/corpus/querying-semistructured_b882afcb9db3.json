@@ -1,0 +1,16 @@
+{
+  "doc_id": "querying-semistructured_b882afcb9db3",
+  "title": "Introduction",
+  "content": "Overview Snowflake Horizon Catalog Applications and tools for connecting to Snowflake Virtual warehouses Databases, Tables, & Views Data types Data Integration Snowflake Openflow Apache Iceberg\u2122 Apache Iceberg\u2122 Tables Snowflake Open Catalog Zero-Copy Connectors About SAP\u00ae and Snowflake Data engineering Data loading Dynamic tables Streams and tasks Row timestamps DCM Projects dbt Projects on Snowflake Data Unloading Storage lifecycle policies Migrations Queries Joins Subqueries Querying Hierarchical Data Common Table Expressions (CTE) Querying Semi-structured Data Using full-text search Constructing SQL at Runtime Analyzing time-series data Analyzing data with window functions Match Recognize Sequences Persisted Query Results Distinct Counts Similarity Estimation Frequency Estimation Estimating Percentile Values Monitor query activity with Query History Using query insights to improve performance Query Hash Top-K pruning Cancel Statements Listings Collaboration Snowflake AI & ML Snowflake Postgres Alerts & Notifications Security Data Governance Privacy Organizations & Accounts Business continuity & data recovery Performance optimization Cost & Billing Overview Snowflake Horizon Catalog Applications and tools for connecting to Snowflake Virtual warehouses Databases, Tables, & Views Data types Data Integration Snowflake Openflow Apache Iceberg\u2122 Apache Iceberg\u2122 Tables Snowflake Open Catalog Zero-Copy Connectors About SAP\u00ae and Snowflake Snowflake Openflow Apache Iceberg\u2122 Apache Iceberg\u2122 Tables Snowflake Open Catalog Zero-Copy Connectors About SAP\u00ae and Snowflake Snowflake Openflow Apache Iceberg\u2122 Apache Iceberg\u2122 Tables Snowflake Open Catalog Apache Iceberg\u2122 Tables Snowflake Open Catalog Apache Iceberg\u2122 Tables Snowflake Open Catalog Zero-Copy Connectors About SAP\u00ae and Snowflake About SAP\u00ae and Snowflake About SAP\u00ae and Snowflake Data engineering Data loading Dynamic tables Streams and tasks Row timestamps DCM Projects dbt Projects on Snowflake Data Unloading Data loading Dynamic tables Streams and tasks Row timestamps DCM Projects dbt Projects on Snowflake Data Unloading Data loading Dynamic tables Streams and tasks Row timestamps DCM Projects dbt Projects on Snowflake Data Unloading Storage lifecycle policies Migrations Queries Joins Subqueries Querying Hierarchical Data Common Table Expressions (CTE) Querying Semi-structured Data Using full-text search Constructing SQL at Runtime Analyzing time-series data Analyzing data with window functions Match Recognize Sequences Persisted Query Results Distinct Counts Similarity",
+  "section_type": "guide",
+  "source_system": "snowflake",
+  "heading_depth": 1,
+  "chunk_position": 0.0,
+  "url": "https://docs.snowflake.com/en/user-guide/querying-semistructured",
+  "url_depth": 3,
+  "has_code_block": false,
+  "has_table": false,
+  "doc_length_tokens": 332,
+  "last_updated": null,
+  "parent_doc_id": "querying-semistructured_b882afcb9db3"
+}

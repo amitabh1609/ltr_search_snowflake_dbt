@@ -1,0 +1,16 @@
+{
+  "doc_id": "deploy-jobs_cc246a978cec",
+  "title": "Create and schedule jobs \u200b",
+  "content": "dbt uses Coordinated Universal Time (UTC) for all jobs, including those configured with cron. It does not adjust for your local timezone or daylight saving time. For example: 0 means 12am (midnight) UTC 12 means 12pm (afternoon) UTC 23 means 11pm UTC 0 means 12am (midnight) UTC 12 means 12pm (afternoon) UTC 23 means 11pm UTC 0 means 12am (midnight) UTC 12 means 12pm (afternoon) UTC 23 means 11pm UTC On your deployment environment page, click Create job > Deploy job to create a new deploy job. Options in the Job settings section: Job name \u2014 Specify the name for the deploy job. For example, Daily build . (Optional) Description \u2014 Provide a description of what the job does (for example, what the job consumes and what the job produces). Environment \u2014  By default, it\u2019s set to the deployment environment you created the deploy job from. Options in the Execution settings section: Commands \u2014 By default, it includes the dbt build command. Click Add command to add more commands that you want to be invoked when the job runs. During a job run, built-in commands are \"chained\" together and if one run step fails, the entire job fails with an \"Error\" status. Generate docs on run \u2014 Enable this option if you want to generate project docs when this deploy job runs. If the step fails, the job can succeed if subsequent steps pass. Run source freshness \u2014 Enable this option to invoke the dbt source freshness command before running the deploy job. If the step fails, the job can succeed if subsequent steps pass. Refer to Source freshness for more details. Options in the Triggers section: Run on schedule \u2014 Run the deploy job on a set schedule. Timing \u2014 Specify whether to schedule the deploy job using Intervals that run the job every specified number of hours, Specific hours that run the job at specific times of day, or Cron schedule that run the job specified using cron syntax . Days of the week \u2014 By default, it\u2019s set to every day when Intervals or Specific hours is chosen for Timing . Run when another job finishes \u2014 Run the deploy job when another upstream deploy job completes . Project \u2014 Specify the parent project that has that upstream deploy job. Job \u2014 Specify the upstream deploy job. Completes on \u2014 Select the job run status(es) that will enqueue the deploy job. On your deployment environment page, click Create job > Deploy job to create a new deploy job. Options in the Job settings section: Job name \u2014 Specify the name for the deploy job. For example, Daily build",
+  "section_type": "guide",
+  "source_system": "dbt",
+  "heading_depth": 2,
+  "chunk_position": 0.25,
+  "url": "https://docs.getdbt.com/docs/deploy/deploy-jobs",
+  "url_depth": 3,
+  "has_code_block": false,
+  "has_table": false,
+  "doc_length_tokens": 441,
+  "last_updated": null,
+  "parent_doc_id": "deploy-jobs_b4d299d10bda"
+}

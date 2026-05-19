@@ -1,0 +1,16 @@
+{
+  "doc_id": "tasks-intro_b15426cd3df7",
+  "title": "Task costs \u00b6",
+  "content": "The costs associated with running a task to run SQL code differ depending on the source of the compute resources for the task: Snowflake bills your account for credit usage based on warehouse usage while a task is\nrunning, similar to the warehouse usage for running the same SQL statements in a client or the Snowflake web interface. Per-second\ncredit billing and warehouse auto-suspend give you the flexibility to start with larger warehouse sizes and then adjust the size to match\nyour task workloads. Snowflake bills your account based on compute resource usage. Charges are calculated based on your total usage of the resources,\nincluding cloud service usage, measured in compute-hours credit usage. The compute-hours cost changes based on warehouse size and query\nruntime. For more information, see Serverless credit usage or Query: Total serverless task cost . Snowflake analyzes task runs in the task history to dynamically determine the correct size and number of the serverless compute\nresources. As Snowflake automatically scales up and down resources to manage your task runs, the cost to run the task runs scales\nproportionally. To learn how many credits are consumed by tasks, refer to the \u201cServerless\nFeature Credit Table\u201d in the Snowflake Service Consumption Table . Consider the following best practices to optimize for cost when you create tasks: Set the SCHEDULE to run less frequently. Use the auto-suspend and auto-retry parameters to prevent resource waste on failing tasks. Set up Triggered tasks for tasks that only need to run under certain conditions, such as when a data stream has new data. Create a budget and alert on spend limits for serverless features. For more information, see Monitor credit usage with budgets . Set the SCHEDULE to run less frequently. Use the auto-suspend and auto-retry parameters to prevent resource waste on failing tasks. Set up Triggered tasks for tasks that only need to run under certain conditions, such as when a data stream has new data. Create a budget and alert on spend limits for serverless features. For more information, see Monitor credit usage with budgets . To retrieve the current credit usage for a specific task, query the SERVERLESS_TASK_HISTORY table",
+  "section_type": "guide",
+  "source_system": "snowflake",
+  "heading_depth": 2,
+  "chunk_position": 0.5,
+  "url": "https://docs.snowflake.com/en/user-guide/tasks-intro",
+  "url_depth": 3,
+  "has_code_block": false,
+  "has_table": false,
+  "doc_length_tokens": 359,
+  "last_updated": null,
+  "parent_doc_id": "tasks-intro_22cdaf82db39"
+}

@@ -1,0 +1,16 @@
+{
+  "doc_id": "data-tests_59068a521361",
+  "title": "Storing data test failures \u200b",
+  "content": "Normally, a data test query will calculate failures as part of its execution. If you set the optional --store-failures flag, the store_failures , or the store_failures_as configs, dbt will first save the results of a test query to a table in the database, and then query that table to calculate the number of failures. ```--store-failures``` ```store_failures``` ```store_failures_as``` This workflow allows you to query and examine failing records much more quickly in development: Note that, if you choose to store data test failures: Test result tables are created in a schema suffixed or named dbt_test__audit , by default. It is possible to change this value by setting a schema config. (For more details on schema naming, see using custom schemas .) A test's results will always replace previous failures for the same test. Test result tables are created in a schema suffixed or named dbt_test__audit , by default. It is possible to change this value by setting a schema config. (For more details on schema naming, see using custom schemas .) ```dbt_test__audit``` ```schema``` A test's results will always replace previous failures for the same test.",
+  "section_type": "guide",
+  "source_system": "dbt",
+  "heading_depth": 2,
+  "chunk_position": 0.5333,
+  "url": "https://docs.getdbt.com/docs/build/data-tests",
+  "url_depth": 3,
+  "has_code_block": true,
+  "has_table": false,
+  "doc_length_tokens": 184,
+  "last_updated": null,
+  "parent_doc_id": "data-tests_8e5f6a1c2a0c"
+}

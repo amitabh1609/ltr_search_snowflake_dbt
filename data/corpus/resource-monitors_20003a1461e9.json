@@ -1,0 +1,16 @@
+{
+  "doc_id": "resource-monitors_20003a1461e9",
+  "title": "Modifying a resource monitor \u00b6",
+  "content": "privilege on the resource monitor. To modify the monitor type for a resource monitor from warehouse to account or vice versa, a user must use the\nACCOUNTADMIN role. To modify the list of warehouses for a warehouse-level resource monitor, a user must use the ACCOUNTADMIN role. Sign in to Snowsight . In the navigation menu, select Admin \u00bb Cost management . Select Resource Monitors , then select a resource monitor. Select the More menu ( \u2026 ) in top right corner. Select Edit . Sign in to Snowsight . In the navigation menu, select Admin \u00bb Cost management . Select Resource Monitors , then select a resource monitor. Select the More menu ( \u2026 ) in top right corner. Select Edit . To change the quota, customize the schedule, or add/remove/modify actions, execute an ALTER RESOURCE MONITOR statement. For example, to increase the credit quota for resource monitor limit1 to 3000 , execute the following statement: Copy code Expand code block ALTER RESOURCE MONITOR limit1 SET CREDIT_QUOTA = 3000 ; Show less See more Scroll to top For more examples, see Examples . To change the quota, customize the schedule, or add/remove/modify actions, execute an ALTER RESOURCE MONITOR statement. For example, to increase the credit quota for resource monitor limit1 to 3000 , execute the following statement: Copy code Expand code block ALTER RESOURCE MONITOR limit1 SET CREDIT_QUOTA = 3000 ; Show less See more Scroll to top For more examples, see Examples . To change the quota, customize the schedule, or add/remove/modify actions, execute an ALTER RESOURCE MONITOR statement. For example, to increase the credit quota for resource monitor limit1 to 3000 , execute the following statement: ```limit1``` ```3000``` ```ALTER RESOURCE MONITOR limit1 SET CREDIT_QUOTA = 3000 ;``` For more examples, see Examples . To change the monitor type, execute an ALTER WAREHOUSE or ALTER ACCOUNT statement. For example, to change resource monitor my_rm which currently monitors warehouses to monitor",
+  "section_type": "guide",
+  "source_system": "snowflake",
+  "heading_depth": 2,
+  "chunk_position": 0.7301,
+  "url": "https://docs.snowflake.com/en/user-guide/resource-monitors",
+  "url_depth": 3,
+  "has_code_block": true,
+  "has_table": false,
+  "doc_length_tokens": 321,
+  "last_updated": null,
+  "parent_doc_id": "resource-monitors_b5d67d8bad28"
+}

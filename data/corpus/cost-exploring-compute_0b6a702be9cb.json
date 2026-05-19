@@ -1,0 +1,16 @@
+{
+  "doc_id": "cost-exploring-compute_0b6a702be9cb",
+  "title": "Compute for hybrid tables \u00b6",
+  "content": "This query shows the total credit consumption for hybrid tables in your account over a\nspecific period of time. This helps track hybrid table credit usage\nagainst expectations. Note As of March 1, 2026, Snowflake no longer bills customers for hybrid table requests,\nand metering was disabled soon after this pricing change took effect. Any new data\nin the view as of March 1, 2026, will not be billed to customers, and you can still\nquery the historical data in the view. For information about hybrid table storage costs, see Evaluate cost for hybrid tables . ```-- Credits used (all time = past year) SELECT SUM ( credits_used ) AS total_credits FROM SNOWFLAKE . ACCOUNT_USAGE . HYBRID_TABLE_USAGE_HISTORY ; -- Credits used (past N days/weeks/months) SELECT SUM ( credits_used ) AS total_credits FROM SNOWFLAKE . ACCOUNT_USAGE . HYBRID_TABLE_USAGE_HISTORY WHERE start_time > = DATEADD ( day , - 5 , CURRENT_TIMESTAMP ( ) ) ;```",
+  "section_type": "guide",
+  "source_system": "snowflake",
+  "heading_depth": 4,
+  "chunk_position": 0.6667,
+  "url": "https://docs.snowflake.com/en/user-guide/cost-exploring-compute",
+  "url_depth": 3,
+  "has_code_block": true,
+  "has_table": false,
+  "doc_length_tokens": 153,
+  "last_updated": null,
+  "parent_doc_id": "cost-exploring-compute_3adfcdc7b0e3"
+}

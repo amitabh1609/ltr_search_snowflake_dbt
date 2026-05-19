@@ -1,0 +1,16 @@
+{
+  "doc_id": "resource-monitors_7a87472ea372",
+  "title": "Modifying a resource monitor \u00b6",
+  "content": "You can modify the following properties for an existing resource monitor: Increase or decrease the credit quota for the monitor. Customize the schedule (frequency, start timestamp, and end timestamp) for the monitor. Add or remove actions, or modify the threshold percentages for existing actions. If the monitor is monitoring your account, convert it to monitor individual warehouses. If the monitor is monitoring individual warehouses: Add or remove warehouses from the list. Convert it to monitor your account. Increase or decrease the credit quota for the monitor. Customize the schedule (frequency, start timestamp, and end timestamp) for the monitor. Add or remove actions, or modify the threshold percentages for existing actions. If the monitor is monitoring your account, convert it to monitor individual warehouses. If the monitor is monitoring individual warehouses: Add or remove warehouses from the list. Convert it to monitor your account. Add or remove warehouses from the list. Convert it to monitor your account. Add or remove warehouses from the list. Convert it to monitor your account. Note Changing any of these properties does not affect the used credits to-date for the monitor. All changes only affect used credits\nafter the changes are saved. Resource monitors can be modified through the web interface or SQL. Note The following privileges are required to modify the properties of a resource monitor: To modify the credit quota, schedule, or actions for a resource monitor, a user must use a role with the MODIFY\nprivilege on the resource monitor. To modify the monitor type for a resource monitor from warehouse to account or vice versa, a user must use the\nACCOUNTADMIN role. To modify the list of warehouses for a warehouse-level resource monitor, a user must use the ACCOUNTADMIN role. To modify the credit quota, schedule, or actions for a resource monitor, a user must use a role with the MODIFY\nprivilege on the resource monitor. To modify the monitor type for a resource monitor from warehouse to account or vice versa, a user must use the",
+  "section_type": "guide",
+  "source_system": "snowflake",
+  "heading_depth": 2,
+  "chunk_position": 0.7273,
+  "url": "https://docs.snowflake.com/en/user-guide/resource-monitors",
+  "url_depth": 3,
+  "has_code_block": false,
+  "has_table": false,
+  "doc_length_tokens": 335,
+  "last_updated": null,
+  "parent_doc_id": "resource-monitors_b5d67d8bad28"
+}

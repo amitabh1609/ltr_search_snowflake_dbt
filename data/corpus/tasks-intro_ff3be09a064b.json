@@ -1,0 +1,16 @@
+{
+  "doc_id": "tasks-intro_ff3be09a064b",
+  "title": "User-managed virtual warehouse model \u00b6",
+  "content": "With this model, you have full control of the compute resources used for each workload.",
+  "section_type": "guide",
+  "source_system": "snowflake",
+  "heading_depth": 3,
+  "chunk_position": 0.1875,
+  "url": "https://docs.snowflake.com/en/user-guide/tasks-intro",
+  "url_depth": 3,
+  "has_code_block": false,
+  "has_table": false,
+  "doc_length_tokens": 15,
+  "last_updated": null,
+  "parent_doc_id": "tasks-intro_22cdaf82db39"
+}

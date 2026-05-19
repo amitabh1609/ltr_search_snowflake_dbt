@@ -1,0 +1,16 @@
+{
+  "doc_id": "resource-monitors_d18269428fc8",
+  "title": "Monitor type \u00b6",
+  "content": "This property specifies whether the resource monitor is used to monitor your account or a specific set of individual warehouses: An account monitor monitors the credit usage of all the warehouses in the account. An account can only have one account monitor. A warehouse monitor monitors the credit usage of the warehouses assigned to the resource monitor. An account can have multiple\nwarehouse monitors. A warehouse monitor can have one or more warehouses assigned to it, but each warehouse can only be assigned to one resource monitor. An account monitor monitors the credit usage of all the warehouses in the account. An account can only have one account monitor. An account monitor monitors the credit usage of all the warehouses in the account. An account can only have one account monitor. A warehouse monitor monitors the credit usage of the warehouses assigned to the resource monitor. An account can have multiple\nwarehouse monitors. A warehouse monitor can have one or more warehouses assigned to it, but each warehouse can only be assigned to one resource monitor. A warehouse monitor monitors the credit usage of the warehouses assigned to the resource monitor. An account can have multiple\nwarehouse monitors. A warehouse monitor can have one or more warehouses assigned to it, but each warehouse can only be assigned to one resource monitor. If this property is not set, the resource monitor doesn\u2019t monitor any credit usage. It simply remains dormant. For more information, see Assignment of resource monitors .",
+  "section_type": "guide",
+  "source_system": "snowflake",
+  "heading_depth": 3,
+  "chunk_position": 0.1818,
+  "url": "https://docs.snowflake.com/en/user-guide/resource-monitors",
+  "url_depth": 3,
+  "has_code_block": false,
+  "has_table": false,
+  "doc_length_tokens": 248,
+  "last_updated": null,
+  "parent_doc_id": "resource-monitors_b5d67d8bad28"
+}

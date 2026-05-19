@@ -1,0 +1,16 @@
+{
+  "doc_id": "resource-monitors_769a41d4a04f",
+  "title": "Send resource monitor notifications to non-administrator users \u00b6",
+  "content": "Non-administrator users can only receive email notifications for warehouse monitors . Each non-administrator\nuser must have a verified email address. You can add up to five non-administrator users to a warehouse monitor using the CREATE RESOURCE\nMONITOR or ALTER RESOURCE MONITOR command. For example, to add users user1 and user2 to the warehouse monitor my_warehouse_rm , execute the following\nstatement: ```user1``` ```user2``` ```my_warehouse_rm``` ```ALTER RESOURCE MONITOR my_warehouse_rm SET NOTIFY_USERS = ( USER1 , USER2 ) ;``` Note If any user in the notification list does not have a verified email, the statement fails. For more information, see the NOTIFY_USERS parameter and Usage notes in the ALTER RESOURCE MONITOR topic. To add non-administrator users to the notification list for a resource monitor when you create a resource monitor using SQL, see CREATE RESOURCE MONITOR .",
+  "section_type": "guide",
+  "source_system": "snowflake",
+  "heading_depth": 2,
+  "chunk_position": 0.7727,
+  "url": "https://docs.snowflake.com/en/user-guide/resource-monitors",
+  "url_depth": 3,
+  "has_code_block": true,
+  "has_table": false,
+  "doc_length_tokens": 134,
+  "last_updated": null,
+  "parent_doc_id": "resource-monitors_b5d67d8bad28"
+}

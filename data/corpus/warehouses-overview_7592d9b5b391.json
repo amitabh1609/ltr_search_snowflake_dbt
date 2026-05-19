@@ -1,0 +1,16 @@
+{
+  "doc_id": "warehouses-overview_7592d9b5b391",
+  "title": "Query processing and concurrency \u00b6",
+  "content": "The number of queries that a warehouse can concurrently process is determined by the size and complexity of each query. As queries are\nsubmitted, the warehouse calculates and reserves the compute resources needed to process each query. If the warehouse does not have enough\nremaining resources to process a query, the query is queued, pending resources that become available as other running queries complete. Snowflake provides some object-level parameters that can be set to help control query processing and concurrency: STATEMENT_QUEUED_TIMEOUT_IN_SECONDS STATEMENT_TIMEOUT_IN_SECONDS STATEMENT_QUEUED_TIMEOUT_IN_SECONDS STATEMENT_TIMEOUT_IN_SECONDS Note If queries are queuing more than desired, another warehouse can be created and queries can be manually redirected to the new warehouse.\nIn addition, resizing a warehouse can enable limited scaling for query concurrency and queuing; however, warehouse resizing is primarily\nintended for improving query performance. To enable fully automated scaling for concurrency, Snowflake recommends multi-cluster warehouses ,\nwhich provide essentially the same benefits as creating additional warehouses and redirecting queries, but without requiring manual\nintervention. Multi-cluster warehouses are an Enterprise Edition feature.",
+  "section_type": "guide",
+  "source_system": "snowflake",
+  "heading_depth": 2,
+  "chunk_position": 0.5,
+  "url": "https://docs.snowflake.com/en/user-guide/warehouses-overview",
+  "url_depth": 3,
+  "has_code_block": false,
+  "has_table": false,
+  "doc_length_tokens": 168,
+  "last_updated": null,
+  "parent_doc_id": "warehouses-overview_bd9b5536b57f"
+}

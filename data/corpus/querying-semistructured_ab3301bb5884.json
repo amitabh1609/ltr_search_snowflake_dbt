@@ -1,0 +1,16 @@
+{
+  "doc_id": "querying-semistructured_ab3301bb5884",
+  "title": "Extracting Values by Path Using the GET _ PATH Function \u00b6",
+  "content": "Extract a value from a VARIANT column using the GET_PATH , : function. The function is a variation of GET , used to extract a value using a path name. GET_PATH is equivalent to a chain of GET functions. Get the vehicle make for the car purchased by each customer: ```SELECT GET_PATH ( src , 'vehicle[0]:make' ) FROM car_sales ; +----------------------------------+ | GET_PATH ( SRC , 'VEHICLE[0]:MAKE' ) | |----------------------------------| | \"Honda\" | | \"Toyota\" | +----------------------------------+``` Traversing Semi-structured Data describes the path syntax used to retrieve elements in a VARIANT column. The syntax is shorthand for the GET or GET_PATH , : function. Unlike the path syntax, these functions can handle irregular paths or path elements. The following queries produce the same results: ```SELECT GET_PATH ( src , 'vehicle[0].make' ) FROM car_sales ; SELECT src :vehicle [ 0 ] . make FROM car_sales ;```",
+  "section_type": "guide",
+  "source_system": "snowflake",
+  "heading_depth": 2,
+  "chunk_position": 0.7143,
+  "url": "https://docs.snowflake.com/en/user-guide/querying-semistructured",
+  "url_depth": 3,
+  "has_code_block": true,
+  "has_table": true,
+  "doc_length_tokens": 145,
+  "last_updated": null,
+  "parent_doc_id": "querying-semistructured_b882afcb9db3"
+}

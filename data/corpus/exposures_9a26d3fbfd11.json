@@ -1,0 +1,16 @@
+{
+  "doc_id": "exposures_9a26d3fbfd11",
+  "title": "Available properties \u200b",
+  "content": ". One of high , medium , or low . For example, you could use high maturity for a well-established dashboard, widely used and trusted within your organization. Use low maturity for a new or experimental analysis. label :  May contain spaces, capital letters, or special characters. url :  Activates and populates the link to View this exposure in the upper right corner of the generated documentation site maturity : Indicates the level of confidence or stability in the exposure. One of high , medium , or low . For example, you could use high maturity for a well-established dashboard, widely used and trusted within your organization. Use low maturity for a new or experimental analysis. ```high``` ```medium``` ```low``` ```high``` ```low``` General properties (optional) description tags meta enabled \u2014 You can set this property at the exposure level or at the project level in the dbt_project.yml file. description tags meta enabled \u2014 You can set this property at the exposure level or at the project level in the dbt_project.yml file. ```dbt_project.yml```",
+  "section_type": "guide",
+  "source_system": "dbt",
+  "heading_depth": 3,
+  "chunk_position": 0.5,
+  "url": "https://docs.getdbt.com/docs/build/exposures",
+  "url_depth": 3,
+  "has_code_block": true,
+  "has_table": false,
+  "doc_length_tokens": 171,
+  "last_updated": null,
+  "parent_doc_id": "exposures_3fb70bf270c8"
+}

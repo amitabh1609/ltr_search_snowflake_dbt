@@ -1,0 +1,16 @@
+{
+  "doc_id": "tasks-intro_7a957bad8b80",
+  "title": "Run a task on a fixed schedule \u00b6",
+  "content": "To run tasks on a fixed schedule, define the schedule when creating or altering task using CREATE TASK or ALTER TASK ,\nor by editing the task in Snowsight, using the SCHEDULE parameter. Snowflake ensures only one instance of a task with a schedule is run at a time.\nIf a task is still running when the next scheduled run time occurs, then that scheduled time is skipped. The following example creates a task that runs every 10 seconds: ```CREATE TASK task_runs_every_10_seconds SCHEDULE = '10 SECONDS' AS SELECT 1 ;``` To define a schedule based on a specific time or day, use the SCHEDULE =\u2019USING CRON\u2026\u2019 parameter. The following example creates a task that runs every Sunday at 3 a.m., using the Americas/Los_Angeles time zone: ```CREATE TASK task_sunday_3_am_pacific_time_zone SCHEDULE = 'USING CRON 0 3 * * SUN America/Los_Angeles' AS SELECT 1 ;``` For more information, see CREATE TASK \u2026 SCHEDULE .",
+  "section_type": "guide",
+  "source_system": "snowflake",
+  "heading_depth": 3,
+  "chunk_position": 0.2917,
+  "url": "https://docs.snowflake.com/en/user-guide/tasks-intro",
+  "url_depth": 3,
+  "has_code_block": true,
+  "has_table": false,
+  "doc_length_tokens": 151,
+  "last_updated": null,
+  "parent_doc_id": "tasks-intro_22cdaf82db39"
+}

@@ -1,0 +1,16 @@
+{
+  "doc_id": "materializations_407d01b0fc97",
+  "title": "View \u200b",
+  "content": "When using the view materialization, your model is rebuilt as a view on each run, via a create view as statement. ```view``` ```create view as``` Pros: No additional data is stored, views on top of source data will always have the latest records in them. Cons: Views that perform a significant transformation, or are stacked on top of other views, are slow to query. Advice: Generally start with views for your models, and only change to another materialization when you notice performance problems. Views are best suited for models that do not do significant transformation, for example, renaming, or recasting columns. Pros: No additional data is stored, views on top of source data will always have the latest records in them. Cons: Views that perform a significant transformation, or are stacked on top of other views, are slow to query. Advice: Generally start with views for your models, and only change to another materialization when you notice performance problems. Views are best suited for models that do not do significant transformation, for example, renaming, or recasting columns. Generally start with views for your models, and only change to another materialization when you notice performance problems. Views are best suited for models that do not do significant transformation, for example, renaming, or recasting columns. Generally start with views for your models, and only change to another materialization when you notice performance problems. Views are best suited for models that do not do significant transformation, for example, renaming, or recasting columns.",
+  "section_type": "guide",
+  "source_system": "dbt",
+  "heading_depth": 3,
+  "chunk_position": 0.25,
+  "url": "https://docs.getdbt.com/docs/build/materializations",
+  "url_depth": 3,
+  "has_code_block": true,
+  "has_table": false,
+  "doc_length_tokens": 249,
+  "last_updated": null,
+  "parent_doc_id": "materializations_303aab121b77"
+}

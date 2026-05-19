@@ -1,0 +1,16 @@
+{
+  "doc_id": "dbt-commands_63024d26be71",
+  "title": "Parallel execution \u200b",
+  "content": "dbt platform allows for concurrent execution of commands, enhancing efficiency without compromising data integrity. This enables you to run multiple commands at the same time. However, it's important to understand which commands can be run in parallel and which can't. In contrast, dbt-core doesn't support safe parallel execution for multiple invocations in the same process, and requires users to manage concurrency manually to ensure data integrity and system stability. ```dbt-core``` To ensure your dbt workflows are both efficient and safe, you can run different types of dbt commands at the same time (in parallel) \u2014 for example, dbt build (write operation) can safely run alongside dbt parse (read operation) at the same time. However, you can't run dbt build and dbt run (both write operations) at the same time. ```dbt build``` ```dbt parse``` ```dbt build``` ```dbt run``` dbt commands can be read or write commands: ```read``` ```write``` Command type Description Example Write These commands perform actions that change data or metadata in your data platform. Limited to one invocation at any given time, which prevents any potential conflicts, such as overwriting the same table in your data platform at the same time. dbt build dbt run Read These commands involve operations that fetch or read data without making any changes to your data platform. Can have multiple invocations in parallel and aren't limited to one invocation at any given time. This means read commands can run in parallel with other read commands and a single write command. dbt parse dbt compile ```dbt build``` ```dbt run``` ```dbt parse``` ```dbt compile``` Loading table...",
+  "section_type": "reference",
+  "source_system": "dbt",
+  "heading_depth": 2,
+  "chunk_position": 0.4,
+  "url": "https://docs.getdbt.com/reference/dbt-commands",
+  "url_depth": 2,
+  "has_code_block": true,
+  "has_table": false,
+  "doc_length_tokens": 261,
+  "last_updated": null,
+  "parent_doc_id": "dbt-commands_c76f9825c60e"
+}

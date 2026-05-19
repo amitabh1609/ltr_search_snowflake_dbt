@@ -1,0 +1,16 @@
+{
+  "doc_id": "querying-semistructured_7277e85d25ad",
+  "title": "Benefits of higher-order functions \u00b6",
+  "content": "When you use semi-structured data in data analytics, you typically need to loop over an array and perform actions\nfor each value in the array. You can perform these operations with a call to a Snowflake higher-order function.\nHigher-order functions provide the following benefits: Streamline advanced analytics - By simplifying the iteration over array elements, the functions facilitate the implementation\nof custom logic for data filtering, reduction, and transformation, which streamlines analytical processes. Without higher-order functions,\nthis type of manipulation requires LATERAL FLATTEN operations or user-defined functions (UDFs). Enhance the developer experience - Higher-order functions encapsulate the manipulation logic in lambda expressions, enabling\nmore readable and maintainable SQL statements. By using higher-order functions, you can avoid writing verbose and convoluted\nSQL queries. Avoid unnecessary UDFs - With higher-order functions, there is less need to create, maintain, and manage access to\nUDFs for ad-hoc array manipulation logic. These functions can reduce overhead and simplify data manipulation processes. Streamline advanced analytics - By simplifying the iteration over array elements, the functions facilitate the implementation\nof custom logic for data filtering, reduction, and transformation, which streamlines analytical processes. Without higher-order functions,\nthis type of manipulation requires LATERAL FLATTEN operations or user-defined functions (UDFs). Enhance the developer experience - Higher-order functions encapsulate the manipulation logic in lambda expressions, enabling\nmore readable and maintainable SQL statements. By using higher-order functions, you can avoid writing verbose and convoluted\nSQL queries. Avoid unnecessary UDFs - With higher-order functions, there is less need to create, maintain, and manage access to\nUDFs for ad-hoc array manipulation logic. These functions can reduce overhead and simplify data manipulation processes.",
+  "section_type": "guide",
+  "source_system": "snowflake",
+  "heading_depth": 3,
+  "chunk_position": 0.8571,
+  "url": "https://docs.snowflake.com/en/user-guide/querying-semistructured",
+  "url_depth": 3,
+  "has_code_block": false,
+  "has_table": false,
+  "doc_length_tokens": 268,
+  "last_updated": null,
+  "parent_doc_id": "querying-semistructured_b882afcb9db3"
+}

@@ -1,0 +1,16 @@
+{
+  "doc_id": "syntax_b3370496cde1",
+  "title": "Examples \u200b",
+  "content": "arguments can be provided to --select dbt run --select \"my_first_model my_second_model\" # select my_model and all of its children dbt run --select \"my_model+\" # select my_model, its children, and the parents of its children dbt run --select @my_model # these arguments can be projects, models, directory paths, tags, or sources dbt run --select \"tag:nightly my_model finance.base.*\" # use methods and intersections for more complex selectors dbt run --select \"path:marts/finance,tag:nightly,config.materialized:table\" # combine a named selector with another method dbt run --select \"selector:staging,tag:nightly\"``` As your selection logic gets more complex, and becomes unwieldly to type out as command-line arguments, consider using a yaml selector .",
+  "section_type": "reference",
+  "source_system": "dbt",
+  "heading_depth": 3,
+  "chunk_position": 0.725,
+  "url": "https://docs.getdbt.com/reference/node-selection/syntax",
+  "url_depth": 3,
+  "has_code_block": true,
+  "has_table": false,
+  "doc_length_tokens": 103,
+  "last_updated": null,
+  "parent_doc_id": "syntax_4696531ebbff"
+}

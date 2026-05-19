@@ -1,0 +1,16 @@
+{
+  "doc_id": "warehouses-considerations_127f518e9af6",
+  "title": "Automating warehouse suspension \u00b6",
+  "content": "billing. This will help keep your warehouses from running (and consuming credits) when not in use. However, the value you set should match the gaps, if any, in your query workload. For example, if you have regular gaps of 2 or 3 minutes\nbetween incoming queries, it doesn\u2019t make sense to set auto-suspend to 1 or 2 minutes because your warehouse will be in a continual state\nof suspending and resuming (if auto-resume is also enabled) and each time it resumes, you are billed for the minimum credit usage (that is, 60 seconds). You might want to consider disabling auto-suspend for a warehouse if: You have a heavy, steady workload for the warehouse. You require the warehouse to be available with no delay or lag time. Warehouse provisioning is generally very fast (e.g. 1 or 2\nseconds); however, depending on the size of the warehouse and the availability of compute resources to provision, it can take longer. You might want to consider disabling auto-suspend for a warehouse if: You have a heavy, steady workload for the warehouse. You require the warehouse to be available with no delay or lag time. Warehouse provisioning is generally very fast (e.g. 1 or 2\nseconds); however, depending on the size of the warehouse and the availability of compute resources to provision, it can take longer. You have a heavy, steady workload for the warehouse. You require the warehouse to be available with no delay or lag time. Warehouse provisioning is generally very fast (e.g. 1 or 2\nseconds); however, depending on the size of the warehouse and the availability of compute resources to provision, it can take longer. Important If you choose to disable auto-suspend, carefully consider the costs associated with running a warehouse continually, even when the\nwarehouse is not processing queries. The costs can be significant, especially for larger warehouses (X-Large, 2X-Large, etc.). To disable auto-suspend, you must explicitly select Never in the web interface, or specify 0 or NULL in SQL. ```0``` ```NULL```",
+  "section_type": "guide",
+  "source_system": "snowflake",
+  "heading_depth": 3,
+  "chunk_position": 0.6786,
+  "url": "https://docs.snowflake.com/en/user-guide/warehouses-considerations",
+  "url_depth": 3,
+  "has_code_block": true,
+  "has_table": false,
+  "doc_length_tokens": 332,
+  "last_updated": null,
+  "parent_doc_id": "warehouses-considerations_4be2ed55638b"
+}

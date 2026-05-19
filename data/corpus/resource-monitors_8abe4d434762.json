@@ -1,0 +1,16 @@
+{
+  "doc_id": "resource-monitors_8abe4d434762",
+  "title": "Creating a resource monitor with a custom schedule \u00b6",
+  "content": "by using the Range tab. Note If you choose to end monitoring at a specified date and time, all assigned warehouses are suspended on that date and time even\nif the credit quota has not been reached. A notification is sent when this occurs that states the resource monitor has reached\na percentage of its quota and has triggered a suspend immediate action. The percentage of the quota reflects the number\nof used credits in the current interval up to the end date and might not be a threshold you specified. You can also customize the specified interval for monitoring. Select Resets and you can select from the following periodic\nintervals at which to reset the credit quota: Monthly Daily Weekly Yearly Never Monthly Daily Weekly Yearly Never For Actions , choose which notifications to enable by entering a threshold next to the option. You must select at\nleast one option. Select Add to create additional notifications. You can specify up to five notify actions. For Actions , choose which notifications to enable by entering a threshold next to the option. You must select at\nleast one option. Select Add to create additional notifications. You can specify up to five notify actions. For Actions and Notifications , enable a given action or notification by entering a threshold next to the option.\nYou must select at least one option. Select +Add more notification thresholds to create additional notifications. You can specify up to five notify actions. For Actions and Notifications , enable a given action or notification by entering a threshold next to the option.\nYou must select at least one option. Select +Add more notification thresholds to create additional notifications. You can specify up to five notify actions. Execute a CREATE RESOURCE MONITOR command, with one or more of the following scheduling properties: FREQUENCY START_TIMESTAMP END_TIMESTAMP FREQUENCY START_TIMESTAMP END_TIMESTAMP For example: To create an account-level resource monitor that starts immediately (based on the current timestamp), resets monthly on the same day,",
+  "section_type": "guide",
+  "source_system": "snowflake",
+  "heading_depth": 3,
+  "chunk_position": 0.7,
+  "url": "https://docs.snowflake.com/en/user-guide/resource-monitors",
+  "url_depth": 3,
+  "has_code_block": false,
+  "has_table": false,
+  "doc_length_tokens": 331,
+  "last_updated": null,
+  "parent_doc_id": "resource-monitors_b5d67d8bad28"
+}

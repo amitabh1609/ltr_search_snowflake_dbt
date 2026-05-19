@@ -1,0 +1,16 @@
+{
+  "doc_id": "cost-exploring-compute_e6fc6c4a0695",
+  "title": "Compute for Snowpipe and Snowpipe Streaming \u00b6",
+  "content": "daily averages over the year so you can investigate spikes or unexpected changes in consumption. ```WITH credits_by_day AS ( SELECT TO_DATE ( start_time ) AS date , SUM ( credits_used ) AS credits_used FROM snowflake . account_usage . pipe_usage_history WHERE start_time > = DATEADD ( year , - 1 , CURRENT_TIMESTAMP ( ) ) GROUP BY 1 ORDER BY 2 DESC ) SELECT DATE_TRUNC ( 'week' , date ) , AVG ( credits_used ) AS avg_daily_credits FROM credits_by_day GROUP BY 1 ORDER BY 1 ;``` This query lists the current credit usage for Snowpipe Streaming, including both Snowpipe Streaming compute and client costs. ```SELECT start_time , end_time , SUM ( credits_used ) AS total_credits , name , IFF ( CONTAINS ( name , ':' ) , 'streaming client cost' , 'streaming compute cost' ) AS streaming_cost_type FROM SNOWFLAKE . ACCOUNT_USAGE . METERING_HISTORY WHERE service_type = 'SNOWPIPE_STREAMING' GROUP BY ALL ;```",
+  "section_type": "guide",
+  "source_system": "snowflake",
+  "heading_depth": 4,
+  "chunk_position": 0.5167,
+  "url": "https://docs.snowflake.com/en/user-guide/cost-exploring-compute",
+  "url_depth": 3,
+  "has_code_block": true,
+  "has_table": false,
+  "doc_length_tokens": 150,
+  "last_updated": null,
+  "parent_doc_id": "cost-exploring-compute_3adfcdc7b0e3"
+}

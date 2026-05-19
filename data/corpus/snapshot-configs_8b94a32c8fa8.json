@@ -1,0 +1,16 @@
+{
+  "doc_id": "snapshot-configs_8b94a32c8fa8",
+  "title": "Snapshot configurations",
+  "content": ". Confirm if the snapshot run completes without errors, the new columns are created, and historical logic behaves as you\u2019d expect. The table should look like this: id start_date end_date updated_at 1 2024-10-01 09:00:00 2024-10-03 08:00:00 2024-10-01 09:00:00 2 2024-10-03 08:00:00 9999-12-31 00:00:00 2024-10-03 08:00:00 3 2024-10-02 11:15:00 9999-12-31 00:00:00 2024-10-02 11:15:00 Loading table... Note: The end_date column (defined by snapshot_meta_column_names ) uses the configured value from dbt_valid_to_current (9999-12-31) for newly inserted records, instead of the default NULL . Existing records will have NULL for end_date . warning If you use one of the latest configs, such as dbt_valid_to_current , without migrating your data, you may have mixed old and new data, leading to an incorrect downstream result. General configurations \u200b General configurations provide broader operational settings applicable across multiple resource types. Like resource-specific configurations, these can also be set in the project file, property files, or within resource-specific files. Project file Property file SQL file config dbt_project.yml info Starting from the dbt Latest release track and dbt Core v1.9, defining snapshots in a .sql file using a config block is a legacy method. You can define snapshots in properties YAML files using the latest snapshot-specific configurations . For new snapshots, we recommend using these latest configs. If applying them to existing snapshots, you'll need to migrate over. Configuring snapshots \u200b Snapshots can be configured in multiple ways: Snapshot configurations are applied hierarchically in the order above with higher taking precedence. You can also apply data tests to snapshots using the tests property . Examples \u200b Apply configurations to all snapshots \u200b To apply a configuration to all snapshots, including those in any installed packages , nest the configuration directly under the snapshots key: dbt_project.yml snapshots : +unique_key : id Apply configurations to all snapshots in your project \u200b To apply a configuration to all snapshots in your project only (for example, excluding any snapshots in installed packages), provide your project name as part of the resource path. For a project named jaffle_shop : dbt_project.yml snapshots : jaffle_shop : +unique_key : id Similarly, you can use the name of an installed package to configure snapshots in that package",
+  "section_type": "reference",
+  "source_system": "dbt",
+  "heading_depth": 1,
+  "chunk_position": 0.1111,
+  "url": "https://docs.getdbt.com/reference/snapshot-configs",
+  "url_depth": 2,
+  "has_code_block": false,
+  "has_table": false,
+  "doc_length_tokens": 358,
+  "last_updated": null,
+  "parent_doc_id": "snapshot-configs_c6946ebce9c5"
+}

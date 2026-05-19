@@ -1,0 +1,16 @@
+{
+  "doc_id": "tasks-intro_4789627b95ab",
+  "title": "Recommendations for choosing a compute model \u00b6",
+  "content": "The following table describes various factors that can help you decide when to use serverless tasks versus user-managed tasks: Category Serverless tasks User-managed tasks Notes Number, duration, and predictability of concurrent task workloads Recommended for under-utilized warehouses with too few tasks running concurrently, or completing quickly. Tasks with relatively stable runs are good candidates for serverless tasks. Recommended for fully utilized warehouses with multiple concurrent tasks. Also recommended for unpredictable loads on compute resources. Multi-cluster warehouses with auto-suspend and auto-resume enabled could help moderate your credit consumption. For serverless tasks, Snowflake bills your account based on the actual compute resource usage. For user-managed tasks, billing for warehouses is based on warehouse size, with a 60-second minimum each time the warehouse is\nresumed. Schedule interval Recommended when adherence to the schedule interval is highly important. If a run of a standalone task or scheduled task graph exceeds the interval, Snowflake increases the size of the compute resources. Recommended when adherence to the schedule interval is less important. Schedule interval refers to the interval of time between scheduled runs of a standalone task or the root task in\na task graph. Increasing the compute resources can reduce the runtime of some, but not all, SQL code.\nIt doesn\u2019t ensure a task run is completed within the batch window. Recommended for under-utilized warehouses with too few tasks running concurrently, or completing quickly. Tasks with relatively stable runs are good candidates for serverless tasks. Recommended for fully utilized warehouses with multiple concurrent tasks. Also recommended for unpredictable loads on compute resources. Multi-cluster warehouses with auto-suspend and auto-resume enabled could help moderate your credit consumption. For serverless tasks, Snowflake bills your account based on the actual compute resource usage. For user-managed tasks, billing for warehouses is based on warehouse size, with a 60-second minimum each time the warehouse is\nresumed. Recommended when adherence to the schedule interval is highly important. If a run of a standalone task or scheduled task graph exceeds the interval, Snowflake increases the size of the compute resources. Schedule interval refers to the interval of time between scheduled runs of a standalone task or the root task in",
+  "section_type": "guide",
+  "source_system": "snowflake",
+  "heading_depth": 3,
+  "chunk_position": 0.25,
+  "url": "https://docs.snowflake.com/en/user-guide/tasks-intro",
+  "url_depth": 3,
+  "has_code_block": false,
+  "has_table": false,
+  "doc_length_tokens": 357,
+  "last_updated": null,
+  "parent_doc_id": "tasks-intro_22cdaf82db39"
+}

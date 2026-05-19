@@ -1,0 +1,16 @@
+{
+  "doc_id": "cost-exploring-compute_81cea8336a49",
+  "title": "Exploring compute cost \u00b6",
+  "content": "Total compute cost consists of the overall use of: Virtual warehouses (user-managed compute resources) Serverless features such as Automatic Clustering and Snowpipe that use Snowflake-managed compute resources Cloud services layer of the Snowflake architecture vCPU usage for Openflow BYOC cost and scaling considerations and Openflow Snowflake Deployment cost and scaling considerations .\nSee Openflow components for more information about Openflow components including runtimes. Virtual warehouses (user-managed compute resources) Serverless features such as Automatic Clustering and Snowpipe that use Snowflake-managed compute resources Cloud services layer of the Snowflake architecture vCPU usage for Openflow BYOC cost and scaling considerations and Openflow Snowflake Deployment cost and scaling considerations .\nSee Openflow components for more information about Openflow components including runtimes. This topic describes how to gain insight into historical compute costs using Snowsight , or by writing queries against views in\nthe ACCOUNT_USAGE and ORGANIZATION_USAGE schemas.\nSnowsight allows you to quickly and easily obtain information about cost from a visual dashboard. Queries against the usage views\nallow you to drill down into cost data and can help generate custom reports and dashboards. If you need more information about how compute costs are incurred, refer to Understanding compute cost . Note The cloud services layer consumes credits, but not all of those credits are actually billed. Usage for cloud services is charged only if\nthe daily consumption of cloud services exceeds 10% of the daily usage of virtual warehouses. Snowsight and a majority of views\nshow the total number of credits consumed by warehouses, serverless features, and cloud services without accounting for this daily\nadjustment to cloud services. To determine how many credits were actually billed for compute costs, run queries against the METERING_DAILY_HISTORY view .",
+  "section_type": "guide",
+  "source_system": "snowflake",
+  "heading_depth": 1,
+  "chunk_position": 0.0333,
+  "url": "https://docs.snowflake.com/en/user-guide/cost-exploring-compute",
+  "url_depth": 3,
+  "has_code_block": false,
+  "has_table": false,
+  "doc_length_tokens": 282,
+  "last_updated": null,
+  "parent_doc_id": "cost-exploring-compute_3adfcdc7b0e3"
+}

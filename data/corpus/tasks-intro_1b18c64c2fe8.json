@@ -1,0 +1,16 @@
+{
+  "doc_id": "tasks-intro_1b18c64c2fe8",
+  "title": "Recommendations for choosing a compute model \u00b6",
+  "content": "a task graph. Increasing the compute resources can reduce the runtime of some, but not all, SQL code.\nIt doesn\u2019t ensure a task run is completed within the batch window. The maximum size for a serverless task run is equivalent to an XXLARGE warehouse.\nIf a task workload requires a larger warehouse, create a user-managed task with a warehouse of the required size.",
+  "section_type": "guide",
+  "source_system": "snowflake",
+  "heading_depth": 3,
+  "chunk_position": 0.2604,
+  "url": "https://docs.snowflake.com/en/user-guide/tasks-intro",
+  "url_depth": 3,
+  "has_code_block": false,
+  "has_table": false,
+  "doc_length_tokens": 63,
+  "last_updated": null,
+  "parent_doc_id": "tasks-intro_22cdaf82db39"
+}

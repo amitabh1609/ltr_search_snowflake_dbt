@@ -1,0 +1,16 @@
+{
+  "doc_id": "snowflake-configs_1eac47e5b09f",
+  "title": "Troubleshooting dynamic tables \u200b",
+  "content": "If your dynamic table model fails to rerun with the following error message after the initial execution: ```SnowflakeDynamicTableConfig . __init__ ( ) missing 6 required positional arguments: 'name' , 'schema_name' , 'database_name' , 'query' , 'target_lag' , and 'snowflake_warehouse'``` ```SnowflakeDynamicTableConfig . __init__ ( ) missing 6 required positional arguments: 'name' , 'schema_name' , 'database_name' , 'query' , 'target_lag' , and 'snowflake_warehouse'``` Ensure that QUOTED_IDENTIFIERS_IGNORE_CASE on your account is set to FALSE . ```QUOTED_IDENTIFIERS_IGNORE_CASE``` ```FALSE```",
+  "section_type": "reference",
+  "source_system": "dbt",
+  "heading_depth": 3,
+  "chunk_position": 0.1935,
+  "url": "https://docs.getdbt.com/reference/resource-configs/snowflake-configs",
+  "url_depth": 3,
+  "has_code_block": true,
+  "has_table": false,
+  "doc_length_tokens": 74,
+  "last_updated": null,
+  "parent_doc_id": "snowflake-configs_630692246a83"
+}

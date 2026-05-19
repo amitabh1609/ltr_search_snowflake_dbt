@@ -1,0 +1,16 @@
+{
+  "doc_id": "strategy_9c515f1e5fd4",
+  "title": "Advanced: define and use custom snapshot strategy \u200b",
+  "content": "Behind the scenes, snapshot strategies are implemented as macros, named snapshot_<strategy>_strategy ```snapshot_<strategy>_strategy``` Source code for the timestamp strategy Source code for the check strategy Source code for the timestamp strategy Source code for the check strategy It's possible to implement your own snapshot strategy by adding a macro with the same naming pattern to your project. For example, you might choose to create a strategy which records hard deletes, named timestamp_with_deletes . ```timestamp_with_deletes``` Create a macro named snapshot_timestamp_with_deletes_strategy . Use the existing code as a guide and adjust as needed. Use this strategy via the strategy configuration: Create a macro named snapshot_timestamp_with_deletes_strategy . Use the existing code as a guide and adjust as needed. ```snapshot_timestamp_with_deletes_strategy``` Use this strategy via the strategy configuration: ```strategy```",
+  "section_type": "reference",
+  "source_system": "dbt",
+  "heading_depth": 3,
+  "chunk_position": 0.6667,
+  "url": "https://docs.getdbt.com/reference/resource-configs/strategy",
+  "url_depth": 3,
+  "has_code_block": true,
+  "has_table": false,
+  "doc_length_tokens": 123,
+  "last_updated": null,
+  "parent_doc_id": "strategy_937dc0407aed"
+}

@@ -1,0 +1,16 @@
+{
+  "doc_id": "credits_5b2c59ea3385",
+  "title": "How are costs incurred? \u00b6",
+  "content": "resources rather than virtual warehouses. To minimize cost, these serverless compute resources are automatically resized and scaled\nup or down by Snowflake as required for each workload. Cloud Services Compute : The cloud services layer of the Snowflake architecture consumes credits as it performs behind-the-scenes\ntasks such as authentication, metadata management, and access control. Usage of the cloud services layer is charged only if the daily\nconsumption of cloud services resources exceeds 10% of the daily warehouse usage. For more details about compute costs, see Understanding compute cost . The monthly cost for storing data in Snowflake is based on a flat rate per terabyte (TB). For the current rate, which\nvaries depending on your type of account (Capacity or On Demand) and region (US or EU), see the Snowflake Pricing Guide . Storage is calculated monthly based on the average number of on-disk bytes stored each day in your Snowflake account. For more details about storage costs, see Understanding storage cost . Snowflake does not charge data ingress fees to bring data into your account, but does charge for data egress. Snowflake charges a per-terabyte fee when you transfer data from a Snowflake account into a different region on the same cloud platform or into a completely different cloud platform. This fee for data egress depends on the region where your Snowflake account is hosted. For details,\nsee the Snowflake Pricing Guide . For more details about data transfer costs, see Understanding data transfer cost .",
+  "section_type": "guide",
+  "source_system": "snowflake",
+  "heading_depth": 2,
+  "chunk_position": 0.625,
+  "url": "https://docs.snowflake.com/en/user-guide/credits",
+  "url_depth": 3,
+  "has_code_block": false,
+  "has_table": false,
+  "doc_length_tokens": 247,
+  "last_updated": null,
+  "parent_doc_id": "credits_704ffa143180"
+}

@@ -1,0 +1,16 @@
+{
+  "doc_id": "data-types_077fc7c5d5b0",
+  "title": "SQL data types reference \u00b6",
+  "content": "call this explicit casting . In other cases, data types are converted automatically, such as when adding a float and an integer. We call this implicit casting (or coercion ). In Snowflake, data types are\nautomatically coerced whenever necessary and possible. For more information about explicit and implicit casting, see Data type conversion . For more information about Snowflake data types, see the following topics: Summary of data types Numeric data types String & binary data types Logical data types Date & time data types Semi-structured data types Structured data types Unstructured data types Geospatial data types UUID data type Vector data types User-defined types Unsupported data types Data type conversion Summary of data types Numeric data types String & binary data types Logical data types Date & time data types Semi-structured data types Structured data types Unstructured data types Geospatial data types UUID data type Vector data types User-defined types Unsupported data types Data type conversion Was this page helpful? Related content Numeric data types String & binary data types Logical data types Date & time data types Semi-structured data types Structured data types Unstructured data types Geospatial data types UUID data type Vector data types User-defined types Unsupported data types Data type conversion Conversion functions Unstructured Data Numeric data types String & binary data types Logical data types Date & time data types Semi-structured data types Structured data types Unstructured data types Geospatial data types UUID data type Vector data types User-defined types Unsupported data types Data type conversion Conversion functions Unstructured Data",
+  "section_type": "reference",
+  "source_system": "snowflake",
+  "heading_depth": 1,
+  "chunk_position": 0.75,
+  "url": "https://docs.snowflake.com/en/sql-reference/data-types",
+  "url_depth": 3,
+  "has_code_block": false,
+  "has_table": false,
+  "doc_length_tokens": 255,
+  "last_updated": null,
+  "parent_doc_id": "data-types_3f6e803b7539"
+}

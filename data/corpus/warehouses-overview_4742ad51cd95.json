@@ -1,0 +1,16 @@
+{
+  "doc_id": "warehouses-overview_4742ad51cd95",
+  "title": "Impact on credit usage and billing \u00b6",
+  "content": "As shown in the above table, there is a doubling of credit usage as you increase in size to the next larger warehouse size for each full\nhour that the warehouse runs; however, note that Snowflake utilizes per-second billing (with a 60-second minimum each time the warehouse\nstarts) so warehouses are billed only for the credits they actually consume. The total number of credits billed depends on how long the warehouse runs continuously. For comparison purposes, the following table shows\nthe billing totals for three different size Gen1 standard warehouses based on their running time (totals rounded to the nearest 1000th of a credit): Running\u00a0Time Credits (X-Small) Credits (X-Large) Credits (5X-Large) 0-60 seconds 0.017 0.267 4.268 61 seconds 0.017 0.271 4.336 2 minutes 0.033 0.533 8.532 10 minutes 0.167 2.667 42.668 1 hour 1.000 16.000 256.000 Credits (X-Small) Credits (X-Large) Credits (5X-Large) Note For a multi-cluster warehouse , the number of credits billed is calculated based on the\nwarehouse size and the number of clusters that run within the time period. For example, if a 3X-Large multi-cluster warehouse runs 1 cluster for one full hour and then runs 2 clusters for the next full hour, the total number of credits billed would be 192 (i.e. 64 + 128). Multi-cluster warehouses are an Enterprise Edition feature. For a multi-cluster warehouse , the number of credits billed is calculated based on the\nwarehouse size and the number of clusters that run within the time period. For example, if a 3X-Large multi-cluster warehouse runs 1 cluster for one full hour and then runs 2 clusters for the next full hour, the total number of credits billed would be 192 (i.e. 64 + 128). Multi-cluster warehouses are an Enterprise Edition feature. For a multi-cluster warehouse , the number of credits billed is calculated based on the\nwarehouse size and the number of clusters that run within the time period. For example, if a 3X-Large multi-cluster warehouse runs 1 cluster for one full hour and then runs 2 clusters for the next full hour, the total number of credits billed would be 192 (i.e. 64 + 128). Multi-cluster warehouses are an Enterprise Edition feature.",
+  "section_type": "guide",
+  "source_system": "snowflake",
+  "heading_depth": 3,
+  "chunk_position": 0.25,
+  "url": "https://docs.snowflake.com/en/user-guide/warehouses-overview",
+  "url_depth": 3,
+  "has_code_block": false,
+  "has_table": false,
+  "doc_length_tokens": 360,
+  "last_updated": null,
+  "parent_doc_id": "warehouses-overview_bd9b5536b57f"
+}

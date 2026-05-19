@@ -1,0 +1,16 @@
+{
+  "doc_id": "source-configs_4f66cf12e645",
+  "title": "Configure source freshness \u200b",
+  "content": "Use a freshness block to define expectations about how frequently a table is updated with new data, and to raise warnings and errors when those expectation are not met. ```freshness``` dbt compares the most recently updated timestamp calculated from a column, warehouse metadata, or custom query against the current timestamp when the freshness check is running. You can provide one or both of the warn_after and error_after parameters. If neither is provided, then dbt will not calculate freshness snapshots for the tables in this source. For more information, see freshness . ```warn_after``` ```error_after``` See the following example of a dbt_project.yml file using the freshness config: ```dbt_project.yml``` ```freshness``` ```sources : <resource-path> : + freshness : warn_after : count : 4 period : hour``` ```sources : <resource-path> : + freshness : warn_after : count : 4 period : hour```",
+  "section_type": "reference",
+  "source_system": "dbt",
+  "heading_depth": 4,
+  "chunk_position": 0.75,
+  "url": "https://docs.getdbt.com/reference/source-configs",
+  "url_depth": 2,
+  "has_code_block": true,
+  "has_table": false,
+  "doc_length_tokens": 137,
+  "last_updated": null,
+  "parent_doc_id": "source-configs_805ca540df3c"
+}

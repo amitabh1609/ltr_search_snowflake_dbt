@@ -1,0 +1,16 @@
+{
+  "doc_id": "resource-monitors_0efbba2c8c57",
+  "title": "Creating a resource monitor with a default schedule \u00b6",
+  "content": "You can create a resource monitor that uses the default schedule using the web interface or SQL. Note Only users with the ACCOUNTADMIN role can create resource monitors. Sign in to Snowsight . In the navigation menu, select Admin \u00bb Cost management . Select Resource Monitors , then select + Resource Monitor . For Name , enter a name for the resource monitor. For Credit Quota , enter the number of credits for each specified interval. Select the Monitor Type . Choose Account to create an account monitor or\nchoose Warehouse to select the warehouses to monitor. For Actions , choose which notifications to enable by entering a threshold next to the option. You must select at\nleast one option. Select Add to create additional notifications. You can specify up to five notify actions. Sign in to Snowsight . Sign in to Snowsight . In the navigation menu, select Admin \u00bb Cost management . In the navigation menu, select Admin \u00bb Cost management . Select Resource Monitors , then select + Resource Monitor . Select Resource Monitors , then select + Resource Monitor . For Name , enter a name for the resource monitor. For Name , enter a name for the resource monitor. For Credit Quota , enter the number of credits for each specified interval. For Credit Quota , enter the number of credits for each specified interval. Select the Monitor Type . Choose Account to create an account monitor or\nchoose Warehouse to select the warehouses to monitor. Select the Monitor Type . Choose Account to create an account monitor or\nchoose Warehouse to select the warehouses to monitor. For Actions , choose which notifications to enable by entering a threshold next to the option. You must select at\nleast one option. Select Add to create additional notifications. You can specify up to five notify actions. For Actions , choose which notifications to enable by entering a threshold next to the option. You must select at",
+  "section_type": "guide",
+  "source_system": "snowflake",
+  "heading_depth": 3,
+  "chunk_position": 0.6364,
+  "url": "https://docs.snowflake.com/en/user-guide/resource-monitors",
+  "url_depth": 3,
+  "has_code_block": false,
+  "has_table": false,
+  "doc_length_tokens": 329,
+  "last_updated": null,
+  "parent_doc_id": "resource-monitors_b5d67d8bad28"
+}

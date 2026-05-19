@@ -1,0 +1,16 @@
+{
+  "doc_id": "incremental-models_fb6e8a02ea58",
+  "title": "About incremental_predicates \u200b",
+  "content": "incremental_predicates is an advanced use of incremental models, where data volume is large enough to justify additional investments in performance. This config accepts a list of any valid SQL expression(s). dbt does not check the syntax of the SQL statements. ```incremental_predicates``` This an example of a model configuration in a yml file you might expect to see on Snowflake: ```yml``` ```models : - name : my_incremental_model config : materialized : incremental unique_key : id # this will affect how the data is stored on disk, and indexed to limit scans cluster_by : [ 'session_start' ] incremental_strategy : merge # this limits the scan of the existing table to the last 7 days of data incremental_predicates : [ \"DBT_INTERNAL_DEST.session_start > dateadd(day, -7, current_date)\" ] # `incremental_predicates` accepts a list of SQL statements. # `DBT_INTERNAL_DEST` and `DBT_INTERNAL_SOURCE` are the standard aliases for the target table and temporary table, respectively, during an incremental run using the merge strategy.``` ```models : - name : my_incremental_model config : materialized : incremental unique_key : id # this will affect how the data is stored on disk, and indexed to limit scans cluster_by : [ 'session_start' ] incremental_strategy : merge # this limits the scan of the existing table to the last 7 days of data incremental_predicates : [ \"DBT_INTERNAL_DEST.session_start > dateadd(day, -7, current_date)\" ] # `incremental_predicates` accepts a list of SQL statements. # `DBT_INTERNAL_DEST` and `DBT_INTERNAL_SOURCE` are the standard aliases for the target table and temporary table, respectively, during an incremental run using the merge strategy.``` Alternatively, here are the same configurations configured within a model file: ```-- in models/my_incremental_model.sql {{ config ( materialized = 'incremental' , unique_key = 'id' , cluster_by = [ 'session_start' ] , incremental_strategy = 'merge' , incremental_predicates = [ \"DBT_INTERNAL_DEST.session_start > dateadd(day, -7, current_date)\" ] ) }} . . .``` ```-- in models/my_incremental_model.sql {{ config ( materialized = 'incremental' , unique_key = 'id' , cluster_by = [ 'session_start' ] , incremental_strategy = 'merge' , incremental_predicates = [ \"DBT_INTERNAL_DEST.session_start > dateadd(day, -7, current_date)\" ] ) }} .",
+  "section_type": "guide",
+  "source_system": "dbt",
+  "heading_depth": 3,
+  "chunk_position": 0.4167,
+  "url": "https://docs.getdbt.com/docs/build/incremental-models",
+  "url_depth": 3,
+  "has_code_block": true,
+  "has_table": false,
+  "doc_length_tokens": 335,
+  "last_updated": null,
+  "parent_doc_id": "incremental-models_331abe84434e"
+}

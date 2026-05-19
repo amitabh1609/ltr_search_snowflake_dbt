@@ -1,0 +1,16 @@
+{
+  "doc_id": "source-configs_36bf3b4c0527",
+  "title": "Configuring sources \u200b",
+  "content": "Sources can be configured via a config: block within their .yml definitions, or from the dbt_project.yml file under the sources: key. This configuration is most useful for configuring sources imported from a package . ```config:``` ```.yml``` ```dbt_project.yml``` ```sources:``` You can disable sources imported from a package to prevent them from rendering in the documentation, or to prevent source freshness checks from running on source tables imported from packages. Note : To disable a source table nested in a properties YAML file in a subfolder, you will need to supply the subfolder(s) within the path to that properties YAML file, as well as the source name and the table name in the project YAML file ( dbt_project.yml ). The following example shows how to disable a source table nested in a properties YAML file in a subfolder: dbt_project.yml Note : To disable a source table nested in a properties YAML file in a subfolder, you will need to supply the subfolder(s) within the path to that properties YAML file, as well as the source name and the table name in the project YAML file ( dbt_project.yml ). The following example shows how to disable a source table nested in a properties YAML file in a subfolder: dbt_project.yml Note : To disable a source table nested in a properties YAML file in a subfolder, you will need to supply the subfolder(s) within the path to that properties YAML file, as well as the source name and the table name in the project YAML file ( dbt_project.yml ). The following example shows how to disable a source table nested in a properties YAML file in a subfolder: ```dbt_project.yml```",
+  "section_type": "reference",
+  "source_system": "dbt",
+  "heading_depth": 2,
+  "chunk_position": 0.1667,
+  "url": "https://docs.getdbt.com/reference/source-configs",
+  "url_depth": 2,
+  "has_code_block": true,
+  "has_table": false,
+  "doc_length_tokens": 275,
+  "last_updated": null,
+  "parent_doc_id": "source-configs_805ca540df3c"
+}

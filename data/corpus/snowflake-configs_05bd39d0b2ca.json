@@ -1,0 +1,16 @@
+{
+  "doc_id": "snowflake-configs_05bd39d0b2ca",
+  "title": "Merge behavior (incremental models) \u200b",
+  "content": ". ```insert_overwrite``` ```truncate``` ```insert``` ```overwrite_columns``` ```INSERT OVERWRITE``` microbatch ```microbatch``` Snowflake's merge statement fails with a \"nondeterministic merge\" error if the unique_key specified in your model config is not actually unique. If you encounter this error, you can instruct dbt to use a two-step incremental approach by setting the incremental_strategy config for your model to delete+insert . ```merge``` ```unique_key``` ```incremental_strategy``` ```delete+insert```",
+  "section_type": "reference",
+  "source_system": "dbt",
+  "heading_depth": 2,
+  "chunk_position": 0.5968,
+  "url": "https://docs.getdbt.com/reference/resource-configs/snowflake-configs",
+  "url_depth": 3,
+  "has_code_block": true,
+  "has_table": false,
+  "doc_length_tokens": 60,
+  "last_updated": null,
+  "parent_doc_id": "snowflake-configs_630692246a83"
+}

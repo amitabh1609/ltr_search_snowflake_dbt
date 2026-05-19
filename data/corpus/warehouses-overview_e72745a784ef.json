@@ -1,0 +1,16 @@
+{
+  "doc_id": "warehouses-overview_e72745a784ef",
+  "title": "Larger warehouse sizes \u00b6",
+  "content": "Larger warehouse sizes 5X-Large and 6X-Large are generally available in all Amazon Web Services (AWS) and Microsoft Azure regions. Larger warehouse sizes are in preview in US Government regions (requires FIPS support on ARM).",
+  "section_type": "guide",
+  "source_system": "snowflake",
+  "heading_depth": 3,
+  "chunk_position": 0.1875,
+  "url": "https://docs.snowflake.com/en/user-guide/warehouses-overview",
+  "url_depth": 3,
+  "has_code_block": false,
+  "has_table": false,
+  "doc_length_tokens": 34,
+  "last_updated": null,
+  "parent_doc_id": "warehouses-overview_bd9b5536b57f"
+}

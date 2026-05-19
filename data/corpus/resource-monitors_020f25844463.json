@@ -1,0 +1,16 @@
+{
+  "doc_id": "resource-monitors_020f25844463",
+  "title": "Setting a resource monitor for your account \u00b6",
+  "content": "usage by the Snowflake-provided warehouses for serverless features (for example, Snowpipe , Automatic Clustering , and materialized views ). A warehouse-level resource monitor can monitor, but cannot suspend, credit usage by cloud services. The monitor can only\nsuspend the user-managed virtual warehouses created in your account. After a user-managed virtual warehouse is suspended, subsequent\nqueries run against that warehouse can still result in additional cloud services costs. For more information about credit usage for cloud\nservices, see Cloud service credit usage . An account-level resource monitor only controls the virtual warehouses explicitly created in your account; it does not control credit\nusage by the Snowflake-provided warehouses for serverless features (for example, Snowpipe , Automatic Clustering , and materialized views ). A warehouse-level resource monitor can monitor, but cannot suspend, credit usage by cloud services. The monitor can only\nsuspend the user-managed virtual warehouses created in your account. After a user-managed virtual warehouse is suspended, subsequent\nqueries run against that warehouse can still result in additional cloud services costs. For more information about credit usage for cloud\nservices, see Cloud service credit usage .",
+  "section_type": "guide",
+  "source_system": "snowflake",
+  "heading_depth": 2,
+  "chunk_position": 0.8523,
+  "url": "https://docs.snowflake.com/en/user-guide/resource-monitors",
+  "url_depth": 3,
+  "has_code_block": false,
+  "has_table": false,
+  "doc_length_tokens": 183,
+  "last_updated": null,
+  "parent_doc_id": "resource-monitors_b5d67d8bad28"
+}

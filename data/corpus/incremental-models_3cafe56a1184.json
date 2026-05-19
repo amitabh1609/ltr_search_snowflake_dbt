@@ -1,0 +1,16 @@
+{
+  "doc_id": "incremental-models_3cafe56a1184",
+  "title": "Default behavior \u200b",
+  "content": "This is the behavior of on_schema_change: ignore , which is set by default. ```on_schema_change: ignore``` If you add a column to your incremental model, and execute a dbt run , this column will not appear in your target table. ```dbt run``` If you remove a column from your incremental model and execute a dbt run , dbt run will fail. ```dbt run``` ```dbt run``` Instead, whenever the logic of your incremental changes, execute a full-refresh run of both your incremental model and any downstream models. Was this page helpful? Yes No Privacy policy Create a GitHub issue This site is protected by reCAPTCHA and the Google Privacy Policy and Terms of Service apply.",
+  "section_type": "guide",
+  "source_system": "dbt",
+  "heading_depth": 3,
+  "chunk_position": 0.8333,
+  "url": "https://docs.getdbt.com/docs/build/incremental-models",
+  "url_depth": 3,
+  "has_code_block": true,
+  "has_table": false,
+  "doc_length_tokens": 113,
+  "last_updated": null,
+  "parent_doc_id": "incremental-models_331abe84434e"
+}

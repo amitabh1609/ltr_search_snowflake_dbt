@@ -1,0 +1,16 @@
+{
+  "doc_id": "model-configs_a4b1736795ef",
+  "title": "General configurations \u200b",
+  "content": "General configurations provide broader operational settings applicable across multiple resource types. Like resource-specific configurations, these can also be set in the project file, property files, or within resource-specific files. Project file Property file SQL file config Project file Property file SQL file config Property file SQL file config SQL file config",
+  "section_type": "reference",
+  "source_system": "dbt",
+  "heading_depth": 3,
+  "chunk_position": 0.3333,
+  "url": "https://docs.getdbt.com/reference/model-configs",
+  "url_depth": 2,
+  "has_code_block": false,
+  "has_table": false,
+  "doc_length_tokens": 51,
+  "last_updated": null,
+  "parent_doc_id": "model-configs_b65d36012b1d"
+}

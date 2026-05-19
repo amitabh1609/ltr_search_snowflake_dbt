@@ -1,0 +1,16 @@
+{
+  "doc_id": "credits_f697d1ce876a",
+  "title": "Total cost example \u00b6",
+  "content": "week using a Medium Standard virtual warehouse. Runs a complex weekly report every Friday. This report takes approximately 2 hours to run on a 2X-Large standard warehouse. Data Loading Requirements Parameter Customer Requirement Configuration Cost Loading Window 24 x 7 x 365 Small Standard Virtual Warehouse (2 credits/hr) 1,488 credits (2 credits/hr x 24 hours per day x 31 days per month) Storage Requirements Data set size (per month) 65 TB (after compression) Compute Requirements Parameter Customer Requirement Configuration Cost Finance Users 5 Users, 8am-5pm (9 hours) Large Standard Virtual Warehouse (8 credits/hr) 1,440     credits (8 credits/hr x 9 hours per day x 20 days per month) Sales Users 12 Users, 16 hour time slot Medium Standard Virtual Warehouse (4 credits/hr) 1,280     (4 credits/hr x 16 hours per day x 20 days per month) Complex Query Users 1 User, 2 hours/day 2X Standard Virtual Warehouse (32 credits/hr) 256       (32 credits/hr x 2 hours per day x 4 days per month) Total Cost Usage Type Monthly Cost Total Billed Cost Compute Cost 4,464 credits (@ $2/credit) $8928 Storage Cost 65 TB (@ $23/TB) $1495 $10,423 Next Topics Understanding compute cost Understanding storage cost Understanding data transfer cost Understanding compute cost Understanding storage cost Understanding data transfer cost Was this page helpful? On this page How are costs incurred? Total cost example How are costs incurred? Total cost example Related content Exploring overall cost Managing cost in Snowflake Exploring overall cost Managing cost in Snowflake",
+  "section_type": "guide",
+  "source_system": "snowflake",
+  "heading_depth": 2,
+  "chunk_position": 0.875,
+  "url": "https://docs.snowflake.com/en/user-guide/credits",
+  "url_depth": 3,
+  "has_code_block": false,
+  "has_table": false,
+  "doc_length_tokens": 243,
+  "last_updated": null,
+  "parent_doc_id": "credits_704ffa143180"
+}

@@ -1,0 +1,16 @@
+{
+  "doc_id": "data-load-overview_1b512c981489",
+  "title": "Loading data from Apache Kafka topics \u00b6",
+  "content": "The Snowflake Connector for Kafka enables users to connect to an Apache Kafka server, read data from one or more topics, and load that data into Snowflake tables.",
+  "section_type": "guide",
+  "source_system": "snowflake",
+  "heading_depth": 2,
+  "chunk_position": 0.4333,
+  "url": "https://docs.snowflake.com/en/user-guide/data-load-overview",
+  "url_depth": 3,
+  "has_code_block": false,
+  "has_table": false,
+  "doc_length_tokens": 28,
+  "last_updated": null,
+  "parent_doc_id": "data-load-overview_a76b77c2f1e9"
+}

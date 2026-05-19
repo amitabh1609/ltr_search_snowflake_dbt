@@ -1,0 +1,16 @@
+{
+  "doc_id": "querying-semistructured_a76577051a3d",
+  "title": "Using FLATTEN to Filter the Results in a WHERE Clause \u00b6",
+  "content": "The FLATTEN function explodes nested values into separate columns. You can use the function to filter query results in a WHERE clause. The following example returns key-value pairs that match a WHERE clause and displays them in separate columns: ```CREATE TABLE pets ( v variant ) ; INSERT INTO pets SELECT PARSE_JSON ( '{\"species\":\"dog\", \"name\":\"Fido\", \"is_dog\":\"true\"} ' ) ; INSERT INTO pets SELECT PARSE_JSON ( '{\"species\":\"cat\", \"name\":\"Bubby\", \"is_dog\":\"false\"}' ) ; INSERT INTO pets SELECT PARSE_JSON ( '{\"species\":\"cat\", \"name\":\"dog terror\", \"is_dog\":\"false\"}' ) ; SELECT a . v , b . key , b . value FROM pets a , LATERAL FLATTEN ( input = > a . v ) b WHERE b . value LIKE '%dog%' ; +-------------------------+---------+--------------+ | V | KEY | VALUE | |-------------------------+---------+--------------| | { | species | \"dog\" | | \"is_dog\" : \"true\" , | | | | \"name\" : \"Fido\" , | | | | \"species\" : \"dog\" | | | | } | | | | { | name | \"dog terror\" | | \"is_dog\" : \"false\" , | | | | \"name\" : \"dog terror\" , | | | | \"species\" : \"cat\" | | | | } | | | +-------------------------+---------+--------------+```",
+  "section_type": "guide",
+  "source_system": "snowflake",
+  "heading_depth": 2,
+  "chunk_position": 0.381,
+  "url": "https://docs.snowflake.com/en/user-guide/querying-semistructured",
+  "url_depth": 3,
+  "has_code_block": true,
+  "has_table": false,
+  "doc_length_tokens": 198,
+  "last_updated": null,
+  "parent_doc_id": "querying-semistructured_b882afcb9db3"
+}

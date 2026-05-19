@@ -1,0 +1,16 @@
+{
+  "doc_id": "cost-exploring-compute_1f48da13dd64",
+  "title": "Compute for cloud services \u00b6",
+  "content": "Query: Billed cloud services Usage for cloud services is billed only if the daily consumption of cloud\nservices exceeds 10% of the daily usage of virtual warehouses. This query returns how much of cloud services consumption was actually\nbilled for a particular day, ordered by the highest billed amount. ```SELECT usage_date , credits_used_cloud_services , credits_adjustment_cloud_services , credits_used_cloud_services + credits_adjustment_cloud_services AS billed_cloud_services FROM snowflake . account_usage . metering_daily_history WHERE usage_date > = DATEADD ( month , - 1 , CURRENT_TIMESTAMP ( ) ) AND credits_used_cloud_services > 0 ORDER BY 4 DESC ;``` This query returns the total credits consumed for cloud services by a particular type of query. ```SELECT query_type , SUM ( credits_used_cloud_services ) AS cs_credits , COUNT ( 1 ) num_queries FROM snowflake . account_usage . query_history WHERE true AND start_time > = TIMESTAMPADD ( day , - 1 , CURRENT_TIMESTAMP ) GROUP BY 1 ORDER BY 2 DESC LIMIT 10 ;``` This query returns the total credits consumed for cloud services by all queries of a specific type. Replace 'COPY' if you want to focus on a different type of query and day if you want to explore a longer or shorter period of time. ```'COPY'``` ```day``` ```SELECT * FROM snowflake . account_usage . query_history WHERE true AND start_time > = TIMESTAMPADD ( day , - 1 , CURRENT_TIMESTAMP ) AND query_type = 'COPY' ORDER BY credits_used_cloud_services DESC LIMIT 10 ;``` This query shows the warehouses that are not using enough warehouse time to cover the cloud services portion of compute. This provides a\nlaunching point for additional investigation by isolating warehouses with a high ratio of cloud service use (>10% of overall credits).",
+  "section_type": "guide",
+  "source_system": "snowflake",
+  "heading_depth": 4,
+  "chunk_position": 0.3333,
+  "url": "https://docs.snowflake.com/en/user-guide/cost-exploring-compute",
+  "url_depth": 3,
+  "has_code_block": true,
+  "has_table": false,
+  "doc_length_tokens": 276,
+  "last_updated": null,
+  "parent_doc_id": "cost-exploring-compute_3adfcdc7b0e3"
+}

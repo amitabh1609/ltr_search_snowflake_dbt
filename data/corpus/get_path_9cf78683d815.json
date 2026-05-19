@@ -1,0 +1,16 @@
+{
+  "doc_id": "get_path_9cf78683d815",
+  "title": "Usage notes \u00b6",
+  "content": "string literals (for object fields). The first field name doesn\u2019t require the leading period to be specified. The index values in the index operators can be non-negative decimal numbers (for arrays) or single or double-quoted\nstring literals (for object fields). For more details, see Querying Semi-structured Data . GET_PATH also supports a syntactic shortcut using the : character as the extraction operator that separates the column\nname (which can contain periods) from the path specifier. To maintain syntactic consistency, the path notation also supports SQL-style double-quoted identifiers, and use of : as path separators. When the : operator is used, any integer or string sub-expressions can be included within [] . GET_PATH also supports a syntactic shortcut using the : character as the extraction operator that separates the column\nname (which can contain periods) from the path specifier. ```:``` To maintain syntactic consistency, the path notation also supports SQL-style double-quoted identifiers, and use of : as path separators. ```:``` When the : operator is used, any integer or string sub-expressions can be included within [] . ```:``` ```[]```",
+  "section_type": "reference",
+  "source_system": "snowflake",
+  "heading_depth": 2,
+  "chunk_position": 0.6875,
+  "url": "https://docs.snowflake.com/en/sql-reference/functions/get_path",
+  "url_depth": 4,
+  "has_code_block": true,
+  "has_table": false,
+  "doc_length_tokens": 178,
+  "last_updated": null,
+  "parent_doc_id": "get_path_dd25dff11933"
+}

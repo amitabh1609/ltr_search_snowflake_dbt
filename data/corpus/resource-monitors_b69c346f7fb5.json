@@ -1,0 +1,16 @@
+{
+  "doc_id": "resource-monitors_b69c346f7fb5",
+  "title": "Creating a resource monitor with a default schedule \u00b6",
+  "content": "least one option. Select Add to create additional notifications. You can specify up to five notify actions. For Actions , choose which notifications to enable by entering a threshold next to the option. You must select at\nleast one option. Select Add to create additional notifications. You can specify up to five notify actions. In SQL, this task is performed in two steps: Execute a CREATE RESOURCE MONITOR command, but do not specify any scheduling properties. Execute an ALTER WAREHOUSE statement to assign warehouses to the resource monitor or an ALTER ACCOUNT statement to set the resource monitor for the account. Execute a CREATE RESOURCE MONITOR command, but do not specify any scheduling properties. Execute an ALTER WAREHOUSE statement to assign warehouses to the resource monitor or an ALTER ACCOUNT statement to set the resource monitor for the account. For example: To create a monitor that starts monitoring immediately, resets at the beginning of each month, and suspends the assigned warehouse\nwhen the used credits reach 100% of the credit quota: Copy code Expand code block USE ROLE ACCOUNTADMIN ; CREATE OR REPLACE RESOURCE MONITOR limit1 WITH CREDIT_QUOTA = 1000 TRIGGERS ON 100 PERCENT DO SUSPEND ; ALTER WAREHOUSE wh1 SET RESOURCE_MONITOR = limit1 ; Show less See more Scroll to top The SUSPEND action waits for currently executing queries to finish before suspending the warehouse. A query might start before the\nthreshold is reached and complete after the SUSPEND action is triggered. In this case, the warehouse continues to consume credits\neven after the quota is reached. To create a similar monitor that suspends at 90% and suspends immediately at 100% after the quota has been reached: Copy code Expand code block USE ROLE ACCOUNTADMIN ; CREATE OR REPLACE RESOURCE MONITOR limit1 WITH CREDIT_QUOTA = 1000 TRIGGERS ON 90 PERCENT DO SUSPEND ON 100 PERCENT DO SUSPEND_IMMEDIATE ; ALTER WAREHOUSE wh1 SET RESOURCE_MONITOR = limit1 ; Show less See more Scroll to top In this example, a notification is sent and the assigned warehouses are suspended when 90% of the credit quota is reached.\nCurrently executing queries complete, but the resource monitor prevents the warehouses from executing any new queries.\nIf the assigned warehouses reach 100% of the credit quota, a notification is sent and the warehouses are suspended immediately,",
+  "section_type": "guide",
+  "source_system": "snowflake",
+  "heading_depth": 3,
+  "chunk_position": 0.6455,
+  "url": "https://docs.snowflake.com/en/user-guide/resource-monitors",
+  "url_depth": 3,
+  "has_code_block": false,
+  "has_table": false,
+  "doc_length_tokens": 381,
+  "last_updated": null,
+  "parent_doc_id": "resource-monitors_b5d67d8bad28"
+}

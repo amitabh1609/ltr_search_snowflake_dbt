@@ -1,0 +1,16 @@
+{
+  "doc_id": "seed-configs_f7729639ed56",
+  "title": "Apply the schema configuration to one seed only \u200b",
+  "content": "```schema``` To apply a configuration to one seed only, provide the full resource path (including the project name, and subdirectories). ```seeds : - name : utm_parameters config : schema : seed_data``` ```seeds : - name : utm_parameters config : schema : seed_data``` In older versions of dbt, you must define configurations in dbt_project.yml and include the full resource path (including the project name, and subdirectories). For a project named jaffle_shop , with a seed file at seeds/marketing/utm_parameters.csv , this would look like: ```dbt_project.yml``` ```jaffle_shop``` ```seeds/marketing/utm_parameters.csv``` ```seeds : jaffle_shop : marketing : utm_parameters : +schema : seed_data``` ```seeds : jaffle_shop : marketing : utm_parameters : +schema : seed_data```",
+  "section_type": "reference",
+  "source_system": "dbt",
+  "heading_depth": 4,
+  "chunk_position": 0.6667,
+  "url": "https://docs.getdbt.com/reference/seed-configs",
+  "url_depth": 2,
+  "has_code_block": true,
+  "has_table": false,
+  "doc_length_tokens": 107,
+  "last_updated": null,
+  "parent_doc_id": "seed-configs_6f80eb016df7"
+}

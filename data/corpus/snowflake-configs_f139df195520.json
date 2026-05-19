@@ -1,0 +1,16 @@
+{
+  "doc_id": "snowflake-configs_f139df195520",
+  "title": "Highlighted features \u200b",
+  "content": "The dbt_semantic_view package includes the following features for defining and managing Snowflake Semantic Views in dbt projects. ```dbt_semantic_view```",
+  "section_type": "reference",
+  "source_system": "dbt",
+  "heading_depth": 3,
+  "chunk_position": 0.2903,
+  "url": "https://docs.getdbt.com/reference/resource-configs/snowflake-configs",
+  "url_depth": 3,
+  "has_code_block": true,
+  "has_table": false,
+  "doc_length_tokens": 18,
+  "last_updated": null,
+  "parent_doc_id": "snowflake-configs_630692246a83"
+}

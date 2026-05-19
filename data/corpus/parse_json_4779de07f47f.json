@@ -1,0 +1,16 @@
+{
+  "doc_id": "parse_json_4779de07f47f",
+  "title": "Arguments \u00b6",
+  "content": "Required: ```expr``` An expression of string type (for example, VARCHAR) that holds valid JSON information. Optional: ```'parameter'``` String constant that specifies the parameter used to search for matches. Supported values: Parameter Description d Allow duplicate keys in JSON objects. If a JSON object contains a\nduplicate key, the returned object has a single instance of that key\nwith the last value specified for that key. s Don\u2019t allow duplicate keys in JSON objects (strict). This value is the\ndefault. ```d``` Allow duplicate keys in JSON objects. If a JSON object contains a\nduplicate key, the returned object has a single instance of that key\nwith the last value specified for that key. ```s``` Don\u2019t allow duplicate keys in JSON objects (strict). This value is the\ndefault.",
+  "section_type": "reference",
+  "source_system": "snowflake",
+  "heading_depth": 2,
+  "chunk_position": 0.2308,
+  "url": "https://docs.snowflake.com/en/sql-reference/functions/parse_json",
+  "url_depth": 4,
+  "has_code_block": true,
+  "has_table": false,
+  "doc_length_tokens": 126,
+  "last_updated": null,
+  "parent_doc_id": "parse_json_33118f2e3a22"
+}

@@ -1,0 +1,16 @@
+{
+  "doc_id": "querying-semistructured_aa94fce2a2e0",
+  "title": "Limitations \u00b6",
+  "content": "Lambda expressions aren\u2019t supported as standalone objects. They must be specified as arguments to Snowflake\nhigher-order functions. Lambda expressions must be anonymous. Named functions can\u2019t be passed in as lambda arguments to Snowflake\nhigher-order functions. Lambda expressions only accept built-in functions (excluding aggregate and window functions), SQL user-defined functions,\nand uncorrelated scalar subqueries. They don\u2019t support user-defined functions created in languages other than SQL,\nreferencing nested context (such as Snowflake Scripting variables), CTE expressions, arguments in user-defined functions,\nor correlated subqueries. Lambda expressions aren\u2019t supported as standalone objects. They must be specified as arguments to Snowflake\nhigher-order functions. Lambda expressions must be anonymous. Named functions can\u2019t be passed in as lambda arguments to Snowflake\nhigher-order functions. Lambda expressions only accept built-in functions (excluding aggregate and window functions), SQL user-defined functions,\nand uncorrelated scalar subqueries. They don\u2019t support user-defined functions created in languages other than SQL,\nreferencing nested context (such as Snowflake Scripting variables), CTE expressions, arguments in user-defined functions,",
+  "section_type": "guide",
+  "source_system": "snowflake",
+  "heading_depth": 3,
+  "chunk_position": 0.9524,
+  "url": "https://docs.snowflake.com/en/user-guide/querying-semistructured",
+  "url_depth": 3,
+  "has_code_block": false,
+  "has_table": false,
+  "doc_length_tokens": 159,
+  "last_updated": null,
+  "parent_doc_id": "querying-semistructured_b882afcb9db3"
+}

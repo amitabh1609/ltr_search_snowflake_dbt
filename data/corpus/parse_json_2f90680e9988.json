@@ -1,0 +1,16 @@
+{
+  "doc_id": "parse_json_2f90680e9988",
+  "title": "PARSE _ JSON \u00b6",
+  "content": "Interprets an input string as a JSON document, producing a VARIANT value. You can use the PARSE_JSON function when you have input data in JSON format. This function can convert\ndata from JSON format to ARRAY or OBJECT data and store that\ndata directly in a VARIANT value. You can then analyze or manipulate the data. By default, the function doesn\u2019t allow duplicate keys in the JSON object, but you can set the ' parameter ' argument to allow duplicate keys. ```' parameter '``` TRY_PARSE_JSON",
+  "section_type": "reference",
+  "source_system": "snowflake",
+  "heading_depth": 1,
+  "chunk_position": 0.0769,
+  "url": "https://docs.snowflake.com/en/sql-reference/functions/parse_json",
+  "url_depth": 4,
+  "has_code_block": true,
+  "has_table": false,
+  "doc_length_tokens": 85,
+  "last_updated": null,
+  "parent_doc_id": "parse_json_33118f2e3a22"
+}

@@ -1,0 +1,16 @@
+{
+  "doc_id": "cost-exploring-compute_99ae61a0884b",
+  "title": "Compute for Document AI \u00b6",
+  "content": "This query shows the credit consumption for Document AI. ```SELECT * FROM SNOWFLAKE . ACCOUNT_USAGE . DOCUMENT_AI_USAGE_HISTORY ;``` This query retrieves records from the CORTEX_DOCUMENT_PROCESSING_USAGE_HISTORY view where the CREDITS_USED is greater than 0.072. ```SELECT * FROM SNOWFLAKE . ACCOUNT_USAGE . CORTEX_DOCUMENT_PROCESSING_USAGE_HISTORY WHERE CREDITS_USED > 0.072```",
+  "section_type": "guide",
+  "source_system": "snowflake",
+  "heading_depth": 4,
+  "chunk_position": 0.9,
+  "url": "https://docs.snowflake.com/en/user-guide/cost-exploring-compute",
+  "url_depth": 3,
+  "has_code_block": true,
+  "has_table": false,
+  "doc_length_tokens": 45,
+  "last_updated": null,
+  "parent_doc_id": "cost-exploring-compute_3adfcdc7b0e3"
+}

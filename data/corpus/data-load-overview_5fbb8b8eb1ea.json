@@ -1,0 +1,16 @@
+{
+  "doc_id": "data-load-overview_5fbb8b8eb1ea",
+  "title": "Error table definition \u00b6",
+  "content": "Snowflake creates error tables with a standard definition that can\u2019t be modified. When you turn off DML error logging for a base table or drop a base table that has an error table,\nthe error table associated with the base table is dropped automatically. An error table has the following columns: Name Type Description timestamp TIMESTAMP The timestamp of the statement that triggered the error. query_id VARCHAR The unique ID of the statement that triggered the error. error_code NUMBER The error code. When multiple columns in one row contain errors, this column only captures the\nfirst error that is encountered. error_metadata OBJECT The error metadata. The OBJECT values have the following structure: Expand code block { \"error_code\" : < value > , \"error_message\" : \"<value>\" , \"error_source\" : \"<value>\" , \"sql_state\" : \"<value>\" } Show less See more Scroll to top The OBJECT values contain the following key-value pairs: error_code : The error code. error_message : The error message. error_source : The origin of the error, such as a column name. sql_state : A five-character code that is modeled on the ANSI SQL standard SQLSTATE . Snowflake uses additional values beyond\nthose in the ANSI SQL standard. When multiple columns in one row contain errors, this column only captures the first error\nthat is encountered. error_data OBJECT The data that caused the error. The OBJECT values have the following structure: Expand code block { \"<column_name>\" : [ < invalid_column_values > ] \"<column_name>\" : < valid_column_values > . . . } Show less See more Scroll to top The OBJECT values contain the key-value pairs that represent each column in the base table.\nThe key is the column name. For invalid column values that caused the DML operation to fail,\nthe value in the key-value pair is an array that contains the values. Valid values are shown\ndirectly; that is, they aren\u2019t shown in arrays. If the data can\u2019t be represented in an OBJECT value, the value is NULL. ```timestamp``` ```query_id``` ```error_code``` The error code. When multiple columns in one row contain errors, this column only captures the",
+  "section_type": "guide",
+  "source_system": "snowflake",
+  "heading_depth": 4,
+  "chunk_position": 0.6667,
+  "url": "https://docs.snowflake.com/en/user-guide/data-load-overview",
+  "url_depth": 3,
+  "has_code_block": true,
+  "has_table": false,
+  "doc_length_tokens": 347,
+  "last_updated": null,
+  "parent_doc_id": "data-load-overview_a76b77c2f1e9"
+}

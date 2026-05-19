@@ -1,0 +1,16 @@
+{
+  "doc_id": "snowflake-configs_9d915c6b4bc9",
+  "title": "Configuring transient tables in dbt_project.yml \u200b",
+  "content": "A whole folder (or package) can be configured to be transient (or not) by adding a line to the dbt_project.yml file. This config works just like all of the model configs defined in dbt_project.yml . ```dbt_project.yml``` ```dbt_project.yml``` ```name : my_project ... models : +transient : false my_project : ...``` ```name : my_project ... models : +transient : false my_project : ...```",
+  "section_type": "reference",
+  "source_system": "dbt",
+  "heading_depth": 3,
+  "chunk_position": 0.4839,
+  "url": "https://docs.getdbt.com/reference/resource-configs/snowflake-configs",
+  "url_depth": 3,
+  "has_code_block": true,
+  "has_table": false,
+  "doc_length_tokens": 61,
+  "last_updated": null,
+  "parent_doc_id": "snowflake-configs_630692246a83"
+}

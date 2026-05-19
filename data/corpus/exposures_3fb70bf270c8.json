@@ -1,0 +1,16 @@
+{
+  "doc_id": "exposures_3fb70bf270c8",
+  "title": "Introduction",
+  "content": "Build dbt projects Build your DAG Exposures Build dbt projects Build your DAG Exposures Build dbt projects Build your DAG Exposures Build your DAG Exposures Exposures",
+  "section_type": "guide",
+  "source_system": "dbt",
+  "heading_depth": 1,
+  "chunk_position": 0.0,
+  "url": "https://docs.getdbt.com/docs/build/exposures",
+  "url_depth": 3,
+  "has_code_block": false,
+  "has_table": false,
+  "doc_length_tokens": 26,
+  "last_updated": null,
+  "parent_doc_id": "exposures_3fb70bf270c8"
+}

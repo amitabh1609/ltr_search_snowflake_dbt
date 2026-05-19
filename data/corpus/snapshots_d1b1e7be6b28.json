@@ -1,0 +1,16 @@
+{
+  "doc_id": "snapshots_d1b1e7be6b28",
+  "title": "Snapshot meta-fields \u200b",
+  "content": ". ```hard_deletes='new_record'``` id status updated_at dbt_valid_from dbt_valid_to dbt_updated_at dbt_is_deleted 1 pending 2024-01-01 10:47 2024-01-01 10:47 2024-01-01 11:05 2024-01-01 10:47 False 1 shipped 2024-01-01 11:05 2024-01-01 11:05 2024-01-01 11:20 2024-01-01 11:05 False 1 deleted 2024-01-01 11:20 2024-01-01 11:20 2024-01-01 11:20 True Loading table... For the check strategy, the current timestamp is used to populate each column. If configured, the check strategy uses the updated_at column instead, as with the timestamp strategy. Sample results for the check strategy Snapshot query results at 2024-01-01 11:00 id status 1 pending Loading table... Snapshot results: id status dbt_valid_from dbt_valid_to dbt_updated_at 1 pending 2024-01-01 11:00 2024-01-01 11:00 Loading table... Query results at 2024-01-01 11:30 : id status 1 shipped Loading table... Snapshot results: id status dbt_valid_from dbt_valid_to dbt_updated_at 1 pending 2024-01-01 11:00 2024-01-01 11:30 2024-01-01 11:00 1 shipped 2024-01-01 11:30 2024-01-01 11:30 Loading table... Snapshot results with hard_deletes='new_record' : id status dbt_valid_from dbt_valid_to dbt_updated_at dbt_is_deleted 1 pending 2024-01-01 11:00 2024-01-01 11:30 2024-01-01 11:00 False 1 shipped 2024-01-01 11:30 2024-01-01 11:40 2024-01-01 11:30 False 1 deleted 2024-01-01 11:40 2024-01-01 11:40 True Loading table... For the check strategy, the current timestamp is used to populate each column. If configured, the check strategy uses the updated_at column instead, as with the timestamp strategy. ```check``` ```check``` ```updated_at``` Snapshot query results at 2024-01-01 11:00 id status 1 pending Loading table... Snapshot results: id status dbt_valid_from dbt_valid_to dbt_updated_at 1 pending 2024-01-01 11:00 2024-01-01 11:00 Loading table... Query results at 2024-01-01 11:30 : id status 1 shipped Loading table... Snapshot results: id status dbt_valid_from dbt_valid_to dbt_updated_at 1 pending 2024-01-01 11:00 2024-01-01 11:30 2024-01-01 11:00 1 shipped 2024-01-01 11:30 2024-01-01 11:30 Loading table... Snapshot results with hard_deletes='new_record' : id status dbt_valid_from dbt_valid_to dbt_updated_at dbt_is_deleted 1 pending 2024-01-01 11:00 2024-01-01 11:30 2024-01-01 11:00 False 1 shipped 2024-01-01 11:30 2024-01-01 11:40 2024-01-01 11:30 False 1 deleted 2024-01-01 11:40 2024-01-01 11:40 True Loading table... ```2024-01-01 11:00``` id status 1 pending Loading table..",
+  "section_type": "guide",
+  "source_system": "dbt",
+  "heading_depth": 2,
+  "chunk_position": 0.8021,
+  "url": "https://docs.getdbt.com/docs/build/snapshots",
+  "url_depth": 3,
+  "has_code_block": true,
+  "has_table": false,
+  "doc_length_tokens": 315,
+  "last_updated": null,
+  "parent_doc_id": "snapshots_c58919026113"
+}

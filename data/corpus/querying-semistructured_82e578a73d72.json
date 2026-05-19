@@ -1,0 +1,16 @@
+{
+  "doc_id": "querying-semistructured_82e578a73d72",
+  "title": "Using FLATTEN to List Paths in an OBJECT \u00b6",
+  "content": "Related to Using FLATTEN to List Distinct Key Names , you can use the FLATTEN function with the RECURSIVE argument to retrieve all keys and paths in an OBJECT. The following query returns keys, paths, and values (including VARIANT \u201cnull\u201d values) for all data types stored in a VARIANT\ncolumn. The code assumes that the VARIANT column contains an OBJECT in each row. ```SELECT t . < variant_column > , f . seq , f . key , f . path , REGEXP_COUNT ( f . path , '\\\\.|\\\\[' ) + 1 AS Level , TYPEOF ( f . value ) AS \"Type\" , f . index , f . value AS \"Current Level Value\" , f . this AS \"Above Level Value\" FROM < table > t , LATERAL FLATTEN ( t . < variant_column > , recursive = > true ) f ;``` The following query is similar to the first query, but excludes nested OBJECTs and ARRAYs: ```SELECT t . < variant_column > , f . seq , f . key , f . path , REGEXP_COUNT ( f . path , '\\\\.|\\\\[' ) + 1 AS Level , TYPEOF ( f . value ) AS \"Type\" , f . value AS \"Current Level Value\" , f . this AS \"Above Level Value\" FROM < table > t , LATERAL FLATTEN ( t . < variant_column > , recursive = > true ) f WHERE \"Type\" NOT IN ( 'OBJECT' , 'ARRAY' ) ;``` The queries return the following values: OBJECT stored as a row in the VARIANT column. Unique sequence number associated with the data in the row. String associated with a value in the data structure. Path to the element within the data structure. Level of the key-value pair within the data structure. Data type for the value. Index of the element in the data structure. Applies to ARRAY values only; otherwise NULL. Value at the current level in the data structure. Value one level higher in the data structure.",
+  "section_type": "guide",
+  "source_system": "snowflake",
+  "heading_depth": 2,
+  "chunk_position": 0.4762,
+  "url": "https://docs.snowflake.com/en/user-guide/querying-semistructured",
+  "url_depth": 3,
+  "has_code_block": true,
+  "has_table": false,
+  "doc_length_tokens": 335,
+  "last_updated": null,
+  "parent_doc_id": "querying-semistructured_b882afcb9db3"
+}

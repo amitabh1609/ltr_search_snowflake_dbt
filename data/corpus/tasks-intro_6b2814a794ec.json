@@ -1,0 +1,16 @@
+{
+  "doc_id": "tasks-intro_6b2814a794ec",
+  "title": "Run a task on behalf of a service user \u00b6",
+  "content": "After the team role has ownership of the task, team members can modify the task, and run it on behalf of the service user. Example: ```USE ROLE task_owner ; CREATE TASK team_task SCHEDULE = '12 HOURS' EXECUTE AS USER task_user AS SELECT 1 ;``` In the previous example, the resulting logs would show that task_user modified the task. ```task_user```",
+  "section_type": "guide",
+  "source_system": "snowflake",
+  "heading_depth": 4,
+  "chunk_position": 0.8958,
+  "url": "https://docs.snowflake.com/en/user-guide/tasks-intro",
+  "url_depth": 3,
+  "has_code_block": true,
+  "has_table": false,
+  "doc_length_tokens": 59,
+  "last_updated": null,
+  "parent_doc_id": "tasks-intro_22cdaf82db39"
+}

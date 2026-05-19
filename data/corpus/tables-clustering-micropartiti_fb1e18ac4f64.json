@@ -1,0 +1,16 @@
+{
+  "doc_id": "tables-clustering-micropartiti_fb1e18ac4f64",
+  "title": "Clustering Information Maintained for Micro-partitions \u00b6",
+  "content": "Snowflake maintains clustering metadata for the micro-partitions in a table, including: The total number of micro-partitions that comprise the table. The number of micro-partitions containing values that overlap with each other (in a specified subset of table columns). The depth of the overlapping micro-partitions. The total number of micro-partitions that comprise the table. The number of micro-partitions containing values that overlap with each other (in a specified subset of table columns). The depth of the overlapping micro-partitions.",
+  "section_type": "guide",
+  "source_system": "snowflake",
+  "heading_depth": 2,
+  "chunk_position": 0.6667,
+  "url": "https://docs.snowflake.com/en/user-guide/tables-clustering-micropartitions",
+  "url_depth": 3,
+  "has_code_block": false,
+  "has_table": false,
+  "doc_length_tokens": 77,
+  "last_updated": null,
+  "parent_doc_id": "tables-clustering-micropartiti_696a94c923b9"
+}

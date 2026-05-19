@@ -1,0 +1,16 @@
+{
+  "doc_id": "tasks-intro_2c3987ed4d41",
+  "title": "Task creation workflow overview \u00b6",
+  "content": "Create a task administrator role that can run the commands in the following steps. Define a new task using CREATE TASK . Define compute resources Define schedules or triggers Define what happens when a task fails Define additional session parameters Manually test tasks using EXECUTE TASK . Allow the task to run continuously using ALTER TASK \u2026 RESUME . Monitor task costs Refine the task as needed using ALTER TASK . Create a task administrator role that can run the commands in the following steps. Create a task administrator role that can run the commands in the following steps. Define a new task using CREATE TASK . Define compute resources Define schedules or triggers Define what happens when a task fails Define additional session parameters Define a new task using CREATE TASK . Define compute resources Define schedules or triggers Define what happens when a task fails Define additional session parameters Define compute resources Define schedules or triggers Define what happens when a task fails Define additional session parameters Manually test tasks using EXECUTE TASK . Manually test tasks using EXECUTE TASK . Allow the task to run continuously using ALTER TASK \u2026 RESUME . Allow the task to run continuously using ALTER TASK \u2026 RESUME . Monitor task costs Monitor task costs Refine the task as needed using ALTER TASK . Refine the task as needed using ALTER TASK . For information about running tasks, see: Versioning of task runs View the task history for your account Task costs Versioning of task runs View the task history for your account Task costs",
+  "section_type": "guide",
+  "source_system": "snowflake",
+  "heading_depth": 2,
+  "chunk_position": 0.0417,
+  "url": "https://docs.snowflake.com/en/user-guide/tasks-intro",
+  "url_depth": 3,
+  "has_code_block": false,
+  "has_table": false,
+  "doc_length_tokens": 263,
+  "last_updated": null,
+  "parent_doc_id": "tasks-intro_22cdaf82db39"
+}

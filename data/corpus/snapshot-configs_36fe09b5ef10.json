@@ -1,0 +1,16 @@
+{
+  "doc_id": "snapshot-configs_36fe09b5ef10",
+  "title": "Examples \u200b",
+  "content": "Apply configurations to all snapshots \u200b To apply a configuration to all snapshots, including those in any installed packages , nest the configuration directly under the snapshots key: dbt_project.yml snapshots : +unique_key : id Apply configurations to all snapshots in your project \u200b To apply a configuration to all snapshots in your project only (for example, excluding any snapshots in installed packages), provide your project name as part of the resource path. For a project named jaffle_shop : dbt_project.yml snapshots : jaffle_shop : +unique_key : id Similarly, you can use the name of an installed package to configure snapshots in that package. Apply configurations to one snapshot only \u200b You can also use the full resource path (including the project name, and subdirectories) to configure an individual snapshot from your dbt_project.yml file. For a project named jaffle_shop , with a snapshot file within the snapshots/postgres_app/ directory, where the snapshot is named orders_snapshot (as above), this would look like: dbt_project.yml snapshots : jaffle_shop : postgres_app : orders_snapshot : +unique_key : id +strategy : timestamp +updated_at : updated_at You can also define some common configs in a snapshot's config block. However, we don't recommend this for a snapshot's required configuration. dbt_project.yml snapshots : - name : orders_snapshot +persist_docs : relation : true columns : true Apply configurations to all snapshots \u200b To apply a configuration to all snapshots, including those in any installed packages , nest the configuration directly under the snapshots key: dbt_project.yml snapshots : +unique_key : id",
+  "section_type": "reference",
+  "source_system": "dbt",
+  "heading_depth": 3,
+  "chunk_position": 0.5833,
+  "url": "https://docs.getdbt.com/reference/snapshot-configs",
+  "url_depth": 2,
+  "has_code_block": false,
+  "has_table": false,
+  "doc_length_tokens": 247,
+  "last_updated": null,
+  "parent_doc_id": "snapshot-configs_c6946ebce9c5"
+}

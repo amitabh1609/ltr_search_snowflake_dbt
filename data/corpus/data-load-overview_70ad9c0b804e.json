@@ -1,0 +1,16 @@
+{
+  "doc_id": "data-load-overview_70ad9c0b804e",
+  "title": "Continuous loading using Snowpipe \u00b6",
+  "content": "This option is designed to load small volumes of data (i.e. micro-batches) and incrementally make them available for analysis. Snowpipe loads data within minutes after files are added to a stage and submitted for ingestion. This ensures users have the latest results, as soon as the raw data is available.",
+  "section_type": "guide",
+  "source_system": "snowflake",
+  "heading_depth": 3,
+  "chunk_position": 0.3,
+  "url": "https://docs.snowflake.com/en/user-guide/data-load-overview",
+  "url_depth": 3,
+  "has_code_block": false,
+  "has_table": false,
+  "doc_length_tokens": 50,
+  "last_updated": null,
+  "parent_doc_id": "data-load-overview_a76b77c2f1e9"
+}

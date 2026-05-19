@@ -1,0 +1,16 @@
+{
+  "doc_id": "flatten_c011c6185824",
+  "title": "Alternative interfaces",
+  "content": "On this page Syntax Arguments Output Usage notes Examples Syntax Arguments Output Usage notes Examples",
+  "section_type": "reference",
+  "source_system": "snowflake",
+  "heading_depth": 3,
+  "chunk_position": 0.875,
+  "url": "https://docs.snowflake.com/en/sql-reference/functions/flatten",
+  "url_depth": 4,
+  "has_code_block": false,
+  "has_table": false,
+  "doc_length_tokens": 15,
+  "last_updated": null,
+  "parent_doc_id": "flatten_ca50a7997a17"
+}

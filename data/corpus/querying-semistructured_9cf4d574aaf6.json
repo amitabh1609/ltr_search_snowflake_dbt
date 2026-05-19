@@ -1,0 +1,16 @@
+{
+  "doc_id": "querying-semistructured_9cf4d574aaf6",
+  "title": "Lambda expressions \u00b6",
+  "content": "A lambda expression is a short block of code that takes an argument and returns a value. In the lambda expression,\nyou specify the argument on the left side of the lambda operator ( -> ) and an expression on the right side. You\ncan use lambda expressions to complete a variety of operations. ```->``` For example, you can use a lambda expression to generate numeric output. The following lambda expression multiplies\nelements by two: ```a - > a * 2``` You can use a lambda expression to filter elements and return the elements for which the filter condition\nreturns TRUE. For example, the following lambda expression returns elements with a value greater than 50 : ```value``` ```50``` ```a - > a :value > 50``` You can use a lambda expression to add text to elements. For example, the following lambda expression\nadds the text some string to elements: ```some string``` ```a - > a | | ' some string'``` You can reference table columns in lambda expressions. For example, the following lambda expression\nsubtracts the value of table1.col2 from elements: ```table1.col2``` ```a - > a - table1 . col2``` When you reference columns in lambda expressions, you can specify unqualified or qualified column names.\nYou can also use aliases for column names in lambda expressions. The resolution of identifiers\nprioritizes lambda arguments first, then column names (using the standard rules for object name resolution).\nFor more information, see Object name resolution . You can specify the data types of lambda arguments. For example, the following lambda expression\nspecifies two INTEGER values and adds them: ```( x INT , y INT ) - > ( x + y )``` You can use function calls in a lambda expression. For example, the following lambda expression\ncalls the UPPER function: ```a - > UPPER ( a )``` You can execute an uncorrelated scalar subquery in a lambda\nexpression. For example, the following lambda expression includes such a subquery: ```a - > a + ( SELECT MAX ( c1 ) FROM mytable )``` You can call a user-defined SQL function in a lambda expression.\nFor example, the following lambda expression calls the function mysqlfunction : ```mysqlfunction``` ```a - > mysqlfunction ( 5 )```",
+  "section_type": "guide",
+  "source_system": "snowflake",
+  "heading_depth": 3,
+  "chunk_position": 0.9048,
+  "url": "https://docs.snowflake.com/en/user-guide/querying-semistructured",
+  "url_depth": 3,
+  "has_code_block": true,
+  "has_table": false,
+  "doc_length_tokens": 370,
+  "last_updated": null,
+  "parent_doc_id": "querying-semistructured_b882afcb9db3"
+}

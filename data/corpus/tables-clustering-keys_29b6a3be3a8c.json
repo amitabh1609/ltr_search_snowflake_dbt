@@ -1,0 +1,16 @@
+{
+  "doc_id": "tables-clustering-keys_29b6a3be3a8c",
+  "title": "Important Usage Notes \u00b6",
+  "content": "For each VARCHAR column, the current implementation of clustering uses only the first 5 bytes. If the first N characters are the same for every row, or do not provide sufficient cardinality, then consider clustering on a\nsubstring that starts after the characters that are identical, and that has optimal cardinality. (For more information about\noptimal cardinality, see Strategies for Selecting Clustering Keys .) For example: Copy code Expand code block create or replace table t3 ( vc varchar ) cluster by ( SUBSTRING ( vc , 5 , 5 ) ) ; Show less See more Scroll to top If you define two or more columns/expressions as the clustering key for a table, the order has an impact on how the data is clustered in micro-partitions. For more details, see Strategies for Selecting Clustering Keys (in this topic). An existing clustering key is copied when a table is created using CREATE TABLE \u2026 CLONE. However, Automatic Clustering is suspended for the cloned table and must be resumed. An existing clustering key is not supported when a table is created using CREATE TABLE \u2026 AS SELECT; however, you can define a clustering key after the table is created. Defining a clustering key directly on top of VARIANT columns is not supported; however, you can specify a VARIANT column in a clustering key if you provide an expression consisting of\nthe path and the target type. For each VARCHAR column, the current implementation of clustering uses only the first 5 bytes. If the first N characters are the same for every row, or do not provide sufficient cardinality, then consider clustering on a\nsubstring that starts after the characters that are identical, and that has optimal cardinality. (For more information about\noptimal cardinality, see Strategies for Selecting Clustering Keys .) For example: Copy code Expand code block create or replace table t3 ( vc varchar ) cluster by ( SUBSTRING ( vc , 5 , 5 ) ) ; Show less See more Scroll to top For each VARCHAR column, the current implementation of clustering uses only the first 5 bytes. If the first N characters are the same for every row, or do not provide sufficient cardinality, then consider clustering on a\nsubstring that starts after the characters that are identical, and that has optimal cardinality. (For more information about",
+  "section_type": "guide",
+  "source_system": "snowflake",
+  "heading_depth": 4,
+  "chunk_position": 0.7333,
+  "url": "https://docs.snowflake.com/en/user-guide/tables-clustering-keys",
+  "url_depth": 3,
+  "has_code_block": false,
+  "has_table": false,
+  "doc_length_tokens": 390,
+  "last_updated": null,
+  "parent_doc_id": "tables-clustering-keys_2db85972795c"
+}

@@ -1,0 +1,16 @@
+{
+  "doc_id": "tables-clustering-keys_a4e8fdd2068a",
+  "title": "Strategies for Selecting Clustering Keys \u00b6",
+  "content": "A single clustering key can contain one or more columns or expressions. For most tables, Snowflake recommends a\nmaximum of 3 or 4 columns (or expressions) per key. Adding more than 3-4 columns tends to increase costs more than\nbenefits. Selecting the right columns/expressions for a clustering key can dramatically impact query performance. Analysis of\nyour workload will usually yield good clustering key candidates. Snowflake recommends prioritizing keys in the order below: Cluster columns that are most actively used in selective filters. For many fact tables involved in date-based\nqueries (for example \u201cWHERE invoice_date > x AND invoice date <= y\u201d), choosing the date column is a good idea.\nFor event tables, event type might be a good choice, if there are a large number of different event types. (If your\ntable has only a small number of different event types, then see the comments on cardinality below before choosing\nan event column as a clustering key.) If there is room for additional cluster keys, then consider columns frequently used in join predicates, for example\n\u201cFROM table1 JOIN table2 ON table2.column_A = table1.column_B\u201d. Cluster columns that are most actively used in selective filters. For many fact tables involved in date-based\nqueries (for example \u201cWHERE invoice_date > x AND invoice date <= y\u201d), choosing the date column is a good idea.\nFor event tables, event type might be a good choice, if there are a large number of different event types. (If your\ntable has only a small number of different event types, then see the comments on cardinality below before choosing\nan event column as a clustering key.) If there is room for additional cluster keys, then consider columns frequently used in join predicates, for example\n\u201cFROM table1 JOIN table2 ON table2.column_A = table1.column_B\u201d. If you typically filter queries by two dimensions (e.g. application_id and user_status columns), then",
+  "section_type": "guide",
+  "source_system": "snowflake",
+  "heading_depth": 2,
+  "chunk_position": 0.3333,
+  "url": "https://docs.snowflake.com/en/user-guide/tables-clustering-keys",
+  "url_depth": 3,
+  "has_code_block": false,
+  "has_table": false,
+  "doc_length_tokens": 308,
+  "last_updated": null,
+  "parent_doc_id": "tables-clustering-keys_2db85972795c"
+}

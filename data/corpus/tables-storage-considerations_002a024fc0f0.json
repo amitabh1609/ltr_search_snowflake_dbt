@@ -1,0 +1,16 @@
+{
+  "doc_id": "tables-storage-considerations_002a024fc0f0",
+  "title": "Managing costs for large, high-churn tables \u00b6",
+  "content": "the ratio is high, the preferred option is to create these tables as permanent and use CDP to protect the data. In some cases, the cost of storage for high-churn dimension tables is excessive and you might prefer an alternative option to CDP. As an extreme example, consider a table with rows associated with\nevery micro-partition within the table (consisting of 200 GB of physical storage). If every row is updated 20 times a day, the table would consume the following storage: 200 GB 4 TB 28 TB 32.2 TB For large, high-churn dimension tables that incur overly-excessive CDP costs, the solution is to create these tables as transient with zero Time Travel retention (i.e. DATA_RETENTION_TIME_IN_DAYS=0)\nand then copy these tables on a periodic basis into a permanent table. This effectively creates a full backup of these tables. Because each backup is protected by CDP, when a new backup is created,\nthe old one can be deleted. Using the example above, the storage costs associated with the same 200 GB, high-churn dimension table that was backed up once a day would be: 200 GB 200 GB 1.4 TB 200 GB 2 TB Tip The backups should be performed as often as necessary to ensure full recovery in the event of data loss. For these tables, Snowflake recommends backups be taken at least once a day. Was this page helpful? On this page Monitoring data storage Cloned table, schema, and database storage Managing costs for short-lived tables Managing costs for large, high-churn tables Monitoring data storage Cloned table, schema, and database storage Managing costs for short-lived tables Managing costs for large, high-churn tables Related content Continuous data protection Snowflake Time Travel & Fail-safe Understanding Snowflake Table Structures Data loading considerations Continuous data protection Snowflake Time Travel & Fail-safe Understanding Snowflake Table Structures Data loading considerations",
+  "section_type": "guide",
+  "source_system": "snowflake",
+  "heading_depth": 2,
+  "chunk_position": 0.9583,
+  "url": "https://docs.snowflake.com/en/user-guide/tables-storage-considerations",
+  "url_depth": 3,
+  "has_code_block": false,
+  "has_table": false,
+  "doc_length_tokens": 304,
+  "last_updated": null,
+  "parent_doc_id": "tables-storage-considerations_b33bd928a4c4"
+}

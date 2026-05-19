@@ -1,0 +1,16 @@
+{
+  "doc_id": "warehouses-considerations_4c8f2e44deef",
+  "title": "Creating a warehouse \u00b6",
+  "content": "When creating a warehouse, the two most critical factors to consider, from a cost and performance perspective, are: Warehouse size (that is, available compute resources) Manual vs automated management (for starting/resuming and suspending warehouses). Warehouse size (that is, available compute resources) Manual vs automated management (for starting/resuming and suspending warehouses). The number of clusters in a warehouse is also important if you are using Snowflake Enterprise Edition (or higher) and multi-cluster warehouses . For more details, see Scaling Up vs Scaling Out (in this topic).",
+  "section_type": "guide",
+  "source_system": "snowflake",
+  "heading_depth": 2,
+  "chunk_position": 0.3571,
+  "url": "https://docs.snowflake.com/en/user-guide/warehouses-considerations",
+  "url_depth": 3,
+  "has_code_block": false,
+  "has_table": false,
+  "doc_length_tokens": 85,
+  "last_updated": null,
+  "parent_doc_id": "warehouses-considerations_4be2ed55638b"
+}

@@ -1,0 +1,16 @@
+{
+  "doc_id": "job-scheduler_eece9f07884b",
+  "title": "Job scheduler",
+  "content": "Use the Developer agent to investigate and troubleshoot dbt job and run failures by asking the agent about recent failures, root causes, and fixes  \u2014  powered by the troubleshooting-dbt-job-errors skill in dbt Agent Skills. ```troubleshooting-dbt-job-errors``` The job scheduler is the backbone of running jobs in dbt , bringing power and simplicity to building data pipelines in both continuous integration and production contexts. The scheduler frees teams from having to build and maintain their own infrastructure, and ensures the timeliness and reliability of data transformations. The scheduler enables both cron-based and event-driven execution of dbt commands in the user\u2019s data platform. Specifically, it handles: Cron-based execution of dbt jobs that run on a predetermined cadence Event-driven execution of dbt jobs that run based on the completion of another job ( trigger on job completion ) Event-driven execution of dbt CI jobs triggered when a pull request is merged to the branch ( merge jobs ) Event-driven execution of dbt jobs triggered by API Event-driven execution of dbt jobs manually triggered by a user to Run now Cron-based execution of dbt jobs that run on a predetermined cadence Event-driven execution of dbt jobs that run based on the completion of another job ( trigger on job completion ) Event-driven execution of dbt CI jobs triggered when a pull request is merged to the branch ( merge jobs ) Event-driven execution of dbt jobs triggered by API Event-driven execution of dbt jobs manually triggered by a user to Run now The scheduler handles various tasks including: Queuing jobs Creating temporary environments to run the dbt commands required for those jobs Providing logs for debugging and remediation Storing dbt artifacts for direct consumption/ingestion by the Discovery API Queuing jobs Creating temporary environments to run the dbt commands required for those jobs Providing logs for debugging and remediation Storing dbt artifacts for direct consumption/ingestion by the Discovery API The scheduler also: Uses dbt 's Git repository caching to protect against third-party outages and improve job run reliability. Enterprise Enterprise + Powers running dbt in staging and production environments, bringing ease and confidence to CI/CD workflows and enabling observability and governance in deploying dbt at scale. Uses Hybrid projects to upload dbt Core artifacts into dbt for central visibility, cross-project referencing, and easier collaboration",
+  "section_type": "guide",
+  "source_system": "dbt",
+  "heading_depth": 1,
+  "chunk_position": 0.0667,
+  "url": "https://docs.getdbt.com/docs/deploy/job-scheduler",
+  "url_depth": 3,
+  "has_code_block": true,
+  "has_table": false,
+  "doc_length_tokens": 378,
+  "last_updated": null,
+  "parent_doc_id": "job-scheduler_079156bbc40a"
+}

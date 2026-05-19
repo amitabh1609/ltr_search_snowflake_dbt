@@ -1,0 +1,16 @@
+{
+  "doc_id": "warehouses-considerations_2919dec74f4b",
+  "title": "How does query composition impact warehouse processing? \u00b6",
+  "content": "The compute resources required to process a query depend on the size and complexity of the query. For the most part, queries scale\nlinearly with respect to warehouse size, particularly for larger, more complex queries. When considering factors that impact query\nprocessing, consider the following: The overall size of the tables being queried has more impact than the number of rows. Query filtering using predicates has an impact on processing, as does the number of joins/tables in the query. The overall size of the tables being queried has more impact than the number of rows. Query filtering using predicates has an impact on processing, as does the number of joins/tables in the query. Tip To achieve the best results, try to execute relatively homogeneous queries (complexity, data sets, etc.) on the same warehouse;\nexecuting queries of widely varying complexity on the same warehouse makes it more difficult to analyze warehouse load,\nwhich can make it more difficult to select the best warehouse size to match the complexity, composition, and number of queries in your\nworkload.",
+  "section_type": "guide",
+  "source_system": "snowflake",
+  "heading_depth": 2,
+  "chunk_position": 0.2143,
+  "url": "https://docs.snowflake.com/en/user-guide/warehouses-considerations",
+  "url_depth": 3,
+  "has_code_block": false,
+  "has_table": false,
+  "doc_length_tokens": 175,
+  "last_updated": null,
+  "parent_doc_id": "warehouses-considerations_4be2ed55638b"
+}

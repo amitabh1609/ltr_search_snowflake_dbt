@@ -1,0 +1,16 @@
+{
+  "doc_id": "resource-monitors_69a0f4da158d",
+  "title": "Warehouse suspension and resumption \u00b6",
+  "content": "The used credits for a resource monitor reflect the sum of credits consumed by all assigned warehouses within the specified interval,\nalong with the cloud services used to support those warehouses during the same interval. If a monitor has a Suspend or Suspend\nImmediately action defined and its used credits reach the threshold for the action, any warehouses assigned to the monitor are suspended\nand cannot be resumed until one of the following conditions is met: The next interval, if any, starts, as dictated by the start date for the monitor. The credit quota for the monitor is increased. The credit threshold for the suspend action is increased. The warehouses are no longer assigned to the monitor. The monitor is dropped. The next interval, if any, starts, as dictated by the start date for the monitor. The credit quota for the monitor is increased. The credit threshold for the suspend action is increased. The warehouses are no longer assigned to the monitor. The monitor is dropped. A warehouse-level resource monitor can monitor, but cannot suspend, credit usage by cloud services. After a virtual warehouse is\nsuspended, subsequent queries run against that warehouse can still result in additional cloud services costs. For more information\nabout credit usage for cloud services, see Cloud service credit usage . Tip Resource monitors are not intended for strictly controlling consumption on an hourly basis; they are intended for tracking and\ncontrolling credit consumption per interval (day, week, month, etc.). Also, they are not intended for setting precise limits on credit\nusage (i.e. down to the level of individual credits). For example, when credit quota thresholds are reached for a resource monitor, the\nassigned warehouses may take some time to suspend, even when the action is Suspend Immediate , thereby consuming additional credits. If you wish to strictly enforce your quotas, we recommend the following: Utilize buffers in the quota thresholds for actions (e.g. set a threshold to 90% instead of 100%). This will help ensure that your credit usage doesn\u2019t exceed the quota. To more strictly control credit usage for individual warehouses, assign only a single warehouse to each resource monitor. When multiple warehouses are assigned to the same resource monitor, they share the same quota thresholds, which may result in credit",
+  "section_type": "guide",
+  "source_system": "snowflake",
+  "heading_depth": 2,
+  "chunk_position": 0.3636,
+  "url": "https://docs.snowflake.com/en/user-guide/resource-monitors",
+  "url_depth": 3,
+  "has_code_block": false,
+  "has_table": false,
+  "doc_length_tokens": 377,
+  "last_updated": null,
+  "parent_doc_id": "resource-monitors_b5d67d8bad28"
+}

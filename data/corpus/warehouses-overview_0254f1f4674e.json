@@ -1,0 +1,16 @@
+{
+  "doc_id": "warehouses-overview_0254f1f4674e",
+  "title": "Overview of warehouses \u00b6",
+  "content": "Warehouses are required for queries, as well as all DML operations, including loading data into tables. In addition to being defined by its\ntype as either Standard or Snowpark-optimized, a warehouse is defined by its size, as well as the other properties that can be set to help\ncontrol and automate warehouse activity. Warehouses can be started and stopped at any time. They can also be resized at any time, even while running, to accommodate the need for more\nor less compute resources, based on the type of operations being performed by the warehouse.",
+  "section_type": "guide",
+  "source_system": "snowflake",
+  "heading_depth": 1,
+  "chunk_position": 0.0625,
+  "url": "https://docs.snowflake.com/en/user-guide/warehouses-overview",
+  "url_depth": 3,
+  "has_code_block": false,
+  "has_table": false,
+  "doc_length_tokens": 94,
+  "last_updated": null,
+  "parent_doc_id": "warehouses-overview_bd9b5536b57f"
+}

@@ -1,0 +1,16 @@
+{
+  "doc_id": "querying-semistructured_335f45e78283",
+  "title": "Using the FLATTEN Function to Parse Arrays \u00b6",
+  "content": "Parse an array using the FLATTEN function. FLATTEN is a table function that produces a lateral view of a VARIANT, OBJECT, or ARRAY column. The function returns a row for each object, and the LATERAL modifier joins the data with any information outside of the object. Get the names and addresses of all customers. Cast the VARIANT output to string values: ```SELECT value :name ::string as \"Customer Name\" , value :address ::string as \"Address\" FROM car_sales , LATERAL FLATTEN ( INPUT = > SRC :customer ) ; +--------------------+-------------------+ | Customer Name | Address | |--------------------+-------------------| | Joyce Ridgely | San Francisco , CA | | Bradley Greenbloom | New York , NY | +--------------------+-------------------+```",
+  "section_type": "guide",
+  "source_system": "snowflake",
+  "heading_depth": 2,
+  "chunk_position": 0.5238,
+  "url": "https://docs.snowflake.com/en/user-guide/querying-semistructured",
+  "url_depth": 3,
+  "has_code_block": true,
+  "has_table": false,
+  "doc_length_tokens": 114,
+  "last_updated": null,
+  "parent_doc_id": "querying-semistructured_b882afcb9db3"
+}

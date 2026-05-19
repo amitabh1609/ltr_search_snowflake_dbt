@@ -1,0 +1,16 @@
+{
+  "doc_id": "warehouses-considerations_73ac5a8ee8f6",
+  "title": "Warehouse considerations \u00b6",
+  "content": "This topic provides general guidelines and best practices for using virtual warehouses in Snowflake to process queries. It does not provide specific or absolute numbers, values, or recommendations because every query scenario is different and is affected by\nnumerous factors, including number of concurrent users/queries, number of tables being queried, and data size and composition, as well as\nyour specific requirements for warehouse availability, latency, and cost. It also does not cover warehouse considerations for data loading, which are covered in another topic (see the sidebar). The keys to using warehouses effectively and efficiently are: Experiment with different types of queries and different warehouse sizes to determine the combinations that best meet your\nspecific query needs and workload. Don\u2019t focus on warehouse size. Snowflake utilizes per-second billing, so you can run larger warehouses (Large, X-Large,\n2X-Large, etc.) and simply suspend them when not in use. Experiment with different types of queries and different warehouse sizes to determine the combinations that best meet your\nspecific query needs and workload. Don\u2019t focus on warehouse size. Snowflake utilizes per-second billing, so you can run larger warehouses (Large, X-Large,\n2X-Large, etc.) and simply suspend them when not in use. Note These guidelines and best practices apply to both single-cluster warehouses, which are standard for all accounts, and multi-cluster warehouses , which are available in Snowflake Enterprise Edition (and higher).",
+  "section_type": "guide",
+  "source_system": "snowflake",
+  "heading_depth": 1,
+  "chunk_position": 0.0714,
+  "url": "https://docs.snowflake.com/en/user-guide/warehouses-considerations",
+  "url_depth": 3,
+  "has_code_block": false,
+  "has_table": false,
+  "doc_length_tokens": 225,
+  "last_updated": null,
+  "parent_doc_id": "warehouses-considerations_4be2ed55638b"
+}

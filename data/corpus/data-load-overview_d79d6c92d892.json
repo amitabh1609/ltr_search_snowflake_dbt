@@ -1,0 +1,16 @@
+{
+  "doc_id": "data-load-overview_d79d6c92d892",
+  "title": "Compute resources \u00b6",
+  "content": "Bulk loading relies on user-provided virtual warehouses, which are specified in the COPY statement. Users are required to size the warehouse appropriately to accommodate expected loads.",
+  "section_type": "guide",
+  "source_system": "snowflake",
+  "heading_depth": 4,
+  "chunk_position": 0.2333,
+  "url": "https://docs.snowflake.com/en/user-guide/data-load-overview",
+  "url_depth": 3,
+  "has_code_block": false,
+  "has_table": false,
+  "doc_length_tokens": 26,
+  "last_updated": null,
+  "parent_doc_id": "data-load-overview_a76b77c2f1e9"
+}

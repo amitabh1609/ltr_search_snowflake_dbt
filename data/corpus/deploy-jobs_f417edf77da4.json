@@ -1,0 +1,16 @@
+{
+  "doc_id": "deploy-jobs_f417edf77da4",
+  "title": "Prerequisites \u200b",
+  "content": "You must have a dbt account and Developer seat license . For the Trigger on job completion feature, your dbt account must be on the Starter or an Enterprise-tier plan. You must have a dbt project connected to a data platform . You must have access permission to view, create, modify, or run jobs. You must set up a deployment environment . You must have a dbt account and Developer seat license . For the Trigger on job completion feature, your dbt account must be on the Starter or an Enterprise-tier plan. For the Trigger on job completion feature, your dbt account must be on the Starter or an Enterprise-tier plan. For the Trigger on job completion feature, your dbt account must be on the Starter or an Enterprise-tier plan. You must have a dbt project connected to a data platform . You must have access permission to view, create, modify, or run jobs. You must set up a deployment environment .",
+  "section_type": "guide",
+  "source_system": "dbt",
+  "heading_depth": 2,
+  "chunk_position": 0.1667,
+  "url": "https://docs.getdbt.com/docs/deploy/deploy-jobs",
+  "url_depth": 3,
+  "has_code_block": false,
+  "has_table": false,
+  "doc_length_tokens": 162,
+  "last_updated": null,
+  "parent_doc_id": "deploy-jobs_b4d299d10bda"
+}

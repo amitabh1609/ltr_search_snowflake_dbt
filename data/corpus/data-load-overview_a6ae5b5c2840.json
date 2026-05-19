@@ -1,0 +1,16 @@
+{
+  "doc_id": "data-load-overview_a6ae5b5c2840",
+  "title": "Overview of data loading \u00b6",
+  "content": "This topic provides an overview of the main options available to load data into Snowflake. To easily and accurately measure the ingestion latency of your data pipelines, use row timestamps. For more information, see Use row timestamps to measure latency in your pipelines .",
+  "section_type": "guide",
+  "source_system": "snowflake",
+  "heading_depth": 1,
+  "chunk_position": 0.0333,
+  "url": "https://docs.snowflake.com/en/user-guide/data-load-overview",
+  "url_depth": 3,
+  "has_code_block": false,
+  "has_table": false,
+  "doc_length_tokens": 44,
+  "last_updated": null,
+  "parent_doc_id": "data-load-overview_a76b77c2f1e9"
+}

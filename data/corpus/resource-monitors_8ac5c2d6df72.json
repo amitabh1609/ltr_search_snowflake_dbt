@@ -1,0 +1,16 @@
+{
+  "doc_id": "resource-monitors_8ac5c2d6df72",
+  "title": "Assigning warehouses to a resource monitor \u00b6",
+  "content": "Warehouses can be assigned to an existing resource monitor through the web interface or SQL. Note Only users with the ACCOUNTADMIN role can assign warehouses to resource monitors. Sign in to Snowsight . In the navigation menu, select Admin \u00bb Cost management . Select Resource Monitors , then select a resource monitor. Select the More menu ( \u2026 ) in top right corner. Select Edit . If Monitor Type is Account , select Warehouse . Select Warehouse to choose the warehouses to monitor. Sign in to Snowsight . In the navigation menu, select Admin \u00bb Cost management . Select Resource Monitors , then select a resource monitor. Select the More menu ( \u2026 ) in top right corner. Select Edit . If Monitor Type is Account , select Warehouse . Select Warehouse to choose the warehouses to monitor. Use the ALTER WAREHOUSE command to assign a warehouse to a resource monitor. For example, to monitor warehouse my_wh with the resource monitor my_rm , execute the following statement: ```my_wh``` ```my_rm``` ```ALTER WAREHOUSE my_wh SET RESOURCE_MONITOR = my_rm ;```",
+  "section_type": "guide",
+  "source_system": "snowflake",
+  "heading_depth": 2,
+  "chunk_position": 0.8636,
+  "url": "https://docs.snowflake.com/en/user-guide/resource-monitors",
+  "url_depth": 3,
+  "has_code_block": true,
+  "has_table": false,
+  "doc_length_tokens": 177,
+  "last_updated": null,
+  "parent_doc_id": "resource-monitors_b5d67d8bad28"
+}

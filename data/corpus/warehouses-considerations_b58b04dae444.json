@@ -1,0 +1,16 @@
+{
+  "doc_id": "warehouses-considerations_b58b04dae444",
+  "title": "Multi-cluster warehouses improve concurrency \u00b6",
+  "content": "mode, which enables Snowflake to automatically start and stop clusters as needed. When choosing the minimum and maximum number of clusters for a multi-cluster warehouse: Minimum : Keep the default value of 1 ; this ensures that additional clusters are only started as needed. However, if\nhigh-availability of the warehouse is a concern, set the value higher than 1 . This helps ensure multi-cluster warehouse availability\nand continuity in the unlikely event that a cluster fails. Maximum : Set this value as large as possible, while being mindful of the warehouse size and corresponding credit costs. For example, an\nX-Large multi-cluster warehouse with maximum clusters = 10 will consume 160 credits in an hour if all 10 clusters run\ncontinuously for the hour. When choosing the minimum and maximum number of clusters for a multi-cluster warehouse: Keep the default value of 1 ; this ensures that additional clusters are only started as needed. However, if\nhigh-availability of the warehouse is a concern, set the value higher than 1 . This helps ensure multi-cluster warehouse availability\nand continuity in the unlikely event that a cluster fails. ```1``` ```1``` Set this value as large as possible, while being mindful of the warehouse size and corresponding credit costs. For example, an\nX-Large multi-cluster warehouse with maximum clusters = 10 will consume 160 credits in an hour if all 10 clusters run\ncontinuously for the hour. ```10``` Was this page helpful? On this page How are credits charged for warehouses? How does query composition impact warehouse processing? How does warehouse caching impact queries? Creating a warehouse Scaling up vs scaling out How are credits charged for warehouses? How does query composition impact warehouse processing? How does warehouse caching impact queries? Creating a warehouse Scaling up vs scaling out Related content Working with resource monitors Data loading considerations Working with resource monitors Data loading considerations",
+  "section_type": "guide",
+  "source_system": "snowflake",
+  "heading_depth": 3,
+  "chunk_position": 0.9643,
+  "url": "https://docs.snowflake.com/en/user-guide/warehouses-considerations",
+  "url_depth": 3,
+  "has_code_block": true,
+  "has_table": false,
+  "doc_length_tokens": 310,
+  "last_updated": null,
+  "parent_doc_id": "warehouses-considerations_4be2ed55638b"
+}

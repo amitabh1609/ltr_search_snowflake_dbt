@@ -1,0 +1,16 @@
+{
+  "doc_id": "querying-semistructured_42cfed8354c7",
+  "title": "Extracting Values Using the GET Function \u00b6",
+  "content": "GET accepts a VARIANT, OBJECT, or ARRAY value as the first argument and extracts the VARIANT value of the element in the path provided as the second argument. Compute and extract the last element of each array in a VARIANT column using the GET and ARRAY_SIZE functions. ARRAY_SIZE returns the size of the input array: Note This example departs from the car_sales table used elsewhere in this topic. ```car_sales``` ```CREATE OR replace TABLE colors ( v variant ) ; INSERT INTO colors SELECT parse_json ( column1 ) AS v FROM VALUES ( '[{r:255,g:12,b:0},{r:0,g:255,b:0},{r:0,g:0,b:255}]' ) , ( '[{c:0,m:1,y:1,k:0},{c:1,m:0,y:1,k:0},{c:1,m:1,y:0,k:0}]' ) v ; SELECT * , GET ( v , ARRAY_SIZE ( v ) - 1 ) FROM colors ; +---------------+-------------------------+ | V | GET ( V , ARRAY_SIZE ( V ) - 1 ) | |---------------+-------------------------| | [ | { | | { | \"b\" : 255 , | | \"b\" : 0 , | \"g\" : 0 , | | \"g\" : 12 , | \"r\" : 0 | | \"r\" : 255 | } | | } , | | | { | | | \"b\" : 0 , | | | \"g\" : 255 , | | | \"r\" : 0 | | | } , | | | { | | | \"b\" : 255 , | | | \"g\" : 0 , | | | \"r\" : 0 | | | } | | | ] | | | [ | { | | { | \"c\" : 1 , | | \"c\" : 0 , | \"k\" : 0 , | | \"k\" : 0 , | \"m\" : 1 , | | \"m\" : 1 , | \"y\" : 0 | | \"y\" : 1 | } | | } , | | | { | | | \"c\" : 1 , | | | \"k\" : 0 , | | | \"m\" : 0 , | | | \"y\" : 1 | | | } , | | | { | | | \"c\" : 1 , | | | \"k\" : 0 , | | | \"m\" : 1 , | | | \"y\" : 0 | | | } | | | ] | | +---------------+-------------------------+```",
+  "section_type": "guide",
+  "source_system": "snowflake",
+  "heading_depth": 2,
+  "chunk_position": 0.6667,
+  "url": "https://docs.snowflake.com/en/user-guide/querying-semistructured",
+  "url_depth": 3,
+  "has_code_block": true,
+  "has_table": false,
+  "doc_length_tokens": 374,
+  "last_updated": null,
+  "parent_doc_id": "querying-semistructured_b882afcb9db3"
+}

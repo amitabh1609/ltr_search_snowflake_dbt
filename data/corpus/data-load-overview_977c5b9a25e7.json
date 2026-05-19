@@ -1,0 +1,16 @@
+{
+  "doc_id": "data-load-overview_977c5b9a25e7",
+  "title": "Streams on error tables \u00b6",
+  "content": "Streams aren\u2019t supported directly on error tables. To enable change\ntracking on error tables, first create a view on the error table, and then create a stream on the view. The following example shows you how to enable change tracking on error tables: Run the CREATE VIEW command to create a view on the error table: Copy code Expand code block CREATE VIEW my_error_view AS SELECT timestamp , query_id , error_code , error_metadata , error_data FROM ERROR_TABLE ( test_dml_error_logging ) ; Show less See more Scroll to top Run the CREATE STREAM command to create a stream on the view: Copy code Expand code block CREATE STREAM my_error_stream ON VIEW my_error_view ; Show less See more Scroll to top Run the CREATE VIEW command to create a view on the error table: Copy code Expand code block CREATE VIEW my_error_view AS SELECT timestamp , query_id , error_code , error_metadata , error_data FROM ERROR_TABLE ( test_dml_error_logging ) ; Show less See more Scroll to top Run the CREATE VIEW command to create a view on the error table: ```CREATE VIEW my_error_view AS SELECT timestamp , query_id , error_code , error_metadata , error_data FROM ERROR_TABLE ( test_dml_error_logging ) ;``` Run the CREATE STREAM command to create a stream on the view: Copy code Expand code block CREATE STREAM my_error_stream ON VIEW my_error_view ; Show less See more Scroll to top Run the CREATE STREAM command to create a stream on the view: ```CREATE STREAM my_error_stream ON VIEW my_error_view ;```",
+  "section_type": "guide",
+  "source_system": "snowflake",
+  "heading_depth": 3,
+  "chunk_position": 0.8,
+  "url": "https://docs.snowflake.com/en/user-guide/data-load-overview",
+  "url_depth": 3,
+  "has_code_block": true,
+  "has_table": false,
+  "doc_length_tokens": 247,
+  "last_updated": null,
+  "parent_doc_id": "data-load-overview_a76b77c2f1e9"
+}

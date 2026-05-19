@@ -1,0 +1,16 @@
+{
+  "doc_id": "syntax_5830f2630093",
+  "title": "Examples \u200b",
+  "content": ". This language uses the following characters: plus operator ( + ) at operator ( @ ) asterisk operator ( * ) comma operator ( , ) Examples: # multiple arguments can be provided to --select dbt run --select \"my_first_model my_second_model\" # select my_model and all of its children dbt run --select \"my_model+\" # select my_model, its children, and the parents of its children dbt run --select @my_model # these arguments can be projects, models, directory paths, tags, or sources dbt run --select \"tag:nightly my_model finance.base.*\" # use methods and intersections for more complex selectors dbt run --select \"path:marts/finance,tag:nightly,config.materialized:table\" # combine a named selector with another method dbt run --select \"selector:staging,tag:nightly\" plus operator ( + ) at operator ( @ ) asterisk operator ( * ) comma operator ( , ) plus operator ( + ) ```+``` at operator ( @ ) ```@``` asterisk operator ( * ) ```*``` comma operator ( , ) ```,``` Examples: # multiple arguments can be provided to --select dbt run --select \"my_first_model my_second_model\" # select my_model and all of its children dbt run --select \"my_model+\" # select my_model, its children, and the parents of its children dbt run --select @my_model # these arguments can be projects, models, directory paths, tags, or sources dbt run --select \"tag:nightly my_model finance.base.*\" # use methods and intersections for more complex selectors dbt run --select \"path:marts/finance,tag:nightly,config.materialized:table\" # combine a named selector with another method dbt run --select \"selector:staging,tag:nightly\" ```# multiple arguments can be provided to --select dbt run --select \"my_first_model my_second_model\" # select my_model and all of its children dbt run --select \"my_model+\" # select my_model, its children, and the parents of its children dbt run --select @my_model # these arguments can be projects, models, directory paths, tags, or sources dbt run --select \"tag:nightly my_model finance.base.*\" # use methods and intersections for more complex selectors dbt run --select \"path:marts/finance,tag:nightly,config.materialized:table\" # combine a named selector with another method dbt run --select \"selector:staging,tag:nightly\"``` ```# multiple arguments can be provided to --select dbt run --select \"my_first_model my_second_model\" # select my_model and all of its children dbt run --select \"my_model+\" # select my_model, its children, and the parents of its children dbt run --select @my_model # these arguments can be projects, models, directory paths, tags, or",
+  "section_type": "reference",
+  "source_system": "dbt",
+  "heading_depth": 3,
+  "chunk_position": 0.7,
+  "url": "https://docs.getdbt.com/reference/node-selection/syntax",
+  "url_depth": 3,
+  "has_code_block": true,
+  "has_table": false,
+  "doc_length_tokens": 373,
+  "last_updated": null,
+  "parent_doc_id": "syntax_4696531ebbff"
+}

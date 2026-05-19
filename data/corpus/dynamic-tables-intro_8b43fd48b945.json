@@ -1,0 +1,16 @@
+{
+  "doc_id": "dynamic-tables-intro_8b43fd48b945",
+  "title": "Dynamic table refresh \u00b6",
+  "content": "Dynamic tables aim to refresh within the target lag you specify. For example, a target lag of five minutes ensures that the data in the dynamic\ntable is no more than five minutes behind data updates to the base table. You set the refresh mode when you create the table and, afterward,\nrefreshes can happen on a schedule or manually. For more information, see Understanding dynamic table initialization and refresh and Understanding dynamic table target lag .",
+  "section_type": "guide",
+  "source_system": "snowflake",
+  "heading_depth": 3,
+  "chunk_position": 0.625,
+  "url": "https://docs.snowflake.com/en/user-guide/dynamic-tables-intro",
+  "url_depth": 3,
+  "has_code_block": false,
+  "has_table": false,
+  "doc_length_tokens": 77,
+  "last_updated": null,
+  "parent_doc_id": "dynamic-tables-intro_1e0f35d19382"
+}

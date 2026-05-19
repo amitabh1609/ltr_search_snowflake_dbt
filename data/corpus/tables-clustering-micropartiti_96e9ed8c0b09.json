@@ -1,0 +1,16 @@
+{
+  "doc_id": "tables-clustering-micropartiti_96e9ed8c0b09",
+  "title": "Clustering Depth Illustrated \u00b6",
+  "content": "The following diagram provides a conceptual example of a table consisting of five micro-partitions with values ranging from A to Z, and illustrates how overlap affects clustering depth: As this diagram illustrates: At the beginning, the range of values in all the micro-partitions overlap. As the number of overlapping micro-partitions decreases, the overlap depth decreases. When there is no overlap in the range of values across all micro-partitions, the micro-partitions are considered to be in a constant state (i.e. they cannot be improved by clustering). At the beginning, the range of values in all the micro-partitions overlap. As the number of overlapping micro-partitions decreases, the overlap depth decreases. When there is no overlap in the range of values across all micro-partitions, the micro-partitions are considered to be in a constant state (i.e. they cannot be improved by clustering). The diagram is not intended to represent an actual table. In an actual table, with data contained in a large numbers of micro-partitions, reaching a constant state across all micro-partitions is neither\nlikely nor required to improve query performance.",
+  "section_type": "guide",
+  "source_system": "snowflake",
+  "heading_depth": 3,
+  "chunk_position": 0.8333,
+  "url": "https://docs.snowflake.com/en/user-guide/tables-clustering-micropartitions",
+  "url_depth": 3,
+  "has_code_block": false,
+  "has_table": false,
+  "doc_length_tokens": 177,
+  "last_updated": null,
+  "parent_doc_id": "tables-clustering-micropartiti_696a94c923b9"
+}

@@ -1,0 +1,16 @@
+{
+  "doc_id": "get_path_5be664e07f10",
+  "title": "Examples \u00b6",
+  "content": "Create a table with a VARIANT column and insert data. Use the PARSE_JSON function to insert the VARIANT data.\nThe VARIANT values contain nested ARRAY values and OBJECT values. ```CREATE OR REPLACE TABLE get_path_demo ( id INTEGER , v VARIANT ) ; INSERT INTO get_path_demo ( id , v ) SELECT 1 , PARSE_JSON ( '{\n           \"array1\" : [\n             {\"id1\": \"value_a1\", \"id2\": \"value_a2\", \"id3\": \"value_a3\"}\n           ],\n           \"array2\" : [\n             {\"id1\": \"value_b1\", \"id2\": \"value_b2\", \"id3\": \"value_b3\"}\n           ],\n           \"object_outer_key1\" : {\n             \"object_inner_key1a\": \"object_x1\",\n             \"object_inner_key1b\": \"object_x2\"\n           }\n         }' ) ; INSERT INTO get_path_demo ( id , v ) SELECT 2 , PARSE_JSON ( '{\n           \"array1\" : [\n             {\"id1\": \"value_c1\", \"id2\": \"value_c2\", \"id3\": \"value_c3\"}\n           ],\n           \"array2\" : [\n             {\"id1\": \"value_d1\", \"id2\": \"value_d2\", \"id3\": \"value_d3\"}\n           ],\n           \"object_outer_key1\" : {\n             \"object_inner_key1a\": \"object_y1\",\n             \"object_inner_key1b\": \"object_y2\"\n           }",
+  "section_type": "reference",
+  "source_system": "snowflake",
+  "heading_depth": 2,
+  "chunk_position": 0.75,
+  "url": "https://docs.snowflake.com/en/sql-reference/functions/get_path",
+  "url_depth": 4,
+  "has_code_block": true,
+  "has_table": false,
+  "doc_length_tokens": 129,
+  "last_updated": null,
+  "parent_doc_id": "get_path_dd25dff11933"
+}

@@ -1,0 +1,16 @@
+{
+  "doc_id": "tables-clustering-keys_e87345660d42",
+  "title": "Defining a Clustering Key for a Table \u00b6",
+  "content": "A clustering key can be defined when a table is created by appending a CLUSTER BY clause to CREATE TABLE : ```CLUSTER BY``` ```CREATE TABLE <name> . . . CLUSTER BY ( <expr1> [ , <expr2> . . . ] )``` Where each clustering key consists of one or more table columns/expressions, which can be of any data type, except GEOGRAPHY, VARIANT, OBJECT, or ARRAY. A clustering key can contain any of the following: Base columns. Expressions on base columns. Expressions on paths in VARIANT columns. Base columns. Expressions on base columns. Expressions on paths in VARIANT columns",
+  "section_type": "guide",
+  "source_system": "snowflake",
+  "heading_depth": 3,
+  "chunk_position": 0.6667,
+  "url": "https://docs.snowflake.com/en/user-guide/tables-clustering-keys",
+  "url_depth": 3,
+  "has_code_block": true,
+  "has_table": false,
+  "doc_length_tokens": 98,
+  "last_updated": null,
+  "parent_doc_id": "tables-clustering-keys_2db85972795c"
+}

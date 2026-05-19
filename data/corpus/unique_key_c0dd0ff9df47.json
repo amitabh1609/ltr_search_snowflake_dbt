@@ -1,0 +1,16 @@
+{
+  "doc_id": "unique_key_c0dd0ff9df47",
+  "title": "Use an id column as a unique key \u200b",
+  "content": "```id``` Models Snapshots Models Snapshots Snapshots In this example, the id column is the unique key for an incremental model. models/my_incremental_model.sql {{ config ( materialized = 'incremental' , unique_key = 'id' ) }} select * from . . ```id``` ```{{ config ( materialized = 'incremental' , unique_key = 'id' ) }} select * from . .``` ```{{ config ( materialized = 'incremental' , unique_key = 'id' ) }} select * from . .``` In this example, the id column is used as a unique key for a snapshot. You can also specify configurations in your dbt_project.yml file if multiple snapshots share the same unique_key : dbt_project.yml snapshots : <resource-path> : +unique_key : id ```id``` You can also specify configurations in your dbt_project.yml file if multiple snapshots share the same unique_key : dbt_project.yml snapshots : <resource-path> : +unique_key : id ```dbt_project.yml``` ```unique_key``` ```snapshots : <resource-path> : +unique_key : id``` ```snapshots : <resource-path> : +unique_key : id```",
+  "section_type": "reference",
+  "source_system": "dbt",
+  "heading_depth": 3,
+  "chunk_position": 0.6667,
+  "url": "https://docs.getdbt.com/reference/resource-configs/unique_key",
+  "url_depth": 3,
+  "has_code_block": true,
+  "has_table": false,
+  "doc_length_tokens": 155,
+  "last_updated": null,
+  "parent_doc_id": "unique_key_5672313707e1"
+}

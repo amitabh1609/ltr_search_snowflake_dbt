@@ -1,0 +1,16 @@
+{
+  "doc_id": "tables-clustering-keys_0cc56d9cdf6d",
+  "title": "What is a Clustering Key? \u00b6",
+  "content": "A clustering key is a subset of columns in a table (or expressions on a table) that are explicitly designated to co-locate the data in the table in the same micro-partitions . This is useful for very large tables where the ordering was not ideal (at the time the data was inserted/loaded) or\nextensive DML has caused the table\u2019s natural clustering to degrade. Some general indicators that can help determine whether to define a clustering key for a table include: Queries on the table are running slower than expected or have noticeably degraded over time. The clustering depth for the table is large. Queries on the table are running slower than expected or have noticeably degraded over time. The clustering depth for the table is large. A clustering key can be defined at table creation (using the CREATE TABLE command) or afterward (using the ALTER TABLE command).\nThe clustering key for a table can also be altered or dropped at any time. Attention Clustering keys cannot be defined for hybrid tables . In hybrid tables, data is always ordered by primary key.",
+  "section_type": "guide",
+  "source_system": "snowflake",
+  "heading_depth": 2,
+  "chunk_position": 0.1333,
+  "url": "https://docs.snowflake.com/en/user-guide/tables-clustering-keys",
+  "url_depth": 3,
+  "has_code_block": false,
+  "has_table": false,
+  "doc_length_tokens": 182,
+  "last_updated": null,
+  "parent_doc_id": "tables-clustering-keys_2db85972795c"
+}

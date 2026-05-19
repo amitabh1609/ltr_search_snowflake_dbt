@@ -1,0 +1,16 @@
+{
+  "doc_id": "warehouses-overview_cd0670a78380",
+  "title": "Impact on query processing \u00b6",
+  "content": "The size of a warehouse can impact the amount of time required to execute queries submitted to the warehouse, particularly for larger, more\ncomplex queries. In general, query performance scales with warehouse size because larger warehouses have more compute resources available to\nprocess queries. If queries processed by a warehouse are running slowly, you can always resize the warehouse to provision more compute resources. The\nadditional resources do not impact any queries that are already running, but once they are fully provisioned they become available for use\nby any queries that are queued or newly submitted. Tip Larger is not necessarily faster for small, basic queries. For more warehouse tips and guidelines, see Warehouse considerations .",
+  "section_type": "guide",
+  "source_system": "snowflake",
+  "heading_depth": 3,
+  "chunk_position": 0.375,
+  "url": "https://docs.snowflake.com/en/user-guide/warehouses-overview",
+  "url_depth": 3,
+  "has_code_block": false,
+  "has_table": false,
+  "doc_length_tokens": 116,
+  "last_updated": null,
+  "parent_doc_id": "warehouses-overview_bd9b5536b57f"
+}

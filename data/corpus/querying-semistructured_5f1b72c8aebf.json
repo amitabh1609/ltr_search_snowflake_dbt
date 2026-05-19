@@ -1,0 +1,16 @@
+{
+  "doc_id": "querying-semistructured_5f1b72c8aebf",
+  "title": "Bracket Notation \u00b6",
+  "content": "Alternatively, use bracket notation to traverse the path in an object: <column>['<level1_element>']['<level2_element>'] . Enclose element names in single quotes. Values are retrieved as strings. ```<column>['<level1_element>']['<level2_element>']``` Get the names of all salespeople who sold cars: ```_01 SELECT src [ 'salesperson' ] [ 'name' ] FROM car_sales ORDER BY 1 ; +----------------------------+ | SRC [ 'SALESPERSON' ] [ 'NAME' ] | |----------------------------| | \"Frank Beasley\" | | \"Greg Northrup\" | +----------------------------+```",
+  "section_type": "guide",
+  "source_system": "snowflake",
+  "heading_depth": 3,
+  "chunk_position": 0.2381,
+  "url": "https://docs.snowflake.com/en/user-guide/querying-semistructured",
+  "url_depth": 3,
+  "has_code_block": true,
+  "has_table": true,
+  "doc_length_tokens": 69,
+  "last_updated": null,
+  "parent_doc_id": "querying-semistructured_b882afcb9db3"
+}

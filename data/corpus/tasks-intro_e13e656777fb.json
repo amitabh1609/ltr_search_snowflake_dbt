@@ -1,0 +1,16 @@
+{
+  "doc_id": "tasks-intro_e13e656777fb",
+  "title": "Define schedules or triggers \u00b6",
+  "content": "A task can be set to run on a fixed schedule, or it can be triggered by an event, for example, when a stream has new data. Run a task on a fixed schedule Run a task whenever a stream has new data Run a task on a fixed schedule Run a task whenever a stream has new data When a task is created, it starts as suspended.\nTo allow a task to follow a schedule or detect events continuously, use ALTER TASK \u2026 RESUME .\nTo run the task one time, use EXECUTE TASK .",
+  "section_type": "guide",
+  "source_system": "snowflake",
+  "heading_depth": 2,
+  "chunk_position": 0.2708,
+  "url": "https://docs.snowflake.com/en/user-guide/tasks-intro",
+  "url_depth": 3,
+  "has_code_block": false,
+  "has_table": false,
+  "doc_length_tokens": 96,
+  "last_updated": null,
+  "parent_doc_id": "tasks-intro_22cdaf82db39"
+}

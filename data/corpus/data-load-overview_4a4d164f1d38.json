@@ -1,0 +1,16 @@
+{
+  "doc_id": "data-load-overview_4a4d164f1d38",
+  "title": "Access control requirements for error tables \u00b6",
+  "content": "Any role that can insert into a base table can trigger inserts into its error table.\nRegardless of the current role, direct inserts into an error table aren\u2019t allowed. The following users can run SELECT statements on an error table: The owner of the error table\u2019s base table. Users who have been granted SELECT ERROR TABLE privilege privileges on the base table, either through a\nrole or directly. To grant SELECT ERROR TABLE privilege on a base table, run a GRANT <privileges> \u2026 TO ROLE statement or a GRANT <privileges> \u2026 TO USER statement. These statements use the following syntax: Copy code Expand code block GRANT SELECT ERROR TABLE ON TABLE <base_table_name> TO ROLE <role_name> GRANT SELECT ERROR TABLE ON TABLE <base_table_name> TO USER <user_name> Show less See more Scroll to top For example, to grant SELECT ERROR TABLE privilege on a base table named mybasetable to a role named myrole ,\nrun the following statement: Copy code Expand code block GRANT SELECT ERROR TABLE ON TABLE mybasetable TO ROLE myrole ; Show less See more Scroll to top The owner of the error table\u2019s base table. The owner of the error table\u2019s base table. Users who have been granted SELECT ERROR TABLE privilege privileges on the base table, either through a\nrole or directly. To grant SELECT ERROR TABLE privilege on a base table, run a GRANT <privileges> \u2026 TO ROLE statement or a GRANT <privileges> \u2026 TO USER statement. These statements use the following syntax: Copy code Expand code block GRANT SELECT ERROR TABLE ON TABLE <base_table_name> TO ROLE <role_name> GRANT SELECT ERROR TABLE ON TABLE <base_table_name> TO USER <user_name> Show less See more Scroll to top For example, to grant SELECT ERROR TABLE privilege on a base table named mybasetable to a role named myrole ,\nrun the following statement: Copy code Expand code block GRANT SELECT ERROR TABLE ON TABLE mybasetable TO ROLE myrole ; Show less See more Scroll to top Users who have been granted SELECT ERROR TABLE privilege privileges on the base table, either through a\nrole or directly. To grant SELECT ERROR TABLE privilege on a base table, run a GRANT <privileges> \u2026 TO ROLE statement or a GRANT <privileges> \u2026 TO USER statement. These statements use the following syntax: ```GRANT SELECT ERROR TABLE ON TABLE <base_table_name> TO ROLE <role_name> GRANT SELECT ERROR TABLE ON TABLE <base_table_name> TO USER <user_name>``` For example, to grant SELECT ERROR TABLE privilege on a base table named mybasetable to a role named myrole ,",
+  "section_type": "guide",
+  "source_system": "snowflake",
+  "heading_depth": 4,
+  "chunk_position": 0.7333,
+  "url": "https://docs.snowflake.com/en/user-guide/data-load-overview",
+  "url_depth": 3,
+  "has_code_block": true,
+  "has_table": false,
+  "doc_length_tokens": 418,
+  "last_updated": null,
+  "parent_doc_id": "data-load-overview_a76b77c2f1e9"
+}

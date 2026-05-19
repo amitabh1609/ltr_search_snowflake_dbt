@@ -1,0 +1,16 @@
+{
+  "doc_id": "resource-monitors_c56b5656afdf",
+  "title": "Warehouse suspension and resumption \u00b6",
+  "content": "usage for one warehouse impacting the other assigned warehouses. Utilize buffers in the quota thresholds for actions (e.g. set a threshold to 90% instead of 100%). This will help ensure that your credit usage doesn\u2019t exceed the quota. Utilize buffers in the quota thresholds for actions (e.g. set a threshold to 90% instead of 100%). This will help ensure that your credit usage doesn\u2019t exceed the quota. To more strictly control credit usage for individual warehouses, assign only a single warehouse to each resource monitor. When multiple warehouses are assigned to the same resource monitor, they share the same quota thresholds, which may result in credit\nusage for one warehouse impacting the other assigned warehouses. To more strictly control credit usage for individual warehouses, assign only a single warehouse to each resource monitor. When multiple warehouses are assigned to the same resource monitor, they share the same quota thresholds, which may result in credit\nusage for one warehouse impacting the other assigned warehouses.",
+  "section_type": "guide",
+  "source_system": "snowflake",
+  "heading_depth": 2,
+  "chunk_position": 0.3864,
+  "url": "https://docs.snowflake.com/en/user-guide/resource-monitors",
+  "url_depth": 3,
+  "has_code_block": false,
+  "has_table": false,
+  "doc_length_tokens": 163,
+  "last_updated": null,
+  "parent_doc_id": "resource-monitors_b5d67d8bad28"
+}

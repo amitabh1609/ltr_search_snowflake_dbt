@@ -1,0 +1,16 @@
+{
+  "doc_id": "materializations_a0012f81540a",
+  "title": "Overview \u200b",
+  "content": "Materializations are strategies for persisting dbt models in a warehouse. There are five types of materializations built into dbt. They are: table view incremental ephemeral materialized view table view incremental ephemeral materialized view You can also configure custom materializations in dbt. Custom materializations are a powerful way to extend dbt's functionality to meet your specific needs. For a detailed guide on materializations, refer to Materializations best practices . For information about data streaming, refer to How to handle real-time data .",
+  "section_type": "guide",
+  "source_system": "dbt",
+  "heading_depth": 2,
+  "chunk_position": 0.0833,
+  "url": "https://docs.getdbt.com/docs/build/materializations",
+  "url_depth": 3,
+  "has_code_block": false,
+  "has_table": false,
+  "doc_length_tokens": 81,
+  "last_updated": null,
+  "parent_doc_id": "materializations_303aab121b77"
+}

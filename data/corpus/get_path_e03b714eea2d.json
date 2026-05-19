@@ -1,0 +1,16 @@
+{
+  "doc_id": "get_path_e03b714eea2d",
+  "title": "Alternative interfaces",
+  "content": "On this page Syntax Arguments Returns Usage notes Examples Syntax Arguments Returns Usage notes Examples",
+  "section_type": "reference",
+  "source_system": "snowflake",
+  "heading_depth": 3,
+  "chunk_position": 0.875,
+  "url": "https://docs.snowflake.com/en/sql-reference/functions/get_path",
+  "url_depth": 4,
+  "has_code_block": false,
+  "has_table": false,
+  "doc_length_tokens": 15,
+  "last_updated": null,
+  "parent_doc_id": "get_path_dd25dff11933"
+}

@@ -1,0 +1,16 @@
+{
+  "doc_id": "incremental-models_331abe84434e",
+  "title": "Introduction",
+  "content": "Build dbt projects Enhance your models Incremental models Configure incremental models Build dbt projects Enhance your models Incremental models Configure incremental models Build dbt projects Enhance your models Incremental models Configure incremental models Enhance your models Incremental models Configure incremental models Incremental models Configure incremental models Configure incremental models",
+  "section_type": "guide",
+  "source_system": "dbt",
+  "heading_depth": 1,
+  "chunk_position": 0.0,
+  "url": "https://docs.getdbt.com/docs/build/incremental-models",
+  "url_depth": 3,
+  "has_code_block": false,
+  "has_table": false,
+  "doc_length_tokens": 49,
+  "last_updated": null,
+  "parent_doc_id": "incremental-models_331abe84434e"
+}

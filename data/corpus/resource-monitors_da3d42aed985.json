@@ -1,0 +1,16 @@
+{
+  "doc_id": "resource-monitors_da3d42aed985",
+  "title": "Creating a resource monitor with a custom schedule \u00b6",
+  "content": "You can create a resource monitor that uses a schedule other than the default using the web interface or SQL. Note Only users with the ACCOUNTADMIN role can create resource monitors. Complete the following steps to create a resource monitor with a custom schedule: Sign in to Snowsight . In the navigation menu, select Admin \u00bb Cost management . Select Resource Monitors , then select + Resource Monitor . For Name , enter a name for the resource monitor. For Credit Quota , enter the number of credits for each specified interval. Select the Monitor Type . Choose Account to create an account monitor or\nchoose Warehouse to select the warehouses to monitor. Select Schedule \u00bb Customize to set a custom schedule for the specified interval. You can skip this step to use the default schedule . You can set a custom start and end date using Custom Start Date and Custom End Date , or specify a date range\nby using the Range tab. Note If you choose to end monitoring at a specified date and time, all assigned warehouses are suspended on that date and time even\nif the credit quota has not been reached. A notification is sent when this occurs that states the resource monitor has reached\na percentage of its quota and has triggered a suspend immediate action. The percentage of the quota reflects the number\nof used credits in the current interval up to the end date and might not be a threshold you specified. You can also customize the specified interval for monitoring. Select Resets and you can select from the following periodic\nintervals at which to reset the credit quota: Monthly Daily Weekly Yearly Never For Actions , choose which notifications to enable by entering a threshold next to the option. You must select at\nleast one option. Select Add to create additional notifications. You can specify up to five notify actions. For Actions and Notifications , enable a given action or notification by entering a threshold next to the option.",
+  "section_type": "guide",
+  "source_system": "snowflake",
+  "heading_depth": 3,
+  "chunk_position": 0.6818,
+  "url": "https://docs.snowflake.com/en/user-guide/resource-monitors",
+  "url_depth": 3,
+  "has_code_block": false,
+  "has_table": false,
+  "doc_length_tokens": 339,
+  "last_updated": null,
+  "parent_doc_id": "resource-monitors_b5d67d8bad28"
+}

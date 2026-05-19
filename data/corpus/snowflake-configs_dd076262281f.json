@@ -1,0 +1,16 @@
+{
+  "doc_id": "snowflake-configs_dd076262281f",
+  "title": "Transient tables \u200b",
+  "content": "Snowflake supports the creation of transient tables . Snowflake does not preserve a history for these tables, which can result in a measurable reduction of your Snowflake storage costs. Transient tables participate in time travel to a limited degree with a retention period of 1 day by default with no fail-safe period. Weigh these tradeoffs when deciding whether or not to configure your dbt models as transient . By default, all Snowflake tables created by dbt are transient . ```transient``` ```transient```",
+  "section_type": "reference",
+  "source_system": "dbt",
+  "heading_depth": 2,
+  "chunk_position": 0.4516,
+  "url": "https://docs.getdbt.com/reference/resource-configs/snowflake-configs",
+  "url_depth": 3,
+  "has_code_block": true,
+  "has_table": false,
+  "doc_length_tokens": 81,
+  "last_updated": null,
+  "parent_doc_id": "snowflake-configs_630692246a83"
+}

@@ -1,0 +1,16 @@
+{
+  "doc_id": "flatten_a320a97ac4c2",
+  "title": "Examples \u00b6",
+  "content": ". d | NULL | \"X\" | { | | | | | | | \"d\" : \"X\" | | | | | | | } | +-----+------+------+-------+------------+--------------+``` The following example shows the effect of the MODE parameter: ```SELECT * FROM TABLE ( FLATTEN ( INPUT = > PARSE_JSON ( '{\"a\":1, \"b\":[77,88], \"c\": {\"d\":\"X\"}}' ) , RECURSIVE = > TRUE , MODE = > 'OBJECT' ) ) f ;``` ```+-----+-----+------+-------+------------+--------------+ | SEQ | KEY | PATH | INDEX | VALUE | THIS | |-----+-----+------+-------+------------+--------------| | 1 | a | a | NULL | 1 | { | | | | | | | \"a\" : 1 , | | | | | | | \"b\" : [ | | | | | | | 77 , | | | | | | | 88 | | | | | | | ] , | | | | | | | \"c\" : { | | | | | | | \"d\" : \"X\" | | | | | | | } | | | | | | | } | | 1 | b | b | NULL | [ | { | | | | | | 77 , | \"a\" : 1 , | | | | | | 88 | \"b\" : [ | | | | | | ] | 77 , | | | | | | | 88 | | | | | | | ] , | | | | | | | \"c\" : { | | | | | | | \"d\" : \"X\" | | | | | | | } | | | | | | | } | | 1 | c | c | NULL | { | { | | | | | | \"d\" : \"X\" | \"a\" : 1 , | | | | | | } | \"b\" : [ | | | | | | | 77 , | | | | | | | 88 | | | | | | | ] , | | | | | | | \"c\" : { | | | | | | | \"d\" : \"X\" | | | | | | | } | | | | | | | } | | 1 | d | c . d | NULL | \"X\" | { | | | | | | | \"d\" : \"X\" | | | | | | | } | +-----+-----+------+-------+------------+--------------+``` The following example explodes an array that is nested within another array. Create the following table: ```CREATE OR REPLACE TABLE persons AS SELECT column1 AS id , PARSE_JSON ( column2 ) as c FROM values ( 12712555 , '{ name:  { first: \"John\", last: \"Smith\"},",
+  "section_type": "reference",
+  "source_system": "snowflake",
+  "heading_depth": 2,
+  "chunk_position": 0.825,
+  "url": "https://docs.snowflake.com/en/sql-reference/functions/flatten",
+  "url_depth": 4,
+  "has_code_block": true,
+  "has_table": false,
+  "doc_length_tokens": 459,
+  "last_updated": null,
+  "parent_doc_id": "flatten_ca50a7997a17"
+}

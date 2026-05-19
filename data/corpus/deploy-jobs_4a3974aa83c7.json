@@ -1,0 +1,16 @@
+{
+  "doc_id": "deploy-jobs_4a3974aa83c7",
+  "title": "Delete a job \u200b",
+  "content": "To delete a job or multiple jobs in dbt : Click Deploy on the navigation header. Click Jobs and select the job you want to delete. Click Settings on the top right of the page and then click Edit . Scroll to the bottom of the page and click Delete job to delete the job. Click Deploy on the navigation header. Click Jobs and select the job you want to delete. Click Settings on the top right of the page and then click Edit . Scroll to the bottom of the page and click Delete job to delete the job. Confirm your action in the pop-up by clicking Confirm delete in the bottom right to delete the job immediately. This action cannot be undone. However, you can create a new job with the same information if the deletion was made in error. Refresh the page, and the deleted job should now be gone. If you want to delete multiple jobs, you'll need to perform these steps for each job. Confirm your action in the pop-up by clicking Confirm delete in the bottom right to delete the job immediately. This action cannot be undone. However, you can create a new job with the same information if the deletion was made in error. Refresh the page, and the deleted job should now be gone. If you want to delete multiple jobs, you'll need to perform these steps for each job. If you're having any issues, feel free to contact us for additional help.",
+  "section_type": "guide",
+  "source_system": "dbt",
+  "heading_depth": 2,
+  "chunk_position": 0.5833,
+  "url": "https://docs.getdbt.com/docs/deploy/deploy-jobs",
+  "url_depth": 3,
+  "has_code_block": false,
+  "has_table": false,
+  "doc_length_tokens": 251,
+  "last_updated": null,
+  "parent_doc_id": "deploy-jobs_b4d299d10bda"
+}

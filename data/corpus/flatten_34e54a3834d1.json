@@ -1,0 +1,16 @@
+{
+  "doc_id": "flatten_34e54a3834d1",
+  "title": "Usage notes \u00b6",
+  "content": "For single-level arrays, TABLE(FLATTEN(...)) and LATERAL FLATTEN(...) produce the same\nresult. For nested data structures where you need to chain multiple FLATTEN calls, use LATERAL so that each subsequent FLATTEN can\nreference the output of the previous one. For information about using this function with structured types , see Using the FLATTEN function with values of structured types . For single-level arrays, TABLE(FLATTEN(...)) and LATERAL FLATTEN(...) produce the same\nresult. For nested data structures where you need to chain multiple FLATTEN calls, use LATERAL so that each subsequent FLATTEN can\nreference the output of the previous one. ```TABLE(FLATTEN(...))``` ```LATERAL FLATTEN(...)``` For information about using this function with structured types , see Using the FLATTEN function with values of structured types .",
+  "section_type": "reference",
+  "source_system": "snowflake",
+  "heading_depth": 2,
+  "chunk_position": 0.625,
+  "url": "https://docs.snowflake.com/en/sql-reference/functions/flatten",
+  "url_depth": 4,
+  "has_code_block": true,
+  "has_table": false,
+  "doc_length_tokens": 121,
+  "last_updated": null,
+  "parent_doc_id": "flatten_ca50a7997a17"
+}

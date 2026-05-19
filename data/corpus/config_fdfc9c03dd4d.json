@@ -1,0 +1,16 @@
+{
+  "doc_id": "config_fdfc9c03dd4d",
+  "title": "config.meta_require \u200b",
+  "content": "This functionality is available starting in dbt Core v1.10 and in the dbt Fusion engine . Args : name : The name of the configuration variable to retrieve from meta (required) name : The name of the configuration variable to retrieve from meta (required) ```name``` ```meta``` The config.meta_require function retrieves custom configurations stored under the meta dictionary. Unlike config.require() , this function exclusively checks config.meta and won't result in deprecation warnings. If the configuration is not found, dbt raises a compilation error. ```config.meta_require``` ```meta``` ```config.require()``` ```config.meta``` Use this function when you need to ensure a custom configuration exists under meta . ```meta``` Note that config.meta_require is not yet supported in Python models. ```config.meta_require``` Example usage: ```{ % materialization custom_materialization , default - % } -- Require a custom config from meta, throws error if not found { % - set required_setting = config . meta_require ( 'required_setting' ) - % } . . .``` ```{ % materialization custom_materialization , default - % } -- Require a custom config from meta, throws error if not found { % - set required_setting = config . meta_require ( 'required_setting' ) - % } . . .``` Example model configuration: ```models : - name : my_model config : meta : required_setting : \"my_value\"``` ```models : - name : my_model config : meta : required_setting : \"my_value\"```",
+  "section_type": "reference",
+  "source_system": "dbt",
+  "heading_depth": 2,
+  "chunk_position": 0.7143,
+  "url": "https://docs.getdbt.com/reference/dbt-jinja-functions/config",
+  "url_depth": 3,
+  "has_code_block": true,
+  "has_table": false,
+  "doc_length_tokens": 222,
+  "last_updated": null,
+  "parent_doc_id": "config_b063c577c789"
+}

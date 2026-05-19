@@ -1,0 +1,16 @@
+{
+  "doc_id": "querying-semistructured_bacfc6230faf",
+  "title": "Use lambda functions on data with Snowflake higher-order functions \u00b6",
+  "content": "Snowflake higher-order functions enable you to use lambda functions to filter, reduce, and transform semi-structured\nand structured data. When you call a Snowflake higher-order function, you use a lambda expression to create\nthe lambda function that operates on the data, which is specified in an array .\nSnowflake higher-order functions provide a concise, readable, and efficient way to perform data manipulation\nand advanced analysis. The following higher-order functions are available: FILTER REDUCE TRANSFORM FILTER REDUCE TRANSFORM",
+  "section_type": "guide",
+  "source_system": "snowflake",
+  "heading_depth": 2,
+  "chunk_position": 0.8095,
+  "url": "https://docs.snowflake.com/en/user-guide/querying-semistructured",
+  "url_depth": 3,
+  "has_code_block": false,
+  "has_table": false,
+  "doc_length_tokens": 76,
+  "last_updated": null,
+  "parent_doc_id": "querying-semistructured_b882afcb9db3"
+}

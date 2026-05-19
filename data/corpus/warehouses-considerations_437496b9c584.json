@@ -1,0 +1,16 @@
+{
+  "doc_id": "warehouses-considerations_437496b9c584",
+  "title": "Selecting a warehouse for Snowsight \u00b6",
+  "content": "Certain Snowsight pages, such as Task Run History or Data Preview , require a warehouse to run SQL queries in order to\ndisplay more than just metadata. On these pages, a warehouse selector indicates the warehouse where these UI queries are running. A green\ndot indicates when the warehouse is active. An X-Small warehouse is recommended and generally sufficient for most of these queries, however large accounts may see performance\nimprovements by using a larger warehouse. In some cases, your account is not billed for client-generated statements. For example, SHOW TABLES does not\nrequire a warehouse to retrieve data, so no charges apply. For more information about warehouses in general, see Overview of warehouses . Note Snowsight performance can be affected if the warehouse is temporarily overloaded and UI queries are queued behind other active\nworkloads. If you notice inconsistent Snowsight performance, Snowflake recommends that you review the selected warehouse for\noverload and consider using one with lower utilization. Large accounts with many active users might benefit from a dedicated X-Small\nwarehouse for UI-related tasks. You can view which Snowsight queries have been running on the currently selected warehouse and when they ran. To monitor these\nqueries, follow these steps: In the navigation menu, select Monitoring \u00bb Query History . Select the Filters drop-down list. Select the Client-generated statements checkbox to view internal queries run by a client, driver, or library, including the web interface. Select Apply Filters . In the navigation menu, select Monitoring \u00bb Query History . Select the Filters drop-down list. Select the Client-generated statements checkbox to view internal queries run by a client, driver, or library, including the web interface. Select Apply Filters . For information about cost governance, see Exploring compute cost .",
+  "section_type": "guide",
+  "source_system": "snowflake",
+  "heading_depth": 3,
+  "chunk_position": 0.5,
+  "url": "https://docs.snowflake.com/en/user-guide/warehouses-considerations",
+  "url_depth": 3,
+  "has_code_block": false,
+  "has_table": false,
+  "doc_length_tokens": 288,
+  "last_updated": null,
+  "parent_doc_id": "warehouses-considerations_4be2ed55638b"
+}

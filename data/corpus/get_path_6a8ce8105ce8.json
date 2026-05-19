@@ -1,0 +1,16 @@
+{
+  "doc_id": "get_path_6a8ce8105ce8",
+  "title": "GET _ PATH , : \u00b6",
+  "content": "```:``` Extracts a value from semi-structured data using a path name. GET_PATH is a variation of GET ; it takes a VARIANT , OBJECT ,\nor ARRAY column name as the first argument, and extracts the value of the field or the\nelement according to the path name provided as the second argument.",
+  "section_type": "reference",
+  "source_system": "snowflake",
+  "heading_depth": 1,
+  "chunk_position": 0.125,
+  "url": "https://docs.snowflake.com/en/sql-reference/functions/get_path",
+  "url_depth": 4,
+  "has_code_block": true,
+  "has_table": false,
+  "doc_length_tokens": 53,
+  "last_updated": null,
+  "parent_doc_id": "get_path_dd25dff11933"
+}

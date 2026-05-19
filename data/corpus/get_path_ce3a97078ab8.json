@@ -1,0 +1,16 @@
+{
+  "doc_id": "get_path_ce3a97078ab8",
+  "title": "Examples \u00b6",
+  "content": "}' ) ; SELECT * FROM get_path_demo ;``` ```+----+----------------------------------------+ | ID | V | |----+----------------------------------------| | 1 | { | | | \"array1\" : [ | | | { | | | \"id1\" : \"value_a1\" , | | | \"id2\" : \"value_a2\" , | | | \"id3\" : \"value_a3\" | | | } | | | ] , | | | \"array2\" : [ | | | { | | | \"id1\" : \"value_b1\" , | | | \"id2\" : \"value_b2\" , | | | \"id3\" : \"value_b3\" | | | } | | | ] , | | | \"object_outer_key1\" : { | | | \"object_inner_key1a\" : \"object_x1\" , | | | \"object_inner_key1b\" : \"object_x2\" | | | } | | | } | | 2 | { | | | \"array1\" : [ | | | { | | | \"id1\" : \"value_c1\" , | | | \"id2\" : \"value_c2\" , | | | \"id3\" : \"value_c3\" | | | } | | | ] , | | | \"array2\" : [ | | | { | | | \"id1\" : \"value_d1\" , | | | \"id2\" : \"value_d2\" , | | | \"id3\" : \"value_d3\" | | | } | | | ] , | | | \"object_outer_key1\" : { | | | \"object_inner_key1a\" : \"object_y1\" , | | | \"object_inner_key1b\" : \"object_y2\" | | | } | | | } | +----+----------------------------------------+``` Extract the id3 value from array2 in each row: ```id3``` ```array2``` ```SELECT id , GET_PATH ( v , 'array2[0].id3' ) AS id3_in_array2 FROM get_path_demo ;``` ```+----+---------------+ | ID | ID3_IN_ARRAY2 | |----+---------------| | 1 | \"value_b3\" | | 2 | \"value_d3\" | +----+---------------+``` Use the : operator to extract the same id3 value from array2 in each row: ```:``` ```id3``` ```array2``` ```SELECT id , v :array2 [ 0 ] . id3 AS id3_in_array2 FROM get_path_demo ;``` ```+----+---------------+ | ID | ID3_IN_ARRAY2 | |----+---------------| | 1 | \"value_b3\" | | 2 | \"value_d3\" | +----+---------------+``` This example is the same as the previous example, but uses SQL-style double-quoted identifiers: ```SELECT id , v : \"array2\" [ 0 ] . \"id3\" AS id3_in_array2 FROM get_path_demo ;``` ```+----+---------------+ | ID | ID3_IN_ARRAY2 | |----+---------------| | 1 | \"value_b3\" | | 2 | \"value_d3\" | +----+---------------+``` Extract the object_inner_key1a value from the nested OBJECT value in each row: ```object_inner_key1a``` ```SELECT id , GET_PATH ( v , 'object_outer_key1:object_inner_key1a' ) AS object_inner_key1A_values FROM get_path_demo ;``` ```+----+---------------------------+ | ID | OBJECT_INNER_KEY1A_VALUES | |----+---------------------------| | 1 | \"object_x1\" | | 2 | \"object_y1\" | +----+---------------------------+``` Use the : operator to extract the same object_inner_key1a values: ```:``` ```object_inner_key1a``` ```SELECT id , v :object_outer_key1",
+  "section_type": "reference",
+  "source_system": "snowflake",
+  "heading_depth": 2,
+  "chunk_position": 0.7917,
+  "url": "https://docs.snowflake.com/en/sql-reference/functions/get_path",
+  "url_depth": 4,
+  "has_code_block": true,
+  "has_table": false,
+  "doc_length_tokens": 440,
+  "last_updated": null,
+  "parent_doc_id": "get_path_dd25dff11933"
+}

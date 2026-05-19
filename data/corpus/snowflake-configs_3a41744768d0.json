@@ -1,0 +1,16 @@
+{
+  "doc_id": "snowflake-configs_3a41744768d0",
+  "title": "Third-party Snowflake packages \u200b",
+  "content": "To use a third-party Snowflake package that isn't available in Snowflake Anaconda, upload your package by following this example , and then configure the imports setting in the dbt Python model to reference to the zip file in your Snowflake staging. ```imports``` Here\u2019s a complete example configuration using a zip file, including using imports in a Python model: ```imports``` ```def model ( dbt , session ) : # Configure the model dbt . config ( materialized = \"table\" , imports = [ \"@mystage/mycustompackage.zip\" ] , # Specify the external package location ) # Example data transformation using the imported package # (Assuming `some_external_package` has a function we can call) data = { \"name\" : [ \"Alice\" , \"Bob\" , \"Charlie\" ] , \"score\" : [ 85 , 90 , 88 ] } df = pd . DataFrame ( data ) # Process data with the external package df [ \"adjusted_score\" ] = df [ \"score\" ] . apply ( lambda x : some_external_package . adjust_score ( x ) ) # Return the DataFrame as the model output return df``` ```def model ( dbt , session ) : # Configure the model dbt . config ( materialized = \"table\" , imports = [ \"@mystage/mycustompackage.zip\" ] , # Specify the external package location ) # Example data transformation using the imported package # (Assuming `some_external_package` has a function we can call) data = { \"name\" : [ \"Alice\" , \"Bob\" , \"Charlie\" ] , \"score\" : [ 85 , 90 , 88 ] } df = pd . DataFrame ( data ) # Process data with the external package df [ \"adjusted_score\" ] = df [ \"score\" ] . apply ( lambda x : some_external_package . adjust_score ( x ) ) # Return the DataFrame as the model output return df``` For more information on using this configuration, refer to Snowflake's documentation on uploading and using other python packages in Snowpark not published on Snowflake's Anaconda channel.",
+  "section_type": "reference",
+  "source_system": "dbt",
+  "heading_depth": 3,
+  "chunk_position": 0.8065,
+  "url": "https://docs.getdbt.com/reference/resource-configs/snowflake-configs",
+  "url_depth": 3,
+  "has_code_block": true,
+  "has_table": false,
+  "doc_length_tokens": 325,
+  "last_updated": null,
+  "parent_doc_id": "snowflake-configs_630692246a83"
+}

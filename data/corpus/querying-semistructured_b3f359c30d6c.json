@@ -1,0 +1,16 @@
+{
+  "doc_id": "querying-semistructured_b3f359c30d6c",
+  "title": "Parsing Arrays Directly from a Staged Data File \u00b6",
+  "content": "Assume a staged file named contacts.json.gz contains the following data: ```contacts.json.gz``` ```{ \"root\" : [ { \"employees\" : [ { \"firstName\" : \"Anna\" , \"lastName\" : \"Smith\" } , { \"firstName\" : \"Peter\" , \"lastName\" : \"Jones\" } ] } ] }``` Also assume a file format named my_json_format includes TYPE=JSON in its definition. ```my_json_format``` ```TYPE=JSON``` Query the name of the first employee in the staged file. In this example, the file is located in the customers table stage, but it could be located in any internal (i.e. Snowflake) or external stage: ```customers``` ```SELECT 'The First Employee Record is ' | | S . $ 1 :root [ 0 ] . employees [ 0 ] . firstName | | ' ' | | S . $ 1 :root [ 0 ] . employees [ 0 ] . lastName FROM @ % customers / contacts . json . gz ( file_format = > 'my_json_format' ) as S ; +----------------------------------------------+ | 'THE FIRST EMPLOYEE RECORD IS ' | | | | S . $ 1 :ROOT [ 0 ] . EMPLOYEES [ 0 ] . FIRSTNAME | | | | ' ' | | S . $ 1 :ROOT [ 0 ] . EMPLOYEES [ 0 ] . LASTNAME | |----------------------------------------------| | The First Employee Record is Anna Smith | +----------------------------------------------+```",
+  "section_type": "guide",
+  "source_system": "snowflake",
+  "heading_depth": 2,
+  "chunk_position": 0.7619,
+  "url": "https://docs.snowflake.com/en/user-guide/querying-semistructured",
+  "url_depth": 3,
+  "has_code_block": true,
+  "has_table": true,
+  "doc_length_tokens": 219,
+  "last_updated": null,
+  "parent_doc_id": "querying-semistructured_b882afcb9db3"
+}

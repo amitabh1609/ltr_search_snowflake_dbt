@@ -1,0 +1,16 @@
+{
+  "doc_id": "snapshot-configs_05da367b0523",
+  "title": "Snapshot configuration migration \u200b",
+  "content": ". Confirm if the snapshot run completes without errors, the new columns are created, and historical logic behaves as you\u2019d expect. The table should look like this: id start_date end_date updated_at 1 2024-10-01 09:00:00 2024-10-03 08:00:00 2024-10-01 09:00:00 2 2024-10-03 08:00:00 9999-12-31 00:00:00 2024-10-03 08:00:00 3 2024-10-02 11:15:00 9999-12-31 00:00:00 2024-10-02 11:15:00 ```id``` ```start_date``` ```end_date``` ```updated_at``` Loading table... Note: The end_date column (defined by snapshot_meta_column_names ) uses the configured value from dbt_valid_to_current (9999-12-31) for newly inserted records, instead of the default NULL . Existing records will have NULL for end_date . ```end_date``` ```snapshot_meta_column_names``` ```dbt_valid_to_current``` ```NULL``` ```NULL``` ```end_date``` If you use one of the latest configs, such as dbt_valid_to_current , without migrating your data, you may have mixed old and new data, leading to an incorrect downstream result. ```dbt_valid_to_current```",
+  "section_type": "reference",
+  "source_system": "dbt",
+  "heading_depth": 3,
+  "chunk_position": 0.3889,
+  "url": "https://docs.getdbt.com/reference/snapshot-configs",
+  "url_depth": 2,
+  "has_code_block": true,
+  "has_table": false,
+  "doc_length_tokens": 128,
+  "last_updated": null,
+  "parent_doc_id": "snapshot-configs_c6946ebce9c5"
+}

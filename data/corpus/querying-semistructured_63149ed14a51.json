@@ -1,0 +1,16 @@
+{
+  "doc_id": "querying-semistructured_63149ed14a51",
+  "title": "Explicitly Casting Values \u00b6",
+  "content": "When you extract values from a VARIANT, you can explicitly cast the values to the desired data type.\nFor example, you can extract the prices as numeric values and perform calculations on them: ```SELECT src :vehicle [ 0 ] . price ::NUMBER * 0.10 AS tax FROM car_sales ORDER BY tax ; +--------+ | TAX | |--------| | 2027.5 | | 2350.0 | +--------+``` By default, when VARCHARs, DATEs, TIMEs, and TIMESTAMPs are retrieved from a VARIANT column, the values are surrounded by double\nquotes. You can eliminate the double quotes by explicitly casting the values. For example: ```SELECT src :dealership , src :dealership ::VARCHAR FROM car_sales ORDER BY 2 ; +--------------------------+-------------------------+ | SRC :DEALERSHIP | SRC :DEALERSHIP ::VARCHAR | |--------------------------+-------------------------| | \"Tindel Toyota\" | Tindel Toyota | | \"Valley View Auto Sales\" | Valley View Auto Sales | +--------------------------+-------------------------+``` For more information about casting VARIANT values, see Inserting VARIANT data . For more information about casting in general, see Data type conversion .",
+  "section_type": "guide",
+  "source_system": "snowflake",
+  "heading_depth": 2,
+  "chunk_position": 0.3333,
+  "url": "https://docs.snowflake.com/en/user-guide/querying-semistructured",
+  "url_depth": 3,
+  "has_code_block": true,
+  "has_table": true,
+  "doc_length_tokens": 164,
+  "last_updated": null,
+  "parent_doc_id": "querying-semistructured_b882afcb9db3"
+}

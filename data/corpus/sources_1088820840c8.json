@@ -1,0 +1,16 @@
+{
+  "doc_id": "sources_1088820840c8",
+  "title": "Checking source freshness \u200b",
+  "content": "To obtain freshness information for your sources, use the dbt source freshness command ( reference docs ): ```dbt source freshness``` ```$ dbt source freshness``` ```$ dbt source freshness``` Behind the scenes, dbt uses the freshness properties to construct a select query, shown below. You can find this query in the query logs . ```select``` ```select max ( _etl_loaded_at ) as max_loaded_at , convert_timezone ( 'UTC' , current_timestamp ( ) ) as calculated_at from raw . jaffle_shop . orders``` ```select max ( _etl_loaded_at ) as max_loaded_at , convert_timezone ( 'UTC' , current_timestamp ( ) ) as calculated_at from raw . jaffle_shop . orders``` The results of this query are used to determine whether the source is fresh or not:",
+  "section_type": "guide",
+  "source_system": "dbt",
+  "heading_depth": 3,
+  "chunk_position": 0.6667,
+  "url": "https://docs.getdbt.com/docs/build/sources",
+  "url_depth": 3,
+  "has_code_block": true,
+  "has_table": false,
+  "doc_length_tokens": 118,
+  "last_updated": null,
+  "parent_doc_id": "sources_1373c9f830d5"
+}

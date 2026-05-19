@@ -1,0 +1,16 @@
+{
+  "doc_id": "snapshots_43badb829e46",
+  "title": "Configuration best practices \u200b",
+  "content": "The timestamp strategy is recommended because it handles column additions and deletions more efficiently than the check strategy. This is because it's more robust to schema changes, especially when columns are added or removed over time. The timestamp strategy relies on a single updated_at field, which means it avoids the need to constantly update your snapshot configuration as your source table evolves. Why timestamp is the preferred strategy: Requires tracking only one column ( updated_at ) Automatically handles new or removed columns in the source table Less prone to errors when the table schema evolves over time (for example, if using the check strategy, you might need to update the check_cols configuration) ```check``` The timestamp strategy relies on a single updated_at field, which means it avoids the need to constantly update your snapshot configuration as your source table evolves. Why timestamp is the preferred strategy: Requires tracking only one column ( updated_at ) Automatically handles new or removed columns in the source table Less prone to errors when the table schema evolves over time (for example, if using the check strategy, you might need to update the check_cols configuration) ```updated_at``` Why timestamp is the preferred strategy: Requires tracking only one column ( updated_at ) Automatically handles new or removed columns in the source table Less prone to errors when the table schema evolves over time (for example, if using the check strategy, you might need to update the check_cols configuration) Requires tracking only one column ( updated_at ) Automatically handles new or removed columns in the source table Less prone to errors when the table schema evolves over time (for example, if using the check strategy, you might need to update the check_cols configuration) Requires tracking only one column ( updated_at ) ```updated_at``` Automatically handles new or removed columns in the source table Less prone to errors when the table schema evolves over time (for example, if using the check strategy, you might need to update the check_cols configuration) ```check``` ```check_cols``` By default, dbt_valid_to is NULL for current records. However, if you set the dbt_valid_to_current configuration (available in dbt Core v1.9+), dbt_valid_to will be set to your specified value (such as 9999-12-31 ) for current records. This allows for straightforward date range filtering",
+  "section_type": "guide",
+  "source_system": "dbt",
+  "heading_depth": 3,
+  "chunk_position": 0.25,
+  "url": "https://docs.getdbt.com/docs/build/snapshots",
+  "url_depth": 3,
+  "has_code_block": true,
+  "has_table": false,
+  "doc_length_tokens": 373,
+  "last_updated": null,
+  "parent_doc_id": "snapshots_c58919026113"
+}

@@ -1,0 +1,16 @@
+{
+  "doc_id": "cost-exploring-compute_af7a48b597d9",
+  "title": "Feature-specific cost views \u00b6",
+  "content": "REFRESH_DAILY LISTING_AUTO_FULFILLMENT_\nUSAGE_HISTORY Estimated usage associated with fulfilling data products to other regions by using Cross-Cloud Auto-Fulfillment.\nRefer to the SERVICE_TYPE of REPLICATION. MATERIALIZED_VIEW_REFRESH_\nHISTORY Credits consumed by Openflow runtimes.\nThis view is available in the ACCOUNT_USAGE schema only. Credits consumed and number of bytes transferred during database replication. If possible, use the DATABASE_REPLICATION_USAGE_HISTORY view instead. REPLICATION_GROUP_USAGE_\nHISTORY SNOWPIPE_STREAMING_FILE_\nMIGRATION_HISTORY Warehouses Cloud Services Note The views and table functions of the Snowflake Information Schema also provide usage data related to cost. Though\nthe ACCOUNT_USAGE schema is preferred, the Information Schema can be faster in some circumstances.",
+  "section_type": "guide",
+  "source_system": "snowflake",
+  "heading_depth": 3,
+  "chunk_position": 0.2556,
+  "url": "https://docs.snowflake.com/en/user-guide/cost-exploring-compute",
+  "url_depth": 3,
+  "has_code_block": false,
+  "has_table": false,
+  "doc_length_tokens": 96,
+  "last_updated": null,
+  "parent_doc_id": "cost-exploring-compute_3adfcdc7b0e3"
+}

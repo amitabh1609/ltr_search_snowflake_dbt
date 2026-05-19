@@ -1,0 +1,16 @@
+{
+  "doc_id": "unique_key_50014bc8a85e",
+  "title": "unique_key",
+  "content": ". Examples \u200b Use an id column as a unique key \u200b Models Snapshots In this example, the id column is the unique key for an incremental model. models/my_incremental_model.sql {{ config ( materialized = 'incremental' , unique_key = 'id' ) }} select * from . . In this example, the id column is used as a unique key for a snapshot. You can also specify configurations in your dbt_project.yml file if multiple snapshots share the same unique_key : dbt_project.yml snapshots : <resource-path> : +unique_key : id Was this page helpful? Yes No Privacy policy Create a GitHub issue This site is protected by reCAPTCHA and the Google Privacy Policy and Terms of Service apply. Models Snapshots Models Snapshots Snapshots Configure the unique_key in the config block of your incremental model's SQL file, in your models/properties.yml file, or in your dbt_project.yml file. models/my_incremental_model.sql {{ config ( materialized = 'incremental' , unique_key = 'id' ) }} models/properties.yml models : - name : my_incremental_model description : \"An incremental model example with a unique key.\" config : materialized : incremental unique_key : id dbt_project.yml name : jaffle_shop models : jaffle_shop : staging : +unique_key : id ```unique_key``` ```config``` ```models/properties.yml``` ```dbt_project.yml``` ```{{ config ( materialized = 'incremental' , unique_key = 'id' ) }}``` ```{{ config ( materialized = 'incremental' , unique_key = 'id' ) }}``` ```models : - name : my_incremental_model description : \"An incremental model example with a unique key.\" config : materialized : incremental unique_key : id``` ```models : - name : my_incremental_model description : \"An incremental model example with a unique key.\" config : materialized : incremental unique_key : id``` ```name : jaffle_shop models : jaffle_shop : staging : +unique_key : id``` ```name : jaffle_shop models : jaffle_shop : staging : +unique_key : id``` ```snapshots : <resource-path> : +unique_key : column_name_or_expression``` ```snapshots : <resource-path> : +unique_key : column_name_or_expression```",
+  "section_type": "reference",
+  "source_system": "dbt",
+  "heading_depth": 1,
+  "chunk_position": 0.25,
+  "url": "https://docs.getdbt.com/reference/resource-configs/unique_key",
+  "url_depth": 3,
+  "has_code_block": true,
+  "has_table": false,
+  "doc_length_tokens": 306,
+  "last_updated": null,
+  "parent_doc_id": "unique_key_5672313707e1"
+}

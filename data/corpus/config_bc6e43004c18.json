@@ -1,0 +1,16 @@
+{
+  "doc_id": "config_bc6e43004c18",
+  "title": "config.get \u200b",
+  "content": "Args : name : The name of the configuration variable (required) default : The default value to use if this configuration is not provided (optional) name : The name of the configuration variable (required) ```name``` default : The default value to use if this configuration is not provided (optional) ```default``` The config.get function is used to get configurations for a model from the end-user. Configs defined in this way are optional, and a default value can be provided. ```config.get``` There are 3 cases: The configuration variable exists, it is not None The configuration variable exists, it is None The configuration variable does not exist The configuration variable exists, it is not None ```None``` The configuration variable exists, it is None ```None``` The configuration variable does not exist config.get() doesn't return values from config.meta . If a key exists only in meta , config.get() returns the default value and emits a warning. To access custom configurations stored under meta , use config.meta_get() . ```config.get()``` ```config.meta``` ```meta``` ```config.get()``` ```meta``` ```config.meta_get()``` Example usage: ```{ % materialization incremental , default - % } -- Example w/ no default. unique_key will be None if the user does not provide this configuration { % - set unique_key = config . get ( 'unique_key' ) - % } -- Example w/ alternate value. Use alternative of 'id' if 'unique_key' config is provided, but it is None { % - set unique_key = config . get ( 'unique_key' ) or 'id' - % } -- Example w/ default value. Default to 'id' if the 'unique_key' config does not exist { % - set unique_key = config . get ( 'unique_key' , default = 'id' ) - % } -- For custom configs under `meta`, use config.meta_get() { % set my_custom_config = config . meta_get ( 'custom_config_key' ) % } . . .``` ```{ % materialization incremental , default - % } -- Example w/ no default. unique_key will be None if the user does not provide this configuration { % - set unique_key = config . get ( 'unique_key' ) - % } -- Example w/ alternate value. Use alternative of 'id' if 'unique_key' config is provided, but it is None { % - set unique_key = config . get ( 'unique_key' ) or 'id' - % } -- Example w/ default value. Default to 'id' if the 'unique_key' config does not exist { % - set unique_key = config . get ( 'unique_key' , default = 'id' ) - % } -- For custom configs under `meta`, use config.meta_get() { % set my_custom_config = config . meta_get ( 'custom_config_key' ) % } . . .```",
+  "section_type": "reference",
+  "source_system": "dbt",
+  "heading_depth": 2,
+  "chunk_position": 0.2857,
+  "url": "https://docs.getdbt.com/reference/dbt-jinja-functions/config",
+  "url_depth": 3,
+  "has_code_block": true,
+  "has_table": false,
+  "doc_length_tokens": 438,
+  "last_updated": null,
+  "parent_doc_id": "config_b063c577c789"
+}

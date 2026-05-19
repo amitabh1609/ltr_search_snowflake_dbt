@@ -1,0 +1,16 @@
+{
+  "doc_id": "resource-monitors_a6ebaad49867",
+  "title": "Modifying a resource monitor \u00b6",
+  "content": ". Remove the resource monitor for both warehouses by executing the following statements: Copy code Expand code block ALTER WAREHOUSE my_wh2 UNSET RESOURCE_MONITOR ; ALTER WAREHOUSE my_wh3 UNSET RESOURCE_MONITOR ; Show less See more Scroll to top Change the resource monitor to monitor the account by executing the following statement: Copy code Expand code block ALTER ACCOUNT my_account SET RESOURCE_MONITOR = my_rm ; Show less See more Scroll to top To change the monitor type, execute an ALTER WAREHOUSE or ALTER ACCOUNT statement. For example, to change resource monitor my_rm which currently monitors warehouses to monitor",
+  "section_type": "guide",
+  "source_system": "snowflake",
+  "heading_depth": 2,
+  "chunk_position": 0.7472,
+  "url": "https://docs.snowflake.com/en/user-guide/resource-monitors",
+  "url_depth": 3,
+  "has_code_block": false,
+  "has_table": false,
+  "doc_length_tokens": 96,
+  "last_updated": null,
+  "parent_doc_id": "resource-monitors_b5d67d8bad28"
+}

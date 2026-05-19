@@ -1,0 +1,16 @@
+{
+  "doc_id": "tables-clustering-keys_7686f1381b04",
+  "title": "Strategies for Selecting Clustering Keys \u00b6",
+  "content": "the number of micro-partitions in the table), then a clustering key could be defined on the column by casting the\nvalues to dates instead of timestamps (e.g. to_date(c_timestamp) ). This would reduce the cardinality to the\ntotal number of days, which typically produces much better pruning results. ```c_timestamp``` ```to_date(c_timestamp)``` As another example, you can truncate a number to fewer significant digits by using the TRUNC functions and a\nnegative value for the scale (e.g. TRUNC(123456789, -5) ). ```TRUNC``` ```TRUNC(123456789, -5)``` Tip If you are defining a multi-column clustering key for a table, the order in which the columns are specified in\nthe CLUSTER BY clause is important. As a general rule, Snowflake recommends ordering the columns from lowest cardinality to highest cardinality. Putting a higher cardinality column before a lower\ncardinality column will generally reduce the effectiveness of clustering on the latter column. ```CLUSTER BY``` Tip When clustering on a text field, the cluster key metadata tracks only the first several bytes (typically 5 or 6 bytes).\nNote that for multi-byte character sets, this can be fewer than 5 characters . In some cases, clustering on columns used in GROUP BY or ORDER BY clauses can be helpful. However, clustering\non these columns is usually less helpful than clustering on columns that are heavily used in filter or JOIN operations. If you have some columns that are heavily used in filter/join operations and different columns that are\nused in ORDER BY or GROUP BY operations, then favor the columns used in the filter and join operations. ```GROUP BY``` ```ORDER BY``` ```JOIN``` ```ORDER BY``` ```GROUP BY```",
+  "section_type": "guide",
+  "source_system": "snowflake",
+  "heading_depth": 2,
+  "chunk_position": 0.3778,
+  "url": "https://docs.snowflake.com/en/user-guide/tables-clustering-keys",
+  "url_depth": 3,
+  "has_code_block": true,
+  "has_table": false,
+  "doc_length_tokens": 265,
+  "last_updated": null,
+  "parent_doc_id": "tables-clustering-keys_2db85972795c"
+}

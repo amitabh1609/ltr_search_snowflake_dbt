@@ -1,0 +1,16 @@
+{
+  "doc_id": "dynamic-tables-intro_0ec865f6f899",
+  "title": "Key considerations and general best practices \u00b6",
+  "content": "Immutability constraints : Use immutability constraints to let you control dynamic table updates. The constraints keep specific rows static\nwhile enabling incremental updates to the rest of the table. They prevent unwanted changes to marked data while they let normal refreshes occur\nfor other parts of the table. For more information, see Understanding immutability constraints . Primary keys : Snowflake uses reliable primary keys to track changes more efficiently in dynamic table pipelines. When a dynamic table has a\nsystem-derived primary key, downstream tables can use incremental refresh even if the upstream table uses full refresh mode. For more information,\nsee Understanding primary keys in dynamic tables . Performance considerations: Dynamic tables use incremental processing for workloads that support it,\nwhich can improve performance by processing only changed data instead of recomputing entire tables.\nPerformance depends on your query patterns and data organization. For guidance on optimizing dynamic table\nperformance, see Optimize queries for incremental refresh . Break down complex dynamic tables: Break your pipeline into smaller, focused dynamic tables to improve performance and simplify\ntroubleshooting. For more information, see Best practices for creating dynamic tables .",
+  "section_type": "guide",
+  "source_system": "snowflake",
+  "heading_depth": 2,
+  "chunk_position": 0.25,
+  "url": "https://docs.snowflake.com/en/user-guide/dynamic-tables-intro",
+  "url_depth": 3,
+  "has_code_block": false,
+  "has_table": false,
+  "doc_length_tokens": 187,
+  "last_updated": null,
+  "parent_doc_id": "dynamic-tables-intro_1e0f35d19382"
+}

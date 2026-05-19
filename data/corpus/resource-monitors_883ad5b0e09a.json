@@ -1,0 +1,16 @@
+{
+  "doc_id": "resource-monitors_883ad5b0e09a",
+  "title": "Enabling receipt of notifications \u00b6",
+  "content": "Before you can receive any notifications from resource monitors, you must enable notifications in the web interface and verify your email. To enable notifications, follow these steps: Verify your email address if you haven\u2019t already done so. For instructions on how to verify your email address, see Verify your email address . Select your username, then select Profile For Notifications , select Enable notifications from resource monitors . Note If you haven\u2019t verified your email address, the Notifications option isn\u2019t available until you verify your email. In Notifications , the Enable notifications from resource monitors option is only available to users with\nthe ACCOUNTADMIN role in the following cases: If there is a resource monitor assigned to the account and the account administrator has the OWNERSHIP privilege\non the account monitor. If there are warehouse monitors in the account. All account administrators can receive notifications for warehouse monitors. Verify your email address if you haven\u2019t already done so. For instructions on how to verify your email address, see Verify your email address . Verify your email address if you haven\u2019t already done so. For instructions on how to verify your email address, see Verify your email address . Select your username, then select Profile Select your username, then select Profile For Notifications , select Enable notifications from resource monitors . Note If you haven\u2019t verified your email address, the Notifications option isn\u2019t available until you verify your email. In Notifications , the Enable notifications from resource monitors option is only available to users with\nthe ACCOUNTADMIN role in the following cases: If there is a resource monitor assigned to the account and the account administrator has the OWNERSHIP privilege\non the account monitor. If there are warehouse monitors in the account. All account administrators can receive notifications for warehouse monitors. For Notifications , select Enable notifications from resource monitors . Note If you haven\u2019t verified your email address, the Notifications option isn\u2019t available until you verify your email. In Notifications , the Enable notifications from resource monitors option is only available to users with\nthe ACCOUNTADMIN role in the following cases: If there is a resource monitor assigned to the account and the account administrator has the OWNERSHIP privilege",
+  "section_type": "guide",
+  "source_system": "snowflake",
+  "heading_depth": 2,
+  "chunk_position": 0.5455,
+  "url": "https://docs.snowflake.com/en/user-guide/resource-monitors",
+  "url_depth": 3,
+  "has_code_block": false,
+  "has_table": false,
+  "doc_length_tokens": 369,
+  "last_updated": null,
+  "parent_doc_id": "resource-monitors_b5d67d8bad28"
+}

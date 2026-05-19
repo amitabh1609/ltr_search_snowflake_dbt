@@ -1,0 +1,16 @@
+{
+  "doc_id": "snowflake-configs_3665ddf8b9d5",
+  "title": "Merge behavior (incremental models) \u200b",
+  "content": "The incremental_strategy config controls how dbt builds incremental models. By default, dbt will use a merge statement on Snowflake to refresh incremental tables. ```incremental_strategy``` Snowflake supports the following incremental strategies: merge (default) append delete+insert insert_overwrite Note: This is not a standard dbt incremental strategy. insert_overwrite behaves like truncate + re- insert commands on Snowflake. It doesn't support partition-based overwrites, which means it'll overwrite the entire table intentionally. It's implemented as an incremental strategy because it aligns with dbt's workflow of not dropping existing tables. You can use overwrite_columns to control which columns are included in the INSERT OVERWRITE statement. microbatch merge (default) ```merge``` append ```append``` delete+insert ```delete+insert``` insert_overwrite Note: This is not a standard dbt incremental strategy. insert_overwrite behaves like truncate + re- insert commands on Snowflake. It doesn't support partition-based overwrites, which means it'll overwrite the entire table intentionally. It's implemented as an incremental strategy because it aligns with dbt's workflow of not dropping existing tables. You can use overwrite_columns to control which columns are included in the INSERT OVERWRITE statement. ```insert_overwrite``` Note: This is not a standard dbt incremental strategy. insert_overwrite behaves like truncate + re- insert commands on Snowflake. It doesn't support partition-based overwrites, which means it'll overwrite the entire table intentionally. It's implemented as an incremental strategy because it aligns with dbt's workflow of not dropping existing tables. You can use overwrite_columns to control which columns are included in the INSERT OVERWRITE statement. Note: This is not a standard dbt incremental strategy. insert_overwrite behaves like truncate + re- insert commands on Snowflake. It doesn't support partition-based overwrites, which means it'll overwrite the entire table intentionally. It's implemented as an incremental strategy because it aligns with dbt's workflow of not dropping existing tables. You can use overwrite_columns to control which columns are included in the INSERT OVERWRITE statement. ```insert_overwrite``` ```truncate``` ```insert``` ```overwrite_columns``` ```INSERT OVERWRITE``` microbatch ```microbatch``` Snowflake's merge statement fails with a \"nondeterministic merge\" error if the unique_key specified in your model config is not actually unique",
+  "section_type": "reference",
+  "source_system": "dbt",
+  "heading_depth": 2,
+  "chunk_position": 0.5806,
+  "url": "https://docs.getdbt.com/reference/resource-configs/snowflake-configs",
+  "url_depth": 3,
+  "has_code_block": true,
+  "has_table": false,
+  "doc_length_tokens": 330,
+  "last_updated": null,
+  "parent_doc_id": "snowflake-configs_630692246a83"
+}

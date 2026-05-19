@@ -1,0 +1,16 @@
+{
+  "doc_id": "snowflake-configs_f51f29db56d7",
+  "title": "Secure views \u200b",
+  "content": "To create a Snowflake secure view , use the secure config for view models. Secure views can be used to limit access to sensitive data. Note: secure views may incur a performance penalty, so you should only use them if you need them. ```secure``` The following example configures the models in the sensitive/ folder to be configured as secure views. ```sensitive/``` ```name : my_project version : 1.0.0 models : my_project : sensitive : +materialized : view +secure : true``` ```name : my_project version : 1.0.0 models : my_project : sensitive : +materialized : view +secure : true```",
+  "section_type": "reference",
+  "source_system": "dbt",
+  "heading_depth": 2,
+  "chunk_position": 0.9032,
+  "url": "https://docs.getdbt.com/reference/resource-configs/snowflake-configs",
+  "url_depth": 3,
+  "has_code_block": true,
+  "has_table": false,
+  "doc_length_tokens": 97,
+  "last_updated": null,
+  "parent_doc_id": "snowflake-configs_630692246a83"
+}

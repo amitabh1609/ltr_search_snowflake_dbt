@@ -1,0 +1,16 @@
+{
+  "doc_id": "cost-exploring-compute_c8930bf383ec",
+  "title": "Feature-specific cost views \u00b6",
+  "content": "The following views that are dedicated to the usage and cost information for a specific feature. View Compute resource Description APPLICATION_DAILY_USAGE_HISTORY Warehouses Serverless Cloud Services Daily credit usage for Snowflake Native Apps in an account within the last 365 days. ARCHIVE_STORAGE_DATA_\nRETRIEVAL_USAGE_HISTORY Serverless Bytes retrieved from archive storage for storage lifecycle policies.\nSee Billing for storage lifecycle policies for more information. AUTOMATIC_CLUSTERING_HISTORY Serverless Credits consumed by automatic clustering. CATALOG_LINKED_DATABASE_\nUSAGE_HISTORY Serverless Credits consumed by catalog-linked databases. CORTEX_AI_FUNCTIONS_USAGE_HISTORY Serverless Credits consumed by Cortex AI Functions. CORTEX_AGENT_USAGE_HISTORY Serverless Credits consumed by Cortex Agents. CORTEX_ANALYST_\nUSAGE_HISTORY Serverless Credits consumed by Cortex Analyst. CORTEX_FINE_TUNING_\nUSAGE_HISTORY Serverless Credits consumed for Cortex Fine-tuning. CORTEX_FUNCTIONS_\nQUERY_USAGE_HISTORY Serverless Credits consumed to run queries that use Cortex LLM functions. CORTEX_FUNCTIONS_\nDOCUMENT_PROCESSING_USAGE_HISTORY Serverless Credits consumed to process documents with Document AI. CORTEX_FUNCTIONS_\nUSAGE_HISTORY Serverless Credits consumed to call Cortex LLM functions. CORTEX_REST_API_\nUSAGE_HISTORY Serverless Credits consumed by Cortex REST API calls. CORTEX_SEARCH_DAILY_\nUSAGE_HISTORY Serverless Daily credits consumed for Cortex Search for serving and text embeddings CORTEX_SEARCH_SERVING_\nUSAGE_HISTORY Serverless Credits consumed for Cortex Search serving DATA_QUALITY_MONITORING_\nUSAGE_HISTORY Serverless Credits consumed to call scheduled DMFs and ingest results into an event table. DATABASE_REPLICATION_USAGE_\nHISTORY Serverless Credits consumed for database replication. DOCUMENT_AI_\nUSAGE_HISTORY Serverless Credits consumed by Document AI. HYBRID_TABLE_USAGE_HISTORY Serverless Credits consumed for Hybrid Table Requests resources. (As of March 1, 2026, hybrid table requests are no longer billed, and metering was disabled soon after this pricing change took effect. No new events are recorded in this view.) LISTING_AUTO_FULFILLMENT_\nREFRESH_DAILY Warehouses Credits used to refresh data fulfilled to other regions by Cross-Cloud Auto-Fulfillment. LISTING_AUTO_FULFILLMENT_\nUSAGE_HISTORY Warehouses Estimated usage associated with fulfilling data products to other regions by using Cross-Cloud Auto-Fulfillment.\nRefer to the SERVICE_TYPE of REPLICATION. MATERIALIZED_VIEW_REFRESH_",
+  "section_type": "guide",
+  "source_system": "snowflake",
+  "heading_depth": 3,
+  "chunk_position": 0.2333,
+  "url": "https://docs.snowflake.com/en/user-guide/cost-exploring-compute",
+  "url_depth": 3,
+  "has_code_block": false,
+  "has_table": false,
+  "doc_length_tokens": 285,
+  "last_updated": null,
+  "parent_doc_id": "cost-exploring-compute_3adfcdc7b0e3"
+}

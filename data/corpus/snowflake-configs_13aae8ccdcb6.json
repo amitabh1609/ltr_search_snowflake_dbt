@@ -1,0 +1,16 @@
+{
+  "doc_id": "snowflake-configs_13aae8ccdcb6",
+  "title": "Temporary tables \u200b",
+  "content": ". ) }}``` ```{{ config ( tmp_relation_type = \"table | view | transient\" , -- If not defined, view is the default. ) }}``` ```transient``` When tmp_relation_type is set to transient , the tmp relation becomes a real table that persists in the target schema under a deterministic name. If multiple runs of the same incremental model execute concurrently in the same schema, they can overwrite each other's tmp relation, causing data duplication or incorrect results. For example, this might happen when developers share a target schema or when CI and production runs overlap. This risk depends on how you configure schemas and databases for your dbt models. To prevent conflicts, use snowflake__resolve_incremental_tmp_relation to route tmp relations to a schema that is unique per run or environment. For more information, refer to Avoiding tmp relation conflicts . ```tmp_relation_type``` ```transient``` This risk depends on how you configure schemas and databases for your dbt models. To prevent conflicts, use snowflake__resolve_incremental_tmp_relation to route tmp relations to a schema that is unique per run or environment. For more information, refer to Avoiding tmp relation conflicts . ```snowflake__resolve_incremental_tmp_relation```",
+  "section_type": "reference",
+  "source_system": "dbt",
+  "heading_depth": 2,
+  "chunk_position": 0.4032,
+  "url": "https://docs.getdbt.com/reference/resource-configs/snowflake-configs",
+  "url_depth": 3,
+  "has_code_block": true,
+  "has_table": false,
+  "doc_length_tokens": 183,
+  "last_updated": null,
+  "parent_doc_id": "snowflake-configs_630692246a83"
+}

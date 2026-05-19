@@ -1,0 +1,16 @@
+{
+  "doc_id": "materializations_384d5f9918d3",
+  "title": "Configuration Change Monitoring \u200b",
+  "content": "This materialization makes use of the on_configuration_change config, which aligns with the incremental nature of the namesake database object. This setting tells dbt to attempt to\nmake configuration changes directly to the object when possible, as opposed to completely recreating\nthe object to implement the updated configuration. Using dbt-postgres as an example, indexes can\nbe dropped and created on the materialized view without the need to recreate the materialized view itself. ```on_configuration_change``` ```dbt-postgres```",
+  "section_type": "guide",
+  "source_system": "dbt",
+  "heading_depth": 4,
+  "chunk_position": 0.6667,
+  "url": "https://docs.getdbt.com/docs/build/materializations",
+  "url_depth": 3,
+  "has_code_block": true,
+  "has_table": false,
+  "doc_length_tokens": 73,
+  "last_updated": null,
+  "parent_doc_id": "materializations_303aab121b77"
+}

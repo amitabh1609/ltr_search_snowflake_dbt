@@ -1,0 +1,16 @@
+{
+  "doc_id": "dynamic-tables-intro_f59de38d9693",
+  "title": "Example use cases \u00b6",
+  "content": "Slowly changing dimensions (SCDs): Dynamic tables can be used to implement Type 1 and Type 2 SCDs by reading from a change stream and\nusing window functions over per-record keys ordered by a change timestamp. This method handles insertions, deletions, and updates that occur\nout of order, simplifying the creation of SCDs. For more information, see Slowly Changing Dimensions with Dynamic Tables . Joins and aggregations: To enable fast queries, you can use dynamic tables to incrementally precompute slow joins and aggregations.\nFor guidance on optimizing these operators for incremental refresh, see Optimize queries for incremental refresh . Batch to streaming transitions : Dynamic tables support seamless transitions from batch to streaming with a single ALTER DYNAMIC TABLE\ncommand. You can control the refresh frequency in your pipeline to balance cost and data freshness. Slowly changing dimensions (SCDs): Dynamic tables can be used to implement Type 1 and Type 2 SCDs by reading from a change stream and\nusing window functions over per-record keys ordered by a change timestamp. This method handles insertions, deletions, and updates that occur\nout of order, simplifying the creation of SCDs. For more information, see Slowly Changing Dimensions with Dynamic Tables . Joins and aggregations: To enable fast queries, you can use dynamic tables to incrementally precompute slow joins and aggregations.\nFor guidance on optimizing these operators for incremental refresh, see Optimize queries for incremental refresh . Batch to streaming transitions : Dynamic tables support seamless transitions from batch to streaming with a single ALTER DYNAMIC TABLE\ncommand. You can control the refresh frequency in your pipeline to balance cost and data freshness. Was this page helpful? On this page Key considerations and general best practices How dynamic tables work When to use dynamic tables Key considerations and general best practices How dynamic tables work When to use dynamic tables",
+  "section_type": "guide",
+  "source_system": "snowflake",
+  "heading_depth": 3,
+  "chunk_position": 0.875,
+  "url": "https://docs.snowflake.com/en/user-guide/dynamic-tables-intro",
+  "url_depth": 3,
+  "has_code_block": false,
+  "has_table": false,
+  "doc_length_tokens": 305,
+  "last_updated": null,
+  "parent_doc_id": "dynamic-tables-intro_1e0f35d19382"
+}

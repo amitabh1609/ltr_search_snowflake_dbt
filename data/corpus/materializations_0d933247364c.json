@@ -1,0 +1,16 @@
+{
+  "doc_id": "materializations_0d933247364c",
+  "title": "Was this page helpful?",
+  "content": "This site is protected by reCAPTCHA and the Google Privacy Policy and Terms of Service apply.",
+  "section_type": "guide",
+  "source_system": "dbt",
+  "heading_depth": 2,
+  "chunk_position": 0.9167,
+  "url": "https://docs.getdbt.com/docs/build/materializations",
+  "url_depth": 3,
+  "has_code_block": false,
+  "has_table": false,
+  "doc_length_tokens": 16,
+  "last_updated": null,
+  "parent_doc_id": "materializations_303aab121b77"
+}

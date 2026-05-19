@@ -1,0 +1,16 @@
+{
+  "doc_id": "cost-exploring-compute_3a59e81bc884",
+  "title": "Querying data for compute cost \u00b6",
+  "content": "Snowflake provides two schemas, ORGANIZATION_USAGE and ACCOUNT_USAGE , that contain data related to usage and cost. The ORGANIZATION_USAGE schema provides\ncost information for all of the accounts in the organization while the ACCOUNT_USAGE schema provides similar information for a single\naccount. Views in these schemas provide granular, analytics-ready usage data to build custom reports or dashboards. Most views in the ORGANIZATION_USAGE and ACCOUNT_USAGE schemas contain the cost of compute resources in terms of credits consumed. To explore compute cost in currency, rather than credits, write queries against the USAGE_IN_CURRENCY_DAILY view . This view converts credits consumed into cost in currency using the daily\nprice of a credit.",
+  "section_type": "guide",
+  "source_system": "snowflake",
+  "heading_depth": 2,
+  "chunk_position": 0.1667,
+  "url": "https://docs.snowflake.com/en/user-guide/cost-exploring-compute",
+  "url_depth": 3,
+  "has_code_block": false,
+  "has_table": false,
+  "doc_length_tokens": 107,
+  "last_updated": null,
+  "parent_doc_id": "cost-exploring-compute_3adfcdc7b0e3"
+}

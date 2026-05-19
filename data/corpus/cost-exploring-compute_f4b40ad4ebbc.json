@@ -1,0 +1,16 @@
+{
+  "doc_id": "cost-exploring-compute_f4b40ad4ebbc",
+  "title": "Compute for replication \u00b6",
+  "content": "This query lists the credits used by a replication or failover group for account replication in the current month: ```SELECT start_time , end_time , replication_group_name , credits_used , bytes_transferred FROM snowflake . account_usage . replication_group_usage_history WHERE start_time > = DATE_TRUNC ( 'month' , CURRENT_DATE ( ) ) ;``` Query: Database replication cost history (by day, by object) This query provides a full list of replicated databases and the volume of credits consumed via the replication service over the last 30\ndays, broken out by day. Any irregularities in the credit consumption or consistently high consumption are flags for additional\ninvestigation. ```SELECT TO_DATE ( start_time ) AS date , database_name , SUM ( credits_used ) AS credits_used FROM snowflake . account_usage . database_replication_usage_history WHERE start_time > = DATEADD ( month , - 1 , CURRENT_TIMESTAMP ( ) ) GROUP BY 1 , 2 ORDER BY 3 DESC ;``` Query: Database replication History & m-day average This query shows the average daily credits consumed by Replication grouped by week over the last year. This helps identify any\nanomalies in the daily average so you can investigate any spikes or changes in consumption. ```WITH credits_by_day AS ( SELECT TO_DATE ( start_time ) AS date , SUM ( credits_used ) AS credits_used FROM snowflake . account_usage . database_replication_usage_history WHERE start_time > = DATEADD ( year , - 1 , CURRENT_TIMESTAMP ( ) ) GROUP BY 1 ORDER BY 2 DESC ) SELECT DATE_TRUNC ( 'week' , date ) , AVG ( credits_used ) AS avg_daily_credits FROM credits_by_day GROUP BY 1 ORDER BY 1 ;```",
+  "section_type": "guide",
+  "source_system": "snowflake",
+  "heading_depth": 4,
+  "chunk_position": 0.6,
+  "url": "https://docs.snowflake.com/en/user-guide/cost-exploring-compute",
+  "url_depth": 3,
+  "has_code_block": true,
+  "has_table": false,
+  "doc_length_tokens": 260,
+  "last_updated": null,
+  "parent_doc_id": "cost-exploring-compute_3adfcdc7b0e3"
+}

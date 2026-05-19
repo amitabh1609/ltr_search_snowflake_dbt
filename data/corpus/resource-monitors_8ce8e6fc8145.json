@@ -1,0 +1,16 @@
+{
+  "doc_id": "resource-monitors_8ce8e6fc8145",
+  "title": "Creating resource monitors \u00b6",
+  "content": "Resource monitors can be created through either the web interface or SQL; however, only account administrators (i.e. users with the\nACCOUNTADMIN role) can create resource monitors. A resource monitor can\u2019t be assigned more than 500 warehouses. Important You must assign at least one warehouse to a resource monitor or set the monitor at the account level for it to begin\nmonitoring/tracking credit usage: In the web interface, you are required to do this at creation time. In SQL, you must create the resource monitor first, then assign one or more warehouses to it by executing ALTER WAREHOUSE as a separate,\nadditional step. In the web interface, you are required to do this at creation time. In SQL, you must create the resource monitor first, then assign one or more warehouses to it by executing ALTER WAREHOUSE as a separate,\nadditional step. Also, to receive notifications when resource monitor actions are triggered, you must enable notifications .",
+  "section_type": "guide",
+  "source_system": "snowflake",
+  "heading_depth": 2,
+  "chunk_position": 0.5909,
+  "url": "https://docs.snowflake.com/en/user-guide/resource-monitors",
+  "url_depth": 3,
+  "has_code_block": false,
+  "has_table": false,
+  "doc_length_tokens": 156,
+  "last_updated": null,
+  "parent_doc_id": "resource-monitors_b5d67d8bad28"
+}

@@ -1,0 +1,16 @@
+{
+  "doc_id": "cost-exploring-compute_86c06bad1b9d",
+  "title": "Compute for Query Acceleration Service \u00b6",
+  "content": "Query: Query Acceleration Service cost by warehouse This query returns the total number of credits used by each warehouse in your account for the query acceleration service\n(month-to-date): ```SELECT warehouse_name , SUM ( credits_used ) AS total_credits_used FROM SNOWFLAKE . ACCOUNT_USAGE . QUERY_ACCELERATION_HISTORY WHERE start_time > = DATE_TRUNC ( month , CURRENT_DATE ) GROUP BY 1 ORDER BY 2 DESC ;```",
+  "section_type": "guide",
+  "source_system": "snowflake",
+  "heading_depth": 4,
+  "chunk_position": 0.4667,
+  "url": "https://docs.snowflake.com/en/user-guide/cost-exploring-compute",
+  "url_depth": 3,
+  "has_code_block": true,
+  "has_table": false,
+  "doc_length_tokens": 61,
+  "last_updated": null,
+  "parent_doc_id": "cost-exploring-compute_3adfcdc7b0e3"
+}

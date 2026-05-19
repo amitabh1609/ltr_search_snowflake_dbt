@@ -1,0 +1,16 @@
+{
+  "doc_id": "data-tests_6680bf430299",
+  "title": "Overview \u200b",
+  "content": ". It's now a data test, and it will be executed by the dbt test command. ```.sql``` ```dbt test``` A generic data test is a parameterized query that accepts arguments. The test query is defined in a special test block (like a macro ). Once defined, you can reference the generic test by name throughout your .yml files\u2014define it on models, columns, sources, snapshots, and seeds. dbt ships with four generic data tests built in, and we think you should use them! ```test``` ```.yml``` Defining data tests is a great way to confirm that your outputs and inputs are as expected, and helps prevent regressions when your code changes. Because you can use them over and over again, making similar assertions with minor variations, generic data tests tend to be much more common\u2014they should make up the bulk of your dbt data testing suite. That said, both ways of defining data tests have their time and place. If you're new to dbt, we recommend that you check out our online dbt Fundamentals course or quickstart guide to build your first dbt project with models and tests.",
+  "section_type": "guide",
+  "source_system": "dbt",
+  "heading_depth": 2,
+  "chunk_position": 0.1667,
+  "url": "https://docs.getdbt.com/docs/build/data-tests",
+  "url_depth": 3,
+  "has_code_block": true,
+  "has_table": false,
+  "doc_length_tokens": 186,
+  "last_updated": null,
+  "parent_doc_id": "data-tests_8e5f6a1c2a0c"
+}

@@ -1,0 +1,16 @@
+{
+  "doc_id": "model-configs_3b6bd5a2cb16",
+  "title": "Configuring directories of models in dbt_project.yml \u200b",
+  "content": "```dbt_project.yml``` To configure models in your dbt_project.yml file, use the models: configuration option. Be sure to namespace your configurations to your project (shown below): ```dbt_project.yml``` ```models:``` ```name : dbt_labs models : # Be sure to namespace your model configs to your project name dbt_labs : # This configures models found in models/events/ events : +enabled : true +materialized : view # This configures models found in models/events/base # These models will be ephemeral, as the config above is overridden base : +materialized : ephemeral ...``` ```name : dbt_labs models : # Be sure to namespace your model configs to your project name dbt_labs : # This configures models found in models/events/ events : +enabled : true +materialized : view # This configures models found in models/events/base # These models will be ephemeral, as the config above is overridden base : +materialized : ephemeral ...```",
+  "section_type": "reference",
+  "source_system": "dbt",
+  "heading_depth": 3,
+  "chunk_position": 0.6667,
+  "url": "https://docs.getdbt.com/reference/model-configs",
+  "url_depth": 2,
+  "has_code_block": true,
+  "has_table": false,
+  "doc_length_tokens": 144,
+  "last_updated": null,
+  "parent_doc_id": "model-configs_b65d36012b1d"
+}

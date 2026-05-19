@@ -1,0 +1,16 @@
+{
+  "doc_id": "warehouses-considerations_515d180bbc4b",
+  "title": "Using the default warehouse for Notebook apps \u00b6",
+  "content": "Preview Feature \u2014 Open Available to all accounts. Each account is provisioned with the SYSTEM$STREAMLIT_NOTEBOOK_WH warehouse that is specifically designed to run Notebook Python code. This multi-cluster X-Small warehouse helps reduce cluster fragmentation, optimize costs, and improve bin-packing efficiency. For more\ndetails, see Default warehouse for notebooks .",
+  "section_type": "guide",
+  "source_system": "snowflake",
+  "heading_depth": 3,
+  "chunk_position": 0.5714,
+  "url": "https://docs.snowflake.com/en/user-guide/warehouses-considerations",
+  "url_depth": 3,
+  "has_code_block": false,
+  "has_table": false,
+  "doc_length_tokens": 48,
+  "last_updated": null,
+  "parent_doc_id": "warehouses-considerations_4be2ed55638b"
+}

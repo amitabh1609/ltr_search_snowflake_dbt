@@ -1,0 +1,16 @@
+{
+  "doc_id": "incremental-models_061fea713742",
+  "title": "How do I rebuild an incremental model? \u200b",
+  "content": "If your incremental model logic has changed, the transformations on your new rows of data may diverge from the historical transformations, which are stored in your target table. In this case, you should rebuild your incremental model. To force dbt to rebuild the entire incremental model from scratch, use the --full-refresh flag on the command line. This flag will cause dbt to drop the existing target table in the database before rebuilding it for all-time. ```--full-refresh``` ```$ dbt run --full-refresh --select my_incremental_model+``` ```$ dbt run --full-refresh --select my_incremental_model+``` The trailing + in the command above will also run all downstream models that depend on my_incremental_model . If any of those downstream dependencies are also incremental models, they will be fully refreshed as well. ```+``` ```my_incremental_model``` You can optionally use the full_refresh config to set a resource to always or never full-refresh at the project or resource level. If specified as true or false, the full_refresh config will take precedence over the presence or absence of the --full-refresh flag. ```full_refresh config``` ```full_refresh``` ```--full-refresh``` For detailed usage instructions, check out the dbt run documentation.",
+  "section_type": "guide",
+  "source_system": "dbt",
+  "heading_depth": 2,
+  "chunk_position": 0.6667,
+  "url": "https://docs.getdbt.com/docs/build/incremental-models",
+  "url_depth": 3,
+  "has_code_block": true,
+  "has_table": false,
+  "doc_length_tokens": 182,
+  "last_updated": null,
+  "parent_doc_id": "incremental-models_331abe84434e"
+}

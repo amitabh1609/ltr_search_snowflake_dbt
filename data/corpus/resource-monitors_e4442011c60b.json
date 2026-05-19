@@ -1,0 +1,16 @@
+{
+  "doc_id": "resource-monitors_e4442011c60b",
+  "title": "Setting a resource monitor for your account \u00b6",
+  "content": "see Creating resource monitors . In SQL, this task is performed in two steps: Use the CREATE RESOURCE MONITOR command to create the resource monitor (if it doesn\u2019t already exist). If the resource monitor does exist, to change a warehouse level resource monitor to monitor an account, see the example in the Modifying a Resource Monitor section . Use the ALTER ACCOUNT command to set the resource monitor you created as the monitor for your account. For example, to set the account resource monitor to my_account_rm , execute the following statements: Copy code Expand code block USE ROLE ACCOUNTADMIN ; CREATE RESOURCE MONITOR my_account_rm WITH CREDIT_QUOTA = 10000 TRIGGERS ON 100 PERCENT DO SUSPEND ; ALTER ACCOUNT SET RESOURCE_MONITOR = my_account_rm ; Show less See more Scroll to top Use the CREATE RESOURCE MONITOR command to create the resource monitor (if it doesn\u2019t already exist). If the resource monitor does exist, to change a warehouse level resource monitor to monitor an account, see the example in the Modifying a Resource Monitor section . Use the CREATE RESOURCE MONITOR command to create the resource monitor (if it doesn\u2019t already exist). If the resource monitor does exist, to change a warehouse level resource monitor to monitor an account, see the example in the Modifying a Resource Monitor section . Use the ALTER ACCOUNT command to set the resource monitor you created as the monitor for your account. For example, to set the account resource monitor to my_account_rm , execute the following statements: Copy code Expand code block USE ROLE ACCOUNTADMIN ; CREATE RESOURCE MONITOR my_account_rm WITH CREDIT_QUOTA = 10000 TRIGGERS ON 100 PERCENT DO SUSPEND ; ALTER ACCOUNT SET RESOURCE_MONITOR = my_account_rm ; Show less See more Scroll to top Use the ALTER ACCOUNT command to set the resource monitor you created as the monitor for your account. For example, to set the account resource monitor to my_account_rm , execute the following statements: ```my_account_rm``` ```USE ROLE ACCOUNTADMIN ; CREATE RESOURCE MONITOR my_account_rm WITH CREDIT_QUOTA = 10000 TRIGGERS ON 100 PERCENT DO SUSPEND ; ALTER ACCOUNT SET RESOURCE_MONITOR = my_account_rm ;``` To change the monitor type of an existing resource monitor from a warehouse monitor to an account monitor, see the example in the Modifying a Resource Monitor section . To view whether a resource monitor is set for your account, use the web interface or the SHOW RESOURCE MONITORS command",
+  "section_type": "guide",
+  "source_system": "snowflake",
+  "heading_depth": 2,
+  "chunk_position": 0.8295,
+  "url": "https://docs.snowflake.com/en/user-guide/resource-monitors",
+  "url_depth": 3,
+  "has_code_block": true,
+  "has_table": false,
+  "doc_length_tokens": 398,
+  "last_updated": null,
+  "parent_doc_id": "resource-monitors_b5d67d8bad28"
+}

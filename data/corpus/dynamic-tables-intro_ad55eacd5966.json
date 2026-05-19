@@ -1,0 +1,16 @@
+{
+  "doc_id": "dynamic-tables-intro_ad55eacd5966",
+  "title": "Dynamic tables \u00b6",
+  "content": "Dynamic tables are tables that automatically refresh based on a defined query and target freshness, simplifying data transformation and\npipeline management without requiring manual updates or custom scheduling. When you create a dynamic table, you define a query that specifies how data should be transformed from base objects. Snowflake handles the\nrefresh schedule of the dynamic table and updates the table automatically to reflect the changes made to the base objects based on the query.",
+  "section_type": "guide",
+  "source_system": "snowflake",
+  "heading_depth": 1,
+  "chunk_position": 0.125,
+  "url": "https://docs.snowflake.com/en/user-guide/dynamic-tables-intro",
+  "url_depth": 3,
+  "has_code_block": false,
+  "has_table": false,
+  "doc_length_tokens": 75,
+  "last_updated": null,
+  "parent_doc_id": "dynamic-tables-intro_1e0f35d19382"
+}

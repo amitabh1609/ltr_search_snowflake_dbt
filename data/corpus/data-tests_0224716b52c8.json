@@ -1,0 +1,16 @@
+{
+  "doc_id": "data-tests_0224716b52c8",
+  "title": "Example \u200b",
+  "content": ". dbt Core: checking the target/compiled directory dbt : checking the Details tab. dbt Core: checking the target/compiled directory ```target/compiled``` Unique test Compiled SQL Templated SQL Compiled SQL Templated SQL Templated SQL ```select * from ( select order_id from analytics . orders where order_id is not null group by order_id having count ( * ) > 1 ) validation_errors``` ```select * from ( select order_id from analytics . orders where order_id is not null group by order_id having count ( * ) > 1 ) validation_errors``` ```select * from ( select {{ column_name }} from {{ model }} where {{ column_name }} is not null group by {{ column_name }} having count ( * ) > 1 ) validation_errors``` ```select * from ( select {{ column_name }} from {{ model }} where {{ column_name }} is not null group by {{ column_name }} having count ( * ) > 1 ) validation_errors``` Not null test Compiled SQL Templated SQL Compiled SQL Templated SQL Templated SQL ```select * from analytics . orders where order_id is null``` ```select * from analytics . orders where order_id is null``` ```select * from {{ model }} where {{ column_name }} is null``` ```select * from {{ model }} where {{ column_name }} is null```",
+  "section_type": "guide",
+  "source_system": "dbt",
+  "heading_depth": 3,
+  "chunk_position": 0.4333,
+  "url": "https://docs.getdbt.com/docs/build/data-tests",
+  "url_depth": 3,
+  "has_code_block": true,
+  "has_table": false,
+  "doc_length_tokens": 209,
+  "last_updated": null,
+  "parent_doc_id": "data-tests_8e5f6a1c2a0c"
+}

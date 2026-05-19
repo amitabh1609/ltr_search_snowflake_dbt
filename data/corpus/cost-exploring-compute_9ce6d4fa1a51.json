@@ -1,0 +1,16 @@
+{
+  "doc_id": "cost-exploring-compute_9ce6d4fa1a51",
+  "title": "Compute for cloud services \u00b6",
+  "content": "launching point for additional investigation by isolating warehouses with a high ratio of cloud service use (>10% of overall credits).\nInvestigation candidates include issues around cloning, listing files in S3, partner tools, setting session parameters, etc. ```SELECT warehouse_name , SUM ( credits_used ) AS credits_used , SUM ( credits_used_cloud_services ) AS credits_used_cloud_services , SUM ( credits_used_cloud_services ) / SUM ( credits_used ) AS percent_cloud_services FROM snowflake . account_usage . warehouse_metering_history WHERE TO_DATE ( start_time ) > = DATEADD ( month , - 1 , CURRENT_TIMESTAMP ( ) ) AND credits_used_cloud_services > 0 GROUP BY 1 ORDER BY 4 DESC ;``` This query returns all queries run within the last minute and sorts them by parts of total query execution time (e.g. compilation time vs. queue time). ```SELECT * FROM snowflake . account_usage . query_history WHERE true AND start_time > = TIMESTAMPADD ( minute , - 60 , CURRENT_TIMESTAMP ) ORDER BY compilation_time DESC , execution_time DESC , list_external_files_time DESC , queued_overload_time DESC , credits_used_cloud_services DESC LIMIT 10 ;```",
+  "section_type": "guide",
+  "source_system": "snowflake",
+  "heading_depth": 4,
+  "chunk_position": 0.35,
+  "url": "https://docs.snowflake.com/en/user-guide/cost-exploring-compute",
+  "url_depth": 3,
+  "has_code_block": true,
+  "has_table": false,
+  "doc_length_tokens": 168,
+  "last_updated": null,
+  "parent_doc_id": "cost-exploring-compute_3adfcdc7b0e3"
+}

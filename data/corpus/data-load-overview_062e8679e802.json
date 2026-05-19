@@ -1,0 +1,16 @@
+{
+  "doc_id": "data-load-overview_062e8679e802",
+  "title": "DML error logging usage notes \u00b6",
+  "content": "the error table. When a base table with an associated error table is cloned, the behavior is as follows: The base table\u2019s schema and content are cloned. The error table\u2019s content isn\u2019t cloned The cloned base table has the ERROR_LOGGING property turned on, which implicitly creates an empty error\ntable for it. When a base table with an associated error table is cloned, the behavior is as follows: The base table\u2019s schema and content are cloned. The error table\u2019s content isn\u2019t cloned The cloned base table has the ERROR_LOGGING property turned on, which implicitly creates an empty error\ntable for it. The base table\u2019s schema and content are cloned. The error table\u2019s content isn\u2019t cloned The cloned base table has the ERROR_LOGGING property turned on, which implicitly creates an empty error\ntable for it.",
+  "section_type": "guide",
+  "source_system": "snowflake",
+  "heading_depth": 3,
+  "chunk_position": 0.8583,
+  "url": "https://docs.snowflake.com/en/user-guide/data-load-overview",
+  "url_depth": 3,
+  "has_code_block": false,
+  "has_table": false,
+  "doc_length_tokens": 134,
+  "last_updated": null,
+  "parent_doc_id": "data-load-overview_a76b77c2f1e9"
+}

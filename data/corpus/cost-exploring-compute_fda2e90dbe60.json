@@ -1,0 +1,16 @@
+{
+  "doc_id": "cost-exploring-compute_fda2e90dbe60",
+  "title": "Compute for Cortex functions \u00b6",
+  "content": "This query shows the credit consumption for each Cortex function call, aggregated in one hour increments based on\nfunction and model. ```SELECT * FROM SNOWFLAKE . ACCOUNT_USAGE . CORTEX_FUNCTIONS_USAGE_HISTORY ;``` ```mistral-large``` This query shows the credit consumption for each Cortex function called with the mistral-large model, aggregated in one\nhour increments based on function and model. ```mistral-large``` ```SELECT * FROM SNOWFLAKE . ACCOUNT_USAGE . CORTEX_FUNCTIONS_USAGE_HISTORY WHERE model_name = 'mistral-large' ;``` This query shows the credit consumption for each Cortex functions query, aggregated in one hour increments based on\nfunction and model. ```SELECT * FROM SNOWFLAKE . ACCOUNT_USAGE . CORTEX_FUNCTIONS_QUERY_USAGE_HISTORY WHERE query_id = 'query-id' ;```",
+  "section_type": "guide",
+  "source_system": "snowflake",
+  "heading_depth": 4,
+  "chunk_position": 0.8,
+  "url": "https://docs.snowflake.com/en/user-guide/cost-exploring-compute",
+  "url_depth": 3,
+  "has_code_block": true,
+  "has_table": false,
+  "doc_length_tokens": 104,
+  "last_updated": null,
+  "parent_doc_id": "cost-exploring-compute_3adfcdc7b0e3"
+}

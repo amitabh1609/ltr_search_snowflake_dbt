@@ -1,0 +1,16 @@
+{
+  "doc_id": "resource-monitors_0d48e5b26bc4",
+  "title": "Creating a resource monitor with a custom schedule \u00b6",
+  "content": "time, and performs two different suspend actions at different thresholds on two assigned warehouses: Copy code Expand code block USE ROLE ACCOUNTADMIN ; CREATE OR REPLACE RESOURCE MONITOR limit1 WITH CREDIT_QUOTA = 2000 FREQUENCY = WEEKLY START_TIMESTAMP = '2019-03-04 00:00 PST' TRIGGERS ON 80 PERCENT DO SUSPEND ON 100 PERCENT DO SUSPEND_IMMEDIATE ; ALTER WAREHOUSE wh1 SET RESOURCE_MONITOR = limit1 ; ALTER WAREHOUSE wh2 SET RESOURCE_MONITOR = limit1 ; Show less See more Scroll to top To create a resource monitor that starts at a specific date and time in the future, resets weekly on the same day, has no end date or\ntime, and performs two different suspend actions at different thresholds on two assigned warehouses: ```USE ROLE ACCOUNTADMIN ; CREATE OR REPLACE RESOURCE MONITOR limit1 WITH CREDIT_QUOTA = 2000 FREQUENCY = WEEKLY START_TIMESTAMP = '2019-03-04 00:00 PST' TRIGGERS ON 80 PERCENT DO SUSPEND ON 100 PERCENT DO SUSPEND_IMMEDIATE ; ALTER WAREHOUSE wh1 SET RESOURCE_MONITOR = limit1 ; ALTER WAREHOUSE wh2 SET RESOURCE_MONITOR = limit1 ;``` Note You cannot change the customized schedule for a resource monitor back to the default. You must drop the monitor and create a new monitor.",
+  "section_type": "guide",
+  "source_system": "snowflake",
+  "heading_depth": 3,
+  "chunk_position": 0.7182,
+  "url": "https://docs.snowflake.com/en/user-guide/resource-monitors",
+  "url_depth": 3,
+  "has_code_block": true,
+  "has_table": false,
+  "doc_length_tokens": 192,
+  "last_updated": null,
+  "parent_doc_id": "resource-monitors_b5d67d8bad28"
+}

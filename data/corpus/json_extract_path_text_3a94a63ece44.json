@@ -1,0 +1,16 @@
+{
+  "doc_id": "json_extract_path_text_3a94a63ece44",
+  "title": "JSON _ EXTRACT _ PATH _ TEXT \u00b6",
+  "content": "Parses the first argument as a JSON string and returns the value of the element pointed to by the path in the second\nargument. This is equivalent to TO_VARCHAR(GET_PATH(PARSE_JSON(JSON), PATH)) ```TO_VARCHAR(GET_PATH(PARSE_JSON(JSON), PATH))```",
+  "section_type": "reference",
+  "source_system": "snowflake",
+  "heading_depth": 1,
+  "chunk_position": 0.125,
+  "url": "https://docs.snowflake.com/en/sql-reference/functions/json_extract_path_text",
+  "url_depth": 4,
+  "has_code_block": true,
+  "has_table": false,
+  "doc_length_tokens": 32,
+  "last_updated": null,
+  "parent_doc_id": "json_extract_path_text_acf08d85710a"
+}

@@ -1,0 +1,16 @@
+{
+  "doc_id": "warehouses-considerations_22a179845d96",
+  "title": "Automating warehouse resumption \u00b6",
+  "content": "Warehouses can be set to automatically resume when new queries are submitted. We recommend enabling/disabling auto-resume depending on how much control you wish to exert over usage of a particular warehouse: If cost and access are not an issue, enable auto-resume to ensure that the warehouse starts whenever needed. Keep in mind that there\nmight be a short delay in the resumption of the warehouse due to provisioning. If you wish to control costs and/or user access, leave auto-resume disabled and instead manually resume the warehouse only when needed. If cost and access are not an issue, enable auto-resume to ensure that the warehouse starts whenever needed. Keep in mind that there\nmight be a short delay in the resumption of the warehouse due to provisioning. If you wish to control costs and/or user access, leave auto-resume disabled and instead manually resume the warehouse only when needed.",
+  "section_type": "guide",
+  "source_system": "snowflake",
+  "heading_depth": 3,
+  "chunk_position": 0.7143,
+  "url": "https://docs.snowflake.com/en/user-guide/warehouses-considerations",
+  "url_depth": 3,
+  "has_code_block": false,
+  "has_table": false,
+  "doc_length_tokens": 147,
+  "last_updated": null,
+  "parent_doc_id": "warehouses-considerations_4be2ed55638b"
+}

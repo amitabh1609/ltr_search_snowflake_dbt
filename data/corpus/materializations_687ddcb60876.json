@@ -1,0 +1,16 @@
+{
+  "doc_id": "materializations_687ddcb60876",
+  "title": "Scheduled Refreshes \u200b",
+  "content": "In the context of a dbt run command, materialized views should be thought of as similar to views.\nFor example, a dbt run command is only needed if there is the potential for a change in configuration or sql;\nit's effectively a deploy action.\nBy contrast, a dbt run command is needed for a table in the same scenarios AND when the data in the table needs to be updated .\nThis also holds true for incremental and snapshot models, whose underlying relations are tables.\nIn the table cases, the scheduling mechanism is either dbt or your local scheduler;\nthere is no built-in functionality to automatically refresh the data behind a table.\nHowever, most platforms (Postgres excluded) provide functionality to configure automatically refreshing a materialized view.\nHence, materialized views work similarly to incremental models with the benefit of not needing to run dbt to refresh the data.\nThis assumes, of course, that auto refresh is turned on and configured in the model. ```dbt run``` ```dbt run``` ```dbt run``` dbt-snowflake does not support materialized views, it uses Dynamic Tables instead. For details, refer to Snowflake specific configurations . ```dbt-snowflake```",
+  "section_type": "guide",
+  "source_system": "dbt",
+  "heading_depth": 4,
+  "chunk_position": 0.75,
+  "url": "https://docs.getdbt.com/docs/build/materializations",
+  "url_depth": 3,
+  "has_code_block": true,
+  "has_table": false,
+  "doc_length_tokens": 188,
+  "last_updated": null,
+  "parent_doc_id": "materializations_303aab121b77"
+}

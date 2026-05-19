@@ -1,0 +1,16 @@
+{
+  "doc_id": "incremental-models_c711b4621bdc",
+  "title": "About incremental_predicates \u200b",
+  "content": ". . .``` ```-- in models/my_incremental_model.sql {{ config ( materialized = 'incremental' , unique_key = 'id' , cluster_by = [ 'session_start' ] , incremental_strategy = 'merge' , incremental_predicates = [ \"DBT_INTERNAL_DEST.session_start > dateadd(day, -7, current_date)\" ] ) }} . . .``` This will template (in the dbt.log file) a merge statement like: ```dbt.log``` ```merge``` ```merge into < existing_table > DBT_INTERNAL_DEST from < temp_table_with_new_records > DBT_INTERNAL_SOURCE on -- unique key DBT_INTERNAL_DEST . id = DBT_INTERNAL_SOURCE . id and -- custom predicate: limits data scan in the \"old\" data / existing table DBT_INTERNAL_DEST . session_start > dateadd ( day , - 7 , current_date ) when matched then update . . . when not matched then insert . . .``` ```merge into < existing_table > DBT_INTERNAL_DEST from < temp_table_with_new_records > DBT_INTERNAL_SOURCE on -- unique key DBT_INTERNAL_DEST . id = DBT_INTERNAL_SOURCE . id and -- custom predicate: limits data scan in the \"old\" data / existing table DBT_INTERNAL_DEST . session_start > dateadd ( day , - 7 , current_date ) when matched then update . . . when not matched then insert . . .``` Limit the data scan of upstream tables within the body of their incremental model SQL, which will limit the amount of \"new\" data processed/transformed. ```with large_source_table as ( select * from {{ ref ( 'large_source_table' ) }} { % if is_incremental ( ) % } where session_start >= dateadd ( day , - 3 , current_date ) { % endif % } ) , . . .``` ```with large_source_table as ( select * from {{ ref ( 'large_source_table' ) }} { % if is_incremental ( ) % } where session_start >= dateadd ( day , - 3 , current_date ) { % endif % } ) , . . .```",
+  "section_type": "guide",
+  "source_system": "dbt",
+  "heading_depth": 3,
+  "chunk_position": 0.4583,
+  "url": "https://docs.getdbt.com/docs/build/incremental-models",
+  "url_depth": 3,
+  "has_code_block": true,
+  "has_table": false,
+  "doc_length_tokens": 292,
+  "last_updated": null,
+  "parent_doc_id": "incremental-models_331abe84434e"
+}

@@ -1,0 +1,16 @@
+{
+  "doc_id": "tables-clustering-keys_19582dbb384a",
+  "title": "Changing the Clustering Key for a Table \u00b6",
+  "content": "At any time, you can add a clustering key to an existing table or change the existing clustering key for a table using ALTER TABLE : ```ALTER TABLE <name> CLUSTER BY ( <expr1> [ , <expr2> . .",
+  "section_type": "guide",
+  "source_system": "snowflake",
+  "heading_depth": 3,
+  "chunk_position": 0.8,
+  "url": "https://docs.snowflake.com/en/user-guide/tables-clustering-keys",
+  "url_depth": 3,
+  "has_code_block": true,
+  "has_table": false,
+  "doc_length_tokens": 38,
+  "last_updated": null,
+  "parent_doc_id": "tables-clustering-keys_2db85972795c"
+}

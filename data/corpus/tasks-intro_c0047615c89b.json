@@ -1,0 +1,16 @@
+{
+  "doc_id": "tasks-intro_c0047615c89b",
+  "title": "Monitor cost \u00b6",
+  "content": "Serverless tasks incur compute cost when in use.\nYou can use cost-related views in the ACCOUNT_USAGE and ORGANIZATION_USAGE schemas to track the costs associated with serverless tasks.\nWhen querying these views, filter on the service_type column to find SERVERLESS_TASK or SERVERLESS_TASK_FLEX values. ```service_type``` ```SERVERLESS_TASK``` ```SERVERLESS_TASK_FLEX``` View Schema service_type Roles with required privileges METERING_HISTORY ACCOUNT_USAGE SERVERLESS_TASK ACCOUNTADMIN role USAGE_VIEWER database role METERING_DAILY_HISTORY ACCOUNT_USAGE SERVERLESS_TASK ACCOUNTADMIN role USAGE_VIEWER database role METERING_DAILY_HISTORY ORGANIZATION_USAGE SERVERLESS_TASK ACCOUNTADMIN role USAGE_VIEWER database role USAGE_IN_CURRENCY_DAILY ORGANIZATION_USAGE SERVERLESS_TASK ORGADMIN role GLOBALORGADMIN role ORGANIZATION_USAGE_VIEWER database role ```service_type``` Example: View the total account cost that serverless tasks incurred across the organization. Example: View the total account cost that serverless task incurred between December 1, 2024 and December 31, 2024. ```SELECT name , SUM ( credits_used_compute ) AS total_credits FROM SNOWFLAKE . ACCOUNT_USAGE . METERING_HISTORY WHERE service_type ILIKE '%SERVERLESS_TASK%' AND start_time > = '2024-12-01' AND end_time < = '2024-12-31' GROUP BY name ORDER BY name ASC ;``` Example: View the total account cost that serverless tasks incurred across the organization. ```SELECT usage_date AS date , account_name , SUM ( usage ) AS credits , currency , SUM ( usage_in_currency ) AS usage_in_currency FROM SNOWFLAKE . ORGANIZATION_USAGE . USAGE_IN_CURRENCY_DAILY WHERE USAGE_TYPE ILIKE '%SERVERLESS_TASK%' GROUP BY usage_date , account_name , currency ORDER BY USAGE_DATE DESC ;``` For information about how many credits are charged per Compute-Hour for the operation of the Trust Center, see Table 5 in the Snowflake Service Consumption Table .",
+  "section_type": "guide",
+  "source_system": "snowflake",
+  "heading_depth": 2,
+  "chunk_position": 0.5208,
+  "url": "https://docs.snowflake.com/en/user-guide/tasks-intro",
+  "url_depth": 3,
+  "has_code_block": true,
+  "has_table": false,
+  "doc_length_tokens": 239,
+  "last_updated": null,
+  "parent_doc_id": "tasks-intro_22cdaf82db39"
+}

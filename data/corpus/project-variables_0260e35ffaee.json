@@ -1,0 +1,16 @@
+{
+  "doc_id": "project-variables_0260e35ffaee",
+  "title": "Defining variables on the command line \u200b",
+  "content": "The dbt_project.yml file is a great place to define variables that rarely change. ```dbt_project.yml``` When you need to override a variable for a specific run, use the --vars command line option. For example, when you want to test with a different date range, run models with environment-specific settings, or adjust behavior dynamically. ```--vars``` Use --vars to pass one or more variables to a dbt command. Provide the argument as a YAML dictionary string. ```--vars``` For example: ```$ dbt run --vars '{\"event_type\": \"signup\"}'``` ```$ dbt run --vars '{\"event_type\": \"signup\"}'``` Inside a model or macro, access the value using the var() function: ```var()``` ```select '{{ var(\"event_type\") }}' as event_type``` ```select '{{ var(\"event_type\") }}' as event_type``` When you pass variables using --vars , you can access them anywhere you use the var() function in your project. ```--vars``` ```var()``` You can pass multiple variables at once: ```$ dbt run --vars '{event_type: signup, region: us}'``` ```$ dbt run --vars '{event_type: signup, region: us}'``` If only one variable is being set, the brackets are optional: ```$ dbt run --vars 'event_type: signup'``` ```$ dbt run --vars 'event_type: signup'``` The --vars argument accepts a YAML dictionary as a string on the command line.\nYAML is convenient because it does not require strict quoting as with JSON . ```--vars``` Both of the following are valid and equivalent: ```$ dbt run --vars '{\"key\": \"value\", \"date\": 20180101}' $ dbt run --vars '{key: value, date: 20180101}'``` ```$ dbt run --vars '{\"key\": \"value\", \"date\": 20180101}' $ dbt run --vars '{key: value, date: 20180101}'``` Variables defined using --var , override values defined in dbt_project.yml . This makes --vars useful for temporarily overriding configuration without changing your committed project files. For the complete order of precedence (including package-scoped variables and default values defined in var() ), see Variable precedence . ```--var``` ```dbt_project.yml``` ```--vars``` ```var()``` You can find more information on defining dictionaries with YAML here .",
+  "section_type": "guide",
+  "source_system": "dbt",
+  "heading_depth": 3,
+  "chunk_position": 0.5,
+  "url": "https://docs.getdbt.com/docs/build/project-variables",
+  "url_depth": 3,
+  "has_code_block": true,
+  "has_table": false,
+  "doc_length_tokens": 311,
+  "last_updated": null,
+  "parent_doc_id": "project-variables_d55deb1753b9"
+}

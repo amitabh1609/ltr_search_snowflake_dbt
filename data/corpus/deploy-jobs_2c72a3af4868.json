@@ -1,0 +1,16 @@
+{
+  "doc_id": "deploy-jobs_2c72a3af4868",
+  "title": "Job settings history \u200b",
+  "content": "You can view historical job settings changes over the last 90 days. To view the change history: Navigate to Orchestration from the main menu and click Jobs . Click a job name . Click Settings . Click History . Navigate to Orchestration from the main menu and click Jobs . Click a job name . Click Settings . Click History .",
+  "section_type": "guide",
+  "source_system": "dbt",
+  "heading_depth": 2,
+  "chunk_position": 0.75,
+  "url": "https://docs.getdbt.com/docs/deploy/deploy-jobs",
+  "url_depth": 3,
+  "has_code_block": false,
+  "has_table": false,
+  "doc_length_tokens": 61,
+  "last_updated": null,
+  "parent_doc_id": "deploy-jobs_b4d299d10bda"
+}

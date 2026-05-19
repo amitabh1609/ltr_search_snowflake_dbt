@@ -1,0 +1,16 @@
+{
+  "doc_id": "data-load-overview_10c45118ab60",
+  "title": "Use cases for DML error logging \u00b6",
+  "content": "You might use DML error logging to avoid failures on errors for the following use cases: Migration of third-party data that relies on DML error logging, such as data from an Oracle database. Enforcement of some table constraints, such as NOT NULL constraints, during data ingestion. Migration of third-party data that relies on DML error logging, such as data from an Oracle database. Enforcement of some table constraints, such as NOT NULL constraints, during data ingestion.",
+  "section_type": "guide",
+  "source_system": "snowflake",
+  "heading_depth": 3,
+  "chunk_position": 0.5,
+  "url": "https://docs.snowflake.com/en/user-guide/data-load-overview",
+  "url_depth": 3,
+  "has_code_block": false,
+  "has_table": false,
+  "doc_length_tokens": 76,
+  "last_updated": null,
+  "parent_doc_id": "data-load-overview_a76b77c2f1e9"
+}

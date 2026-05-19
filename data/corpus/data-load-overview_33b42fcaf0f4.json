@@ -1,0 +1,16 @@
+{
+  "doc_id": "data-load-overview_33b42fcaf0f4",
+  "title": "Supported file locations \u00b6",
+  "content": "Snowflake refers to the location of data files in cloud storage as a stage .\nThe COPY INTO <table> command used for both bulk and continuous data loads (Snowpipe) supports\ncloud storage accounts managed by your business entity ( external stages ) as well as cloud storage contained in your Snowflake account\n( internal stages ).",
+  "section_type": "guide",
+  "source_system": "snowflake",
+  "heading_depth": 2,
+  "chunk_position": 0.0667,
+  "url": "https://docs.snowflake.com/en/user-guide/data-load-overview",
+  "url_depth": 3,
+  "has_code_block": false,
+  "has_table": true,
+  "doc_length_tokens": 56,
+  "last_updated": null,
+  "parent_doc_id": "data-load-overview_a76b77c2f1e9"
+}

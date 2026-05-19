@@ -1,0 +1,16 @@
+{
+  "doc_id": "snapshots_eb5d17b154e0",
+  "title": "Snapshot meta-fields \u200b",
+  "content": ". This is used internally by dbt. snapshot_meta_column_names: {dbt_updated_at: modified_date} dbt_is_deleted A string value indicating if the record has been deleted. ( True if deleted, False if not deleted). Added when hard_deletes='new_record' is configured. snapshot_meta_column_names: {dbt_is_deleted: is_deleted} ```dbt_valid_from``` ```snapshot_meta_column_names: {dbt_valid_from: start_date}``` ```dbt_valid_to``` ```NULL``` ```dbt_valid_to_current``` ```dbt_valid_to``` ```NULL``` ```snapshot_meta_column_names: {dbt_valid_to: end_date}``` ```dbt_scd_id``` ```snapshot_meta_column_names: {dbt_scd_id: scd_id}``` ```dbt_updated_at``` ```updated_at``` ```snapshot_meta_column_names: {dbt_updated_at: modified_date}``` ```dbt_is_deleted``` ```True``` ```False``` ```hard_deletes='new_record'``` ```snapshot_meta_column_names: {dbt_is_deleted: is_deleted}``` Loading table... All of these column names can be customized using the snapshot_meta_column_names config. Refer to this example for more details. ```snapshot_meta_column_names``` *The timestamps used for each column are subtly different depending on the strategy you use: For the timestamp strategy, the configured updated_at column is used to populate the dbt_valid_from , dbt_valid_to and dbt_updated_at columns. Sample results for the timestamp strategy Snapshot query results at 2024-01-01 11:00 id status updated_at 1 pending 2024-01-01 10:47 Loading table... Snapshot results (note that 11:00 is not used anywhere): id status updated_at dbt_valid_from dbt_valid_to dbt_updated_at 1 pending 2024-01-01 10:47 2024-01-01 10:47 2024-01-01 10:47 Loading table... Query results at 2024-01-01 11:30 : id status updated_at 1 shipped 2024-01-01 11:05 Loading table... Snapshot results (note that 11:30 is not used anywhere): id status updated_at dbt_valid_from dbt_valid_to dbt_updated_at 1 pending 2024-01-01 10:47 2024-01-01 10:47 2024-01-01 11:05 2024-01-01 10:47 1 shipped 2024-01-01 11:05 2024-01-01 11:05 2024-01-01 11:05 Loading table... Snapshot results with hard_deletes='new_record' : id status updated_at dbt_valid_from dbt_valid_to dbt_updated_at dbt_is_deleted 1 pending 2024-01-01 10:47 2024-01-01 10:47 2024-01-01 11:05 2024-01-01 10:47 False 1 shipped 2024-01-01 11:05 2024-01-01 11:05 2024-01-01 11:20 2024-01-01 11:05 False 1 deleted 2024-01-01 11:20 2024-01-01 11:20 2024-01-01 11:20 True Loading table... For the check strategy, the current timestamp is used to populate each column",
+  "section_type": "guide",
+  "source_system": "dbt",
+  "heading_depth": 2,
+  "chunk_position": 0.7604,
+  "url": "https://docs.getdbt.com/docs/build/snapshots",
+  "url_depth": 3,
+  "has_code_block": true,
+  "has_table": false,
+  "doc_length_tokens": 275,
+  "last_updated": null,
+  "parent_doc_id": "snapshots_c58919026113"
+}

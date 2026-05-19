@@ -1,0 +1,16 @@
+{
+  "doc_id": "get_path_622f06ea1d2e",
+  "title": "Returns \u00b6",
+  "content": "The returned value is the specified element of the ARRAY, or the value that corresponds to the specified key of a key-value\npair in the OBJECT. If the input object is a semi-structured OBJECT, ARRAY, or VARIANT value, the function returns a VARIANT value. The data type\nof the value is VARIANT because: In an ARRAY value, each element is of type VARIANT. In an OBJECT value, the value in each key-value pair is of type VARIANT. If the input object is a structured OBJECT, structured ARRAY, or MAP ,\nthe function returns a value of the type specified for the object. For example, if the type of the input object is ARRAY(NUMBER), the function returns a NUMBER value. The returned value is the specified element of the ARRAY, or the value that corresponds to the specified key of a key-value\npair in the OBJECT. The returned value is the specified element of the ARRAY, or the value that corresponds to the specified key of a key-value\npair in the OBJECT. If the input object is a semi-structured OBJECT, ARRAY, or VARIANT value, the function returns a VARIANT value. The data type\nof the value is VARIANT because: In an ARRAY value, each element is of type VARIANT. In an OBJECT value, the value in each key-value pair is of type VARIANT. If the input object is a semi-structured OBJECT, ARRAY, or VARIANT value, the function returns a VARIANT value. The data type\nof the value is VARIANT because: In an ARRAY value, each element is of type VARIANT. In an OBJECT value, the value in each key-value pair is of type VARIANT. In an ARRAY value, each element is of type VARIANT. In an OBJECT value, the value in each key-value pair is of type VARIANT. If the input object is a structured OBJECT, structured ARRAY, or MAP ,\nthe function returns a value of the type specified for the object. For example, if the type of the input object is ARRAY(NUMBER), the function returns a NUMBER value. If the input object is a structured OBJECT, structured ARRAY, or MAP ,\nthe function returns a value of the type specified for the object. For example, if the type of the input object is ARRAY(NUMBER), the function returns a NUMBER value.",
+  "section_type": "reference",
+  "source_system": "snowflake",
+  "heading_depth": 2,
+  "chunk_position": 0.5,
+  "url": "https://docs.snowflake.com/en/sql-reference/functions/get_path",
+  "url_depth": 4,
+  "has_code_block": false,
+  "has_table": false,
+  "doc_length_tokens": 381,
+  "last_updated": null,
+  "parent_doc_id": "get_path_dd25dff11933"
+}

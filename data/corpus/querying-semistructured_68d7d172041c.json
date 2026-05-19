@@ -1,0 +1,16 @@
+{
+  "doc_id": "querying-semistructured_68d7d172041c",
+  "title": "Traversing Semi-structured Data \u00b6",
+  "content": "Insert a colon : between the VARIANT column name and any first-level element: <column>:<level1_element> . ```:``` ```<column>:<level1_element>``` Note In the following examples, the query output is enclosed in double quotes because the query output is\nVARIANT, not VARCHAR. (The VARIANT values are not strings; the VARIANT values contain strings.) Operators : and subsequent . and [] always return VARIANT values containing strings. ```:``` ```.``` ```[]``` For example, get a list of all dealership names: ```SELECT src :dealership FROM car_sales ORDER BY 1 ; +--------------------------+ | SRC :DEALERSHIP | |--------------------------| | \"Tindel Toyota\" | | \"Valley View Auto Sales\" | +--------------------------+``` There are two ways to access elements in a JSON object: Dot Notation (in this topic). Bracket Notation (in this topic). Dot Notation (in this topic). Bracket Notation (in this topic). Important Regardless of which notation you use, the column name is case-insensitive but element names are case-sensitive.\nFor example, in the following list, the first two paths are equivalent, but the third is not: src:salesperson.name SRC:salesperson.name SRC:Salesperson.Name src:salesperson.name SRC:salesperson.name SRC:Salesperson.Name",
+  "section_type": "guide",
+  "source_system": "snowflake",
+  "heading_depth": 2,
+  "chunk_position": 0.1429,
+  "url": "https://docs.snowflake.com/en/user-guide/querying-semistructured",
+  "url_depth": 3,
+  "has_code_block": true,
+  "has_table": true,
+  "doc_length_tokens": 171,
+  "last_updated": null,
+  "parent_doc_id": "querying-semistructured_b882afcb9db3"
+}

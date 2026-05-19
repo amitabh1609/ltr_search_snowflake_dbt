@@ -1,0 +1,16 @@
+{
+  "doc_id": "dynamic-tables-intro_1e0f35d19382",
+  "title": "Introduction",
+  "content": "Overview Snowflake Horizon Catalog Applications and tools for connecting to Snowflake Virtual warehouses Databases, Tables, & Views Data types Data Integration Snowflake Openflow Apache Iceberg\u2122 Apache Iceberg\u2122 Tables Snowflake Open Catalog Zero-Copy Connectors About SAP\u00ae and Snowflake Data engineering Data loading Dynamic tables Decision guide Get started Create your first dynamic table Create a dynamic Iceberg table Develop Supported queries Refresh modes Target lag and scheduling Evolve dynamic table pipelines Deep dives Data consistency and pipeline boundaries Use streams on dynamic tables Frozen regions and backfill Optimize Refresh optimization Optimize input data Cost estimation and control Warehouse selection Monitor and troubleshoot Monitoring and alerts Troubleshooting Manage Manage dynamic tables Privileges and security Share dynamic tables Clone dynamic tables Streams and tasks Row timestamps DCM Projects dbt Projects on Snowflake Data Unloading Storage lifecycle policies Migrations Queries Listings Collaboration Snowflake AI & ML Snowflake Postgres Alerts & Notifications Security Data Governance Privacy Organizations & Accounts Business continuity & data recovery Performance optimization Cost & Billing Overview Snowflake Horizon Catalog Applications and tools for connecting to Snowflake Virtual warehouses Databases, Tables, & Views Data types Data Integration Snowflake Openflow Apache Iceberg\u2122 Apache Iceberg\u2122 Tables Snowflake Open Catalog Zero-Copy Connectors About SAP\u00ae and Snowflake Snowflake Openflow Apache Iceberg\u2122 Apache Iceberg\u2122 Tables Snowflake Open Catalog Zero-Copy Connectors About SAP\u00ae and Snowflake Snowflake Openflow Apache Iceberg\u2122 Apache Iceberg\u2122 Tables Snowflake Open Catalog Apache Iceberg\u2122 Tables Snowflake Open Catalog Apache Iceberg\u2122 Tables Snowflake Open Catalog Zero-Copy Connectors About SAP\u00ae and Snowflake About SAP\u00ae and Snowflake About SAP\u00ae and Snowflake Data engineering Data loading Dynamic tables Decision guide Get started Create your first dynamic table Create a dynamic Iceberg table Develop Supported queries Refresh modes Target lag and scheduling Evolve dynamic table pipelines Deep dives Data consistency and pipeline boundaries Use streams on dynamic tables Frozen regions and backfill Optimize Refresh optimization Optimize input data Cost estimation and control Warehouse selection Monitor and troubleshoot Monitoring and alerts Troubleshooting Manage Manage dynamic tables Privileges and security Share dynamic tables Clone dynamic tables Streams and tasks Row timestamps DCM",
+  "section_type": "guide",
+  "source_system": "snowflake",
+  "heading_depth": 1,
+  "chunk_position": 0.0,
+  "url": "https://docs.snowflake.com/en/user-guide/dynamic-tables-intro",
+  "url_depth": 3,
+  "has_code_block": false,
+  "has_table": false,
+  "doc_length_tokens": 340,
+  "last_updated": null,
+  "parent_doc_id": "dynamic-tables-intro_1e0f35d19382"
+}

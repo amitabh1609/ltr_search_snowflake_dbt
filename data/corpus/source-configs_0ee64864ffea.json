@@ -1,0 +1,16 @@
+{
+  "doc_id": "source-configs_0ee64864ffea",
+  "title": "Disable a single source from a package \u200b",
+  "content": "To disable a specific source from another package, qualify the resource path for your configuration with both a package name and a source name. In this case, we're disabling the clickstream source from the events package. ```clickstream``` ```events``` ```sources : events : clickstream : +enabled : false``` ```sources : events : clickstream : +enabled : false``` Similarly, you can disable a specific table from a source by qualifying the resource path with a package name, source name, and table name: ```sources : events : clickstream : pageviews : +enabled : false``` ```sources : events : clickstream : pageviews : +enabled : false```",
+  "section_type": "reference",
+  "source_system": "dbt",
+  "heading_depth": 4,
+  "chunk_position": 0.5,
+  "url": "https://docs.getdbt.com/reference/source-configs",
+  "url_depth": 2,
+  "has_code_block": true,
+  "has_table": false,
+  "doc_length_tokens": 102,
+  "last_updated": null,
+  "parent_doc_id": "source-configs_805ca540df3c"
+}

@@ -1,0 +1,16 @@
+{
+  "doc_id": "source-configs_f8905d4e9c81",
+  "title": "Conditionally enable a single source \u200b",
+  "content": "When defining a source, you can disable the entire source, or specific source tables, using the inline config property. You can also specify database and schema to override the target database and schema: ```config``` ```database``` ```schema``` ```sources : - name : my_source database : raw schema : my_schema config : enabled : true tables : - name : my_source_table # enabled - name : ignore_this_one # not enabled config : enabled : false``` ```sources : - name : my_source database : raw schema : my_schema config : enabled : true tables : - name : my_source_table # enabled - name : ignore_this_one # not enabled config : enabled : false``` You can configure specific source tables, and use variables as the input to that configuration: ```sources : - name : my_source tables : - name : my_source_table config : enabled : \"{{ var('my_source_table_enabled', false) }}\"``` ```sources : - name : my_source tables : - name : my_source_table config : enabled : \"{{ var('my_source_table_enabled', false) }}\"```",
+  "section_type": "reference",
+  "source_system": "dbt",
+  "heading_depth": 4,
+  "chunk_position": 0.4167,
+  "url": "https://docs.getdbt.com/reference/source-configs",
+  "url_depth": 2,
+  "has_code_block": true,
+  "has_table": false,
+  "doc_length_tokens": 165,
+  "last_updated": null,
+  "parent_doc_id": "source-configs_805ca540df3c"
+}

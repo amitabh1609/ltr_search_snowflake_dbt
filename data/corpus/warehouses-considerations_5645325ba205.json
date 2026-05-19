@@ -1,0 +1,16 @@
+{
+  "doc_id": "warehouses-considerations_5645325ba205",
+  "title": "How are credits charged for warehouses? \u00b6",
+  "content": "Credit charges are calculated based on: The warehouse size. The number of clusters (if using multi-cluster warehouses ). The length of time the compute resources in each cluster runs. The warehouse size. The number of clusters (if using multi-cluster warehouses ). The length of time the compute resources in each cluster runs. For example: Bills 1 credit per full, continuous hour that each cluster runs; each successive size generally doubles the number of compute\nresources per warehouse. Bills 128 credits per full, continuous hour that each cluster runs. Note the following: When compute resources are provisioned for a warehouse: The minimum billing charge for provisioning compute resources is 1 minute (i.e. 60 seconds). There is no benefit to stopping a warehouse before the first 60-second period is over because the credits have already\nbeen billed for that period. After the first 60 seconds, all subsequent billing for a running warehouse is per-second (until all its compute resources are shut down).\nThree examples are provided below: If a warehouse runs for 30 to 60 seconds, it is billed for 60 seconds. If a warehouse runs for 61 seconds, it is billed for only 61 seconds. If a warehouse runs for 61 seconds, shuts down, and then restarts and runs for less than 60 seconds, it is billed for 121 seconds (60 + 1 + 60). Resizing a warehouse provisions additional compute resources for each cluster in the warehouse: This results in a corresponding increase in the number of credits billed for the warehouse (while the additional compute resources are\nrunning). The additional compute resources are billed when they are provisioned (i.e. credits for the additional resources are billed relative\nto the time when the warehouse was resized). Resizing between a 5XL or 6XL warehouse to a 4XL or smaller warehouse results in a brief period during which the customer is\ncharged for both the new warehouse and the old warehouse while the old warehouse is quiesced. Credit usage is displayed in hour increments. With per-second billing, you will see fractional amounts for credit usage/billing. When compute resources are provisioned for a warehouse: The minimum billing charge for provisioning compute resources is 1 minute (i.e. 60 seconds). There is no benefit to stopping a warehouse before the first 60-second period is over because the credits have already\nbeen billed for that period. After the first 60 seconds, all subsequent billing for a running warehouse is per-second (until all its compute resources are shut down).",
+  "section_type": "guide",
+  "source_system": "snowflake",
+  "heading_depth": 2,
+  "chunk_position": 0.1429,
+  "url": "https://docs.snowflake.com/en/user-guide/warehouses-considerations",
+  "url_depth": 3,
+  "has_code_block": false,
+  "has_table": false,
+  "doc_length_tokens": 412,
+  "last_updated": null,
+  "parent_doc_id": "warehouses-considerations_4be2ed55638b"
+}

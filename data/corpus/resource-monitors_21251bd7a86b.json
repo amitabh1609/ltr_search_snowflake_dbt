@@ -1,0 +1,16 @@
+{
+  "doc_id": "resource-monitors_21251bd7a86b",
+  "title": "Resource monitor notifications \u00b6",
+  "content": "When a resource monitor reaches the threshold for an action , it generates a notification\nsimilar to the following notification: ```Resource Monitor MY_ACCOUNT_MONITOR has reached 50 % of its MONTHLY quota of 500 credits which has triggered a < action > action .``` The <action> is one of the following actions: ```<action>``` NOTIFY SUSPEND SUSPEND_IMMEDIATE NOTIFY SUSPEND SUSPEND_IMMEDIATE Notification behavior depends on the type of resource monitor and whether or not notifications",
+  "section_type": "guide",
+  "source_system": "snowflake",
+  "heading_depth": 2,
+  "chunk_position": 0.4091,
+  "url": "https://docs.snowflake.com/en/user-guide/resource-monitors",
+  "url_depth": 3,
+  "has_code_block": true,
+  "has_table": false,
+  "doc_length_tokens": 72,
+  "last_updated": null,
+  "parent_doc_id": "resource-monitors_b5d67d8bad28"
+}

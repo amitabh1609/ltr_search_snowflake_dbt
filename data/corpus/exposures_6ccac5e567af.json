@@ -1,0 +1,16 @@
+{
+  "doc_id": "exposures_6ccac5e567af",
+  "title": "Referencing exposures \u200b",
+  "content": "Once an exposure is defined, you can run commands that reference it: ```dbt run -s +exposure:weekly_jaffle_report dbt test -s +exposure:weekly_jaffle_report``` ```dbt run -s +exposure:weekly_jaffle_report dbt test -s +exposure:weekly_jaffle_report``` When we generate the Catalog site , you'll see the exposure appear:",
+  "section_type": "guide",
+  "source_system": "dbt",
+  "heading_depth": 3,
+  "chunk_position": 0.5714,
+  "url": "https://docs.getdbt.com/docs/build/exposures",
+  "url_depth": 3,
+  "has_code_block": true,
+  "has_table": false,
+  "doc_length_tokens": 40,
+  "last_updated": null,
+  "parent_doc_id": "exposures_3fb70bf270c8"
+}

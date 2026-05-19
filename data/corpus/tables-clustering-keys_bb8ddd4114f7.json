@@ -1,0 +1,16 @@
+{
+  "doc_id": "tables-clustering-keys_bb8ddd4114f7",
+  "title": "Defining a Clustering Key for a Table \u00b6",
+  "content": "| created_on | name | database_name | schema_name | kind | comment | cluster_by | rows | bytes | owner | retention_time | automatic_clustering | |-------------------------------+------+---------------+-------------+-------+---------+-------------------------------------------+------+-------+----------+----------------+----------------------| | 2019 - 06 - 20 16 : 30 : 11.330 - 0700 | T3 | TESTDB | PUBLIC | TABLE | | LINEAR ( TO_NUMBER ( GET_PATH ( V , 'Data.id' ) ) ) | 0 | 0 | SYSADMIN | 1 | ON | +-------------------------------+------+---------------+-------------+-------+---------+-------------------------------------------+------+-------+----------+----------------+----------------------+```",
+  "section_type": "guide",
+  "source_system": "snowflake",
+  "heading_depth": 3,
+  "chunk_position": 0.7111,
+  "url": "https://docs.snowflake.com/en/user-guide/tables-clustering-keys",
+  "url_depth": 3,
+  "has_code_block": true,
+  "has_table": false,
+  "doc_length_tokens": 73,
+  "last_updated": null,
+  "parent_doc_id": "tables-clustering-keys_2db85972795c"
+}

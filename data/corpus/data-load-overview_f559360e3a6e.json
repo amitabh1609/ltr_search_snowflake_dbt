@@ -1,0 +1,16 @@
+{
+  "doc_id": "data-load-overview_f559360e3a6e",
+  "title": "Log errors when inserting rows directly \u00b6",
+  "content": "were logged: Copy code Expand code block SELECT * FROM ERROR_TABLE ( test_dml_error_logging ) ; Show less See more Scroll to top Expand code block +-------------------------------+--------------------------------------+------------+----------------------------------------------------------------------+--------------------+ | TIMESTAMP | QUERY_ID | ERROR_CODE | ERROR_METADATA | ERROR_DATA | |-------------------------------+--------------------------------------+------------+----------------------------------------------------------------------+--------------------| | 2026 - 03 - 12 12 : 18 : 39.470 - 0700 | 01c2fc06 - 000e - 6668 - 0000 - 76b90170a28e | 100038 | { | { | | | | | \"error_code\" : 100038 , | \"N\" : [ | | | | | \"error_message\" : \"Numeric value 'invalid_cast' is not recognized\" , | \"invalid_cast\" | | | | | \"error_source\" : \"N\" , | ] , | | | | | \"sql_state\" : \"22018\" | \"T\" : \"1\" | | | | | } | } | | 2026 - 03 - 12 12 : 18 : 39.470 - 0700 | 01c2fc06 - 000e - 6668 - 0000 - 76b90170a28e | 100072 | { | { | | | | | \"error_code\" : 100072 , | \"N\" : [ | | | | | \"error_message\" : \"NULL result in a non-nullable column\" , | null | | | | | \"error_source\" : \"N\" , | ] , | | | | | \"sql_state\" : \"22000\" | \"T\" : [ | | | | | } | \"toolong\" | | | | | | ] | | | | | | } | +-------------------------------+--------------------------------------+------------+----------------------------------------------------------------------+--------------------+ Show less See more Scroll to top Query the error table for the test_dml_error_logging base table to view the errors that",
+  "section_type": "guide",
+  "source_system": "snowflake",
+  "heading_depth": 4,
+  "chunk_position": 0.5833,
+  "url": "https://docs.snowflake.com/en/user-guide/data-load-overview",
+  "url_depth": 3,
+  "has_code_block": false,
+  "has_table": false,
+  "doc_length_tokens": 256,
+  "last_updated": null,
+  "parent_doc_id": "data-load-overview_a76b77c2f1e9"
+}

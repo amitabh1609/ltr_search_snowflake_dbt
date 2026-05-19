@@ -1,0 +1,16 @@
+{
+  "doc_id": "model-configs_ce3b14a1b2cf",
+  "title": "Apply configurations to one model only \u200b",
+  "content": "Some types of configurations are specific to a particular model. In these cases, placing configurations in the dbt_project.yml file can be unwieldy. Instead, you can specify these configurations at the top of a model .sql file, or in its individual YAML properties. ```dbt_project.yml``` ```.sql``` ```{{ config ( materialized = \"table\" , tags = [ \"core\" , \"events\" ] ) }} select * from {{ ref ( 'raw_events' ) }}``` ```{{ config ( materialized = \"table\" , tags = [ \"core\" , \"events\" ] ) }} select * from {{ ref ( 'raw_events' ) }}``` ```models : - name : base_events description : \"Standardized event data from raw sources\" columns : - name : user_id description : \"Unique identifier for a user\" data_tests : - not_null - unique - name : event_type description : \"Type of event recorded (click, purchase, etc.)\"``` ```models : - name : base_events description : \"Standardized event data from raw sources\" columns : - name : user_id description : \"Unique identifier for a user\" data_tests : - not_null - unique - name : event_type description : \"Type of event recorded (click, purchase, etc.)\"```",
+  "section_type": "reference",
+  "source_system": "dbt",
+  "heading_depth": 3,
+  "chunk_position": 0.7778,
+  "url": "https://docs.getdbt.com/reference/model-configs",
+  "url_depth": 2,
+  "has_code_block": true,
+  "has_table": false,
+  "doc_length_tokens": 186,
+  "last_updated": null,
+  "parent_doc_id": "model-configs_b65d36012b1d"
+}

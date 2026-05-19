@@ -1,0 +1,16 @@
+{
+  "doc_id": "snapshot-configs_8fa9c9517a07",
+  "title": "Configuring snapshots \u200b",
+  "content": "Snapshots can be configured in multiple ways: Snapshot configurations are applied hierarchically in the order above with higher taking precedence. You can also apply data tests to snapshots using the tests property . ```tests```",
+  "section_type": "reference",
+  "source_system": "dbt",
+  "heading_depth": 2,
+  "chunk_position": 0.5,
+  "url": "https://docs.getdbt.com/reference/snapshot-configs",
+  "url_depth": 2,
+  "has_code_block": true,
+  "has_table": false,
+  "doc_length_tokens": 34,
+  "last_updated": null,
+  "parent_doc_id": "snapshot-configs_c6946ebce9c5"
+}

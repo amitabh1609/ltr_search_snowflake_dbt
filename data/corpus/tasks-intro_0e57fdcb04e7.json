@@ -1,0 +1,16 @@
+{
+  "doc_id": "tasks-intro_0e57fdcb04e7",
+  "title": "Serverless tasks \u00b6",
+  "content": "With this model, you set when you want the task to run, and Snowflake predicts and assigns compute resources needed to complete the task in that time.\nThe prediction is based on a dynamic analysis of the most recent runs of the same task.",
+  "section_type": "guide",
+  "source_system": "snowflake",
+  "heading_depth": 3,
+  "chunk_position": 0.0833,
+  "url": "https://docs.snowflake.com/en/user-guide/tasks-intro",
+  "url_depth": 3,
+  "has_code_block": false,
+  "has_table": false,
+  "doc_length_tokens": 44,
+  "last_updated": null,
+  "parent_doc_id": "tasks-intro_22cdaf82db39"
+}

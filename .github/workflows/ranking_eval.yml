@@ -1,0 +1,134 @@
+name: Ranking Evaluation Gate
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  eval:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set up Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: "pip"
+
+      - name: Install dependencies
+        run: |
+          pip install --upgrade pip
+          pip install rank-bm25 lightgbm numpy pandas scipy scikit-learn pytest
+
+      - name: Run unit tests (metrics + feature builder)
+        run: |
+          python -m pytest tests/test_metrics.py tests/test_feature_builder.py -v
+
+      - name: Run ranking evaluation with t-test gate
+        id: eval
+        run: |
+          python -c "
+          import sys, json, os
+          from pathlib import Path
+          sys.path.insert(0, '.')
+
+          # Load baseline scores
+          baseline_path = Path('data/baseline_eval.json')
+          if not baseline_path.exists():
+              print('No baseline found — skipping regression check.')
+              sys.exit(0)
+
+          with open(baseline_path) as f:
+              baseline = json.load(f)
+
+          baseline_ndcg = baseline.get('ndcg_at_10', 0)
+          baseline_mrr = baseline.get('mrr_at_10', 0)
+          baseline_recall = baseline.get('recall_at_50', 0)
+          baseline_scores = baseline.get('ndcg_scores', [])
+
+          # For CI: run a lightweight re-evaluation using only BM25 + saved labels
+          from retrieval.bm25 import BM25Index
+          from evaluation.metrics import ndcg_at_k, mrr_at_k, recall_at_k, bootstrap_ci
+          import csv
+
+          queries = {}
+          with open('data/queries.csv') as f:
+              for row in csv.DictReader(f):
+                  queries[row['query_id']] = row
+
+          labels = {}
+          with open('data/relevance_labels.csv') as f:
+              for row in csv.DictReader(f):
+                  qid = row['query_id']
+                  if qid not in labels: labels[qid] = {}
+                  labels[qid][row['doc_id']] = int(row['label'])
+
+          bm25 = BM25Index()
+          bm25.build(Path('data/corpus'))
+
+          per_query_ndcg, per_query_mrr, per_query_recall = [], [], []
+          for qid, qinfo in queries.items():
+              if qid not in labels: continue
+              doc_labels = labels[qid]
+              relevant_ids = [did for did, lab in doc_labels.items() if lab >= 2]
+              results = bm25.search(qinfo['query_text'], top_k=50)
+              retrieved = [r['doc_id'] for r in results]
+              rel_scores = [doc_labels.get(did, 0) for did in retrieved]
+              per_query_ndcg.append(ndcg_at_k(rel_scores, k=10))
+              per_query_mrr.append(mrr_at_k(rel_scores, k=10))
+              per_query_recall.append(recall_at_k(retrieved, relevant_ids, k=50))
+
+          from scipy import stats
+          import numpy as np
+
+          current_ndcg = sum(per_query_ndcg) / max(len(per_query_ndcg), 1)
+          current_mrr = sum(per_query_mrr) / max(len(per_query_mrr), 1)
+          current_recall = sum(per_query_recall) / max(len(per_query_recall), 1)
+
+          # T-test gate: only fail if statistically significant AND large drop
+          failures = []
+          if baseline_scores and len(per_query_ndcg) == len(baseline_scores):
+              t_stat, p_value = stats.ttest_rel(baseline_scores, per_query_ndcg)
+              mean_drop = np.mean(baseline_scores) - np.mean(per_query_ndcg)
+              ndcg_status = '✅' if mean_drop <= 0.03 or p_value >= 0.05 else '❌'
+              if mean_drop > 0.03 and p_value < 0.05:
+                  failures.append(f'NDCG@10 dropped {mean_drop:.4f} (p={p_value:.4f})')
+          else:
+              mean_drop = baseline_ndcg - current_ndcg
+              p_value = 1.0
+              ndcg_status = '✅' if mean_drop <= 0.03 else '⚠️'
+
+          mrr_delta = current_mrr - baseline_mrr
+          recall_delta = current_recall - baseline_recall
+          mrr_status = '✅' if mrr_delta >= -0.05 else '❌'
+          recall_status = '✅' if current_recall >= 0.80 else '❌'
+
+          if mrr_delta < -0.05:
+              failures.append(f'MRR@10 dropped {abs(mrr_delta):.4f}')
+          if current_recall < 0.80:
+              failures.append(f'Recall@50 below 0.80: {current_recall:.4f}')
+
+          # Output eval comment
+          ndcg_delta = current_ndcg - baseline_ndcg
+          print('Ranking Eval Results')
+          print('-' * 40)
+          print(f'NDCG@10:   {baseline_ndcg:.4f} -> {current_ndcg:.4f} ({ndcg_delta:+.4f}) {ndcg_status}')
+          print(f'MRR@10:    {baseline_mrr:.4f} -> {current_mrr:.4f} ({mrr_delta:+.4f}) {mrr_status}')
+          print(f'Recall@50: {baseline_recall:.4f} -> {current_recall:.4f} ({recall_delta:+.4f}) {recall_status}')
+          print(f'T-test p-value: {p_value:.4f}')
+          if failures:
+              print('FAILURES:', failures)
+              print('Status: FAILING')
+              sys.exit(1)
+          else:
+              print('Status: PASSING')
+          "
+
+      - name: Post eval summary
+        if: always()
+        run: echo "Eval gate completed"

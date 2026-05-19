@@ -1,0 +1,16 @@
+{
+  "doc_id": "tables-clustering-keys_ab11db116d14",
+  "title": "Calculating the Clustering Information for a Table \u00b6",
+  "content": "Use the system function, SYSTEM$CLUSTERING_INFORMATION , to calculate clustering details, including clustering depth, for a given table. This function can be run on\nany columns on any table, regardless of whether the table has an explicit clustering key: If a table has an explicit clustering key, the function doesn\u2019t require any input arguments other than the name of the table. If a table doesn\u2019t have an explicit clustering key (or a table has a clustering key, but you want to calculate the ratio on other columns in the table), the function takes the desired column(s) as an\nadditional input argument. If a table has an explicit clustering key, the function doesn\u2019t require any input arguments other than the name of the table. If a table doesn\u2019t have an explicit clustering key (or a table has a clustering key, but you want to calculate the ratio on other columns in the table), the function takes the desired column(s) as an\nadditional input argument.",
+  "section_type": "guide",
+  "source_system": "snowflake",
+  "heading_depth": 3,
+  "chunk_position": 0.6,
+  "url": "https://docs.snowflake.com/en/user-guide/tables-clustering-keys",
+  "url_depth": 3,
+  "has_code_block": false,
+  "has_table": false,
+  "doc_length_tokens": 162,
+  "last_updated": null,
+  "parent_doc_id": "tables-clustering-keys_2db85972795c"
+}

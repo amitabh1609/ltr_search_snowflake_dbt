@@ -1,0 +1,16 @@
+{
+  "doc_id": "resource-monitors_d1ea5cdc22b4",
+  "title": "Assignment of resource monitors \u00b6",
+  "content": "A single monitor can be set at the account level to control credit usage for all warehouses in your account. In addition, a one or more warehouses can be assigned to a resource monitor, thereby controlling the credit usage for each assigned\nwarehouse. Note, however, that a warehouse can be assigned to only a single resource monitor below the account level. The following diagram illustrates a scenario in which one resource monitor is set at the account level and individual warehouses are\nassigned to two other resource monitors: Based on this diagram: The credit quota for the entire account is 5000 for the interval (month, week, etc.), as controlled by Resource Monitor 1; if this quota\nis reached within the interval, the actions defined for the resource monitor ( Suspend , Suspend Immediate , etc.) are enforced for\nall five warehouses. Warehouse 3 can consume a maximum of 1000 credits within the interval. Warehouse 4 and 5 can consume a maximum combined total of 2500 credits within the interval. The credit quota for the entire account is 5000 for the interval (month, week, etc.), as controlled by Resource Monitor 1; if this quota\nis reached within the interval, the actions defined for the resource monitor ( Suspend , Suspend Immediate , etc.) are enforced for\nall five warehouses. Warehouse 3 can consume a maximum of 1000 credits within the interval. Warehouse 4 and 5 can consume a maximum combined total of 2500 credits within the interval. Note that the actual credits consumed by Warehouses 3, 4, and 5 may be less than their quotas if the quota for the account is reached first. Important An account-level resource monitor does not override resource monitor assignment for individual warehouses. If either the account\nresource monitor or the warehouse resource monitor reaches its defined threshold and a suspend action has been defined, the warehouse is\nsuspended. An account-level resource monitor does not control credit usage by the Snowflake-provided compute resources for serverless features (for\nexample, Snowpipe, automatic reclustering, and materialized views). An account-level resource monitor does not override resource monitor assignment for individual warehouses. If either the account\nresource monitor or the warehouse resource monitor reaches its defined threshold and a suspend action has been defined, the warehouse is\nsuspended. An account-level resource monitor does not control credit usage by the Snowflake-provided compute resources for serverless features (for",
+  "section_type": "guide",
+  "source_system": "snowflake",
+  "heading_depth": 2,
+  "chunk_position": 0.3182,
+  "url": "https://docs.snowflake.com/en/user-guide/resource-monitors",
+  "url_depth": 3,
+  "has_code_block": false,
+  "has_table": false,
+  "doc_length_tokens": 395,
+  "last_updated": null,
+  "parent_doc_id": "resource-monitors_b5d67d8bad28"
+}

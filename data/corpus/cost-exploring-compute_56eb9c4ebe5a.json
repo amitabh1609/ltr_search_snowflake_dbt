@@ -1,0 +1,16 @@
+{
+  "doc_id": "cost-exploring-compute_56eb9c4ebe5a",
+  "title": "Compute for Cortex Analyst \u00b6",
+  "content": "This query shows the credit consumption for Cortex Analyst. ```SELECT * FROM SNOWFLAKE . ACCOUNT_USAGE . CORTEX_ANALYST_USAGE_HISTORY ;```",
+  "section_type": "guide",
+  "source_system": "snowflake",
+  "heading_depth": 4,
+  "chunk_position": 0.7333,
+  "url": "https://docs.snowflake.com/en/user-guide/cost-exploring-compute",
+  "url_depth": 3,
+  "has_code_block": true,
+  "has_table": false,
+  "doc_length_tokens": 18,
+  "last_updated": null,
+  "parent_doc_id": "cost-exploring-compute_3adfcdc7b0e3"
+}

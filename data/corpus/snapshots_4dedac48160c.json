@@ -1,0 +1,16 @@
+{
+  "doc_id": "snapshots_4dedac48160c",
+  "title": "Configuration best practices \u200b",
+  "content": ". However, if you set the dbt_valid_to_current configuration (available in dbt Core v1.9+), dbt_valid_to will be set to your specified value (such as 9999-12-31 ) for current records. This allows for straightforward date range filtering. ```dbt_valid_to``` ```NULL``` ```dbt_valid_to_current``` ```dbt_valid_to``` ```9999-12-31``` This allows for straightforward date range filtering. The unique key is used by dbt to match rows up, so it's extremely important to make sure this key is actually unique! If you're snapshotting a source, I'd recommend adding a uniqueness test to your source ( example ).",
+  "section_type": "guide",
+  "source_system": "dbt",
+  "heading_depth": 3,
+  "chunk_position": 0.2917,
+  "url": "https://docs.getdbt.com/docs/build/snapshots",
+  "url_depth": 3,
+  "has_code_block": true,
+  "has_table": false,
+  "doc_length_tokens": 87,
+  "last_updated": null,
+  "parent_doc_id": "snapshots_c58919026113"
+}

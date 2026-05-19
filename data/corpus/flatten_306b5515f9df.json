@@ -1,0 +1,16 @@
+{
+  "doc_id": "flatten_306b5515f9df",
+  "title": "FLATTEN \u00b6",
+  "content": "Flattens (explodes) compound values into multiple rows. FLATTEN is a table function that takes a VARIANT, OBJECT, or ARRAY column and produces a lateral view \u2014 an inline view that contains\ncorrelations to other tables that precede it in the FROM clause. FLATTEN can be used to convert semi-structured data to a relational representation.",
+  "section_type": "reference",
+  "source_system": "snowflake",
+  "heading_depth": 1,
+  "chunk_position": 0.125,
+  "url": "https://docs.snowflake.com/en/sql-reference/functions/flatten",
+  "url_depth": 4,
+  "has_code_block": false,
+  "has_table": false,
+  "doc_length_tokens": 54,
+  "last_updated": null,
+  "parent_doc_id": "flatten_ca50a7997a17"
+}

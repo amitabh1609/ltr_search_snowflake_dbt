@@ -1,0 +1,16 @@
+{
+  "doc_id": "deploy-jobs_b4d299d10bda",
+  "title": "Introduction",
+  "content": "Deploy dbt Jobs Deploy jobs Deploy dbt Jobs Deploy jobs Deploy dbt Jobs Deploy jobs Jobs Deploy jobs Deploy jobs",
+  "section_type": "guide",
+  "source_system": "dbt",
+  "heading_depth": 1,
+  "chunk_position": 0.0,
+  "url": "https://docs.getdbt.com/docs/deploy/deploy-jobs",
+  "url_depth": 3,
+  "has_code_block": false,
+  "has_table": false,
+  "doc_length_tokens": 20,
+  "last_updated": null,
+  "parent_doc_id": "deploy-jobs_b4d299d10bda"
+}

@@ -1,0 +1,16 @@
+{
+  "doc_id": "tables-storage-considerations_65d3d6f41664",
+  "title": "Owned storage versus referenced storage \u00b6",
+  "content": "When a table is cloned, it is assigned a new ID and the CLONE_GROUP_ID for the original table. At the instant the clone is created, all micro-partitions in both tables are fully shared. The storage\nassociated with these micro-partitions is owned by the oldest table in the clone group and the clone references these micro-partitions. After a clone is created, both tables within the clone group have separate life-cycles, such that any DML operations on either table create new micro-partitions that are owned by their respective\ntables. Storage associated with these micro-partitions can be queried using the RETAINED_FOR_CLONE_BYTES column in the TABLE_STORAGE_METRICS view. Because every table within a clone group has an independent life-cycle, ownership of the storage within these tables sometimes needs to be transferred to a different table within the clone group.\nFor example, consider a clone group that consists of: Original table: Cloned to: Cloned to: T1 \u00bb T2 \u00bb T3 If T2 and T3 share some micro-partitions and T2 is dropped, then ownership of that storage must be transferred before T2 enters Fail-safe. In Snowflake, this transfer occurs at the time the\nmicro-partitions exit the Time Travel state and would otherwise enter Fail-safe. In the case above, the micro-partitions that were previously owned by T2 are transferred to T3 when the Time Travel\nretention period expires.",
+  "section_type": "guide",
+  "source_system": "snowflake",
+  "heading_depth": 3,
+  "chunk_position": 0.5833,
+  "url": "https://docs.snowflake.com/en/user-guide/tables-storage-considerations",
+  "url_depth": 3,
+  "has_code_block": false,
+  "has_table": false,
+  "doc_length_tokens": 220,
+  "last_updated": null,
+  "parent_doc_id": "tables-storage-considerations_b33bd928a4c4"
+}

@@ -1,0 +1,16 @@
+{
+  "doc_id": "seeds_47aaf546e193",
+  "title": "Overview \u200b",
+  "content": "Seeds are CSV files in your dbt project (typically in your seeds directory), that dbt can load into your data warehouse using the dbt seed command. ```seeds``` ```dbt seed``` Seeds can be referenced in downstream models the same way as referencing models \u2014 by using the ref function . ```ref``` Because these CSV files are located in your dbt repository, they are version controlled and code reviewable. Seeds are best suited to static data which changes infrequently. Good use-cases for seeds: A list of mappings of country codes to country names A list of test emails to exclude from analysis A list of employee account IDs A list of mappings of country codes to country names A list of test emails to exclude from analysis A list of employee account IDs Poor use-cases of dbt seeds: Loading raw data that has been exported to CSVs Any kind of production data containing sensitive information. For example\npersonal identifiable information (PII) and passwords. Loading raw data that has been exported to CSVs Any kind of production data containing sensitive information. For example\npersonal identifiable information (PII) and passwords.",
+  "section_type": "guide",
+  "source_system": "dbt",
+  "heading_depth": 2,
+  "chunk_position": 0.2222,
+  "url": "https://docs.getdbt.com/docs/build/seeds",
+  "url_depth": 3,
+  "has_code_block": true,
+  "has_table": false,
+  "doc_length_tokens": 186,
+  "last_updated": null,
+  "parent_doc_id": "seeds_40653c6bab9c"
+}

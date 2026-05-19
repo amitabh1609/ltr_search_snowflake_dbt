@@ -1,0 +1,16 @@
+{
+  "doc_id": "data-load-overview_8294e1622666",
+  "title": "Configure DML error logging for a table \u00b6",
+  "content": "You can turn on or turn off DML error logging for a standard Snowflake table or a Snowflake-managed Iceberg\ntable when you create or alter the table. To turn on or turn off error logging for a table, use the following SQL commands to set the ERROR_LOGGING\nproperty for the table: CREATE TABLE ALTER TABLE CREATE ICEBERG TABLE (Snowflake-managed only) ALTER ICEBERG TABLE (Snowflake-managed only) CREATE TABLE ALTER TABLE CREATE ICEBERG TABLE (Snowflake-managed only) ALTER ICEBERG TABLE (Snowflake-managed only) The following examples configure DML error logging for tables and show how errors are logged in\nerror tables: Log errors when inserting rows directly Log errors when inserting rows from one table into another table Log errors when inserting rows directly Log errors when inserting rows from one table into another table The following examples configure DML error logging for tables and show how errors are logged in error tables: Log errors when inserting rows directly Log errors when inserting rows from one table into another table Log errors when inserting rows directly Log errors when inserting rows from one table into another table",
+  "section_type": "guide",
+  "source_system": "snowflake",
+  "heading_depth": 3,
+  "chunk_position": 0.5333,
+  "url": "https://docs.snowflake.com/en/user-guide/data-load-overview",
+  "url_depth": 3,
+  "has_code_block": false,
+  "has_table": false,
+  "doc_length_tokens": 183,
+  "last_updated": null,
+  "parent_doc_id": "data-load-overview_a76b77c2f1e9"
+}

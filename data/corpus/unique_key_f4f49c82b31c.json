@@ -1,0 +1,16 @@
+{
+  "doc_id": "unique_key_f4f49c82b31c",
+  "title": "Default \u200b",
+  "content": "This parameter is optional. If you don't provide a unique_key , your adapter will default to using incremental_strategy: append . ```unique_key``` ```incremental_strategy: append``` If you leave out the unique_key parameter and use strategies like merge , insert_overwrite , delete+insert , or microbatch , the adapter will fall back to using incremental_strategy: append . ```unique_key``` ```merge``` ```insert_overwrite``` ```delete+insert``` ```microbatch``` ```incremental_strategy: append``` This is different for BigQuery: For incremental_strategy = merge , you must provide a unique_key ; leaving it out leads to ambiguous or failing behavior. For insert_overwrite or microbatch , unique_key is not required because they work by partition replacement rather than row-level upserts. For incremental_strategy = merge , you must provide a unique_key ; leaving it out leads to ambiguous or failing behavior. ```incremental_strategy = merge``` ```unique_key``` For insert_overwrite or microbatch , unique_key is not required because they work by partition replacement rather than row-level upserts. ```insert_overwrite``` ```microbatch``` ```unique_key```",
+  "section_type": "reference",
+  "source_system": "dbt",
+  "heading_depth": 2,
+  "chunk_position": 0.5,
+  "url": "https://docs.getdbt.com/reference/resource-configs/unique_key",
+  "url_depth": 3,
+  "has_code_block": true,
+  "has_table": false,
+  "doc_length_tokens": 150,
+  "last_updated": null,
+  "parent_doc_id": "unique_key_5672313707e1"
+}

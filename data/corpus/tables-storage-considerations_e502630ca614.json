@@ -1,0 +1,16 @@
+{
+  "doc_id": "tables-storage-considerations_e502630ca614",
+  "title": "Table IDs \u00b6",
+  "content": "Every Snowflake table has an ID that uniquely identifies the table. In addition, every table is also associated with a CLONE_GROUP_ID. If a table has no clones, then the ID and CLONE_GROUP_ID are\nidentical. These IDs are displayed in the TABLE_STORAGE_METRICS view.",
+  "section_type": "guide",
+  "source_system": "snowflake",
+  "heading_depth": 3,
+  "chunk_position": 0.5,
+  "url": "https://docs.snowflake.com/en/user-guide/tables-storage-considerations",
+  "url_depth": 3,
+  "has_code_block": false,
+  "has_table": false,
+  "doc_length_tokens": 42,
+  "last_updated": null,
+  "parent_doc_id": "tables-storage-considerations_b33bd928a4c4"
+}

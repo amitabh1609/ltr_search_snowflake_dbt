@@ -1,0 +1,16 @@
+{
+  "doc_id": "data-load-overview_082311373404",
+  "title": "Error logging and error tables \u00b6",
+  "content": "When error logging is turned on for a table, Snowflake automatically creates an error table that is associated\nwith the base table. DML operations that encounter supported errors log the errors in the error table instead\nof failing. When DML error logging is turned on for a table, the following types of DML statements are logged: Single-table INSERT UPDATE MERGE Single-table INSERT UPDATE MERGE Error tables have a fixed definition and can only be accessed by the owner of the base table or a user with a role\nthat has been granted the SELECT ERROR TABLE privilege on the base table. The only supported direct operations on\nan error table are SELECT and TRUNCATE statements. You can\u2019t run other types of statements directly on error tables.\nError tables can\u2019t be used indirectly in materialized views or dynamic tables. You can copy the data out of the error table to other tables. You can remove the data in an error table\nby running the TRUNCATE command. The following sections provide more information about error logging and error tables: Error table definition Interact with error tables Access control requirements for error tables Error table definition Interact with error tables Access control requirements for error tables",
+  "section_type": "guide",
+  "source_system": "snowflake",
+  "heading_depth": 3,
+  "chunk_position": 0.6333,
+  "url": "https://docs.snowflake.com/en/user-guide/data-load-overview",
+  "url_depth": 3,
+  "has_code_block": false,
+  "has_table": false,
+  "doc_length_tokens": 203,
+  "last_updated": null,
+  "parent_doc_id": "data-load-overview_a76b77c2f1e9"
+}

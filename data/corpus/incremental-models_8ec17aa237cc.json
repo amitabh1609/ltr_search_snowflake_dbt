@@ -1,0 +1,16 @@
+{
+  "doc_id": "incremental-models_8ec17aa237cc",
+  "title": "unique_key example \u200b",
+  "content": "```unique_key``` Consider a model that calculates the number of daily active users (DAUs), based on an event stream. As source data arrives, you will want to recalculate the number of DAUs for both the day that dbt last ran, and any days since then. The model would look as follows: ```{{ config ( materialized = 'incremental' , unique_key = 'date_day' ) }} select date_trunc ( 'day' , event_at ) as date_day , count ( distinct user_id ) as daily_active_users from {{ ref ( 'app_data_events' ) }} { % if is_incremental ( ) % } -- this filter will only be applied on an incremental run -- (uses >= to include records arriving later on the same day as the last run of this model) where date_day >= ( select coalesce ( max ( date_day ) , '1900-01-01' ) from {{ this }} ) { % endif % } group by 1``` ```{{ config ( materialized = 'incremental' , unique_key = 'date_day' ) }} select date_trunc ( 'day' , event_at ) as date_day , count ( distinct user_id ) as daily_active_users from {{ ref ( 'app_data_events' ) }} { % if is_incremental ( ) % } -- this filter will only be applied on an incremental run -- (uses >= to include records arriving later on the same day as the last run of this model) where date_day >= ( select coalesce ( max ( date_day ) , '1900-01-01' ) from {{ this }} ) { % endif % } group by 1``` Building this model incrementally without the unique_key parameter would result in multiple rows in the target table for a single day \u2013 one row for each time dbt runs on that day. Instead, the inclusion of the unique_key parameter ensures the existing row is updated instead. ```unique_key``` ```unique_key```",
+  "section_type": "guide",
+  "source_system": "dbt",
+  "heading_depth": 4,
+  "chunk_position": 0.5833,
+  "url": "https://docs.getdbt.com/docs/build/incremental-models",
+  "url_depth": 3,
+  "has_code_block": true,
+  "has_table": false,
+  "doc_length_tokens": 300,
+  "last_updated": null,
+  "parent_doc_id": "incremental-models_331abe84434e"
+}

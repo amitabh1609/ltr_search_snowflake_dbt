@@ -1,0 +1,16 @@
+{
+  "doc_id": "data-load-overview_4b8490d0a536",
+  "title": "Error table definition \u00b6",
+  "content": "directly; that is, they aren\u2019t shown in arrays. If the data can\u2019t be represented in an OBJECT value, the value is NULL. ```timestamp``` ```query_id``` ```error_code``` The error code. When multiple columns in one row contain errors, this column only captures the\nfirst error that is encountered. ```error_metadata``` The error metadata. The OBJECT values have the following structure: ```{ \"error_code\" : < value > , \"error_message\" : \"<value>\" , \"error_source\" : \"<value>\" , \"sql_state\" : \"<value>\" }``` The OBJECT values contain the following key-value pairs: error_code : The error code. error_message : The error message. error_source : The origin of the error, such as a column name. sql_state : A five-character code that is modeled on the ANSI SQL standard SQLSTATE . Snowflake uses additional values beyond\nthose in the ANSI SQL standard. error_code : The error code. ```error_code``` error_message : The error message. ```error_message``` error_source : The origin of the error, such as a column name. ```error_source``` sql_state : A five-character code that is modeled on the ANSI SQL standard SQLSTATE . Snowflake uses additional values beyond\nthose in the ANSI SQL standard. ```sql_state``` When multiple columns in one row contain errors, this column only captures the first error\nthat is encountered. ```error_data``` The data that caused the error. The OBJECT values have the following structure: ```{ \"<column_name>\" : [ < invalid_column_values > ] \"<column_name>\" : < valid_column_values > . . . }``` The OBJECT values contain the key-value pairs that represent each column in the base table.\nThe key is the column name. For invalid column values that caused the DML operation to fail,\nthe value in the key-value pair is an array that contains the values. Valid values are shown\ndirectly; that is, they aren\u2019t shown in arrays. If the data can\u2019t be represented in an OBJECT value, the value is NULL.",
+  "section_type": "guide",
+  "source_system": "snowflake",
+  "heading_depth": 4,
+  "chunk_position": 0.6833,
+  "url": "https://docs.snowflake.com/en/user-guide/data-load-overview",
+  "url_depth": 3,
+  "has_code_block": true,
+  "has_table": false,
+  "doc_length_tokens": 304,
+  "last_updated": null,
+  "parent_doc_id": "data-load-overview_a76b77c2f1e9"
+}

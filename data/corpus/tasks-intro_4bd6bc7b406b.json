@@ -1,0 +1,16 @@
+{
+  "doc_id": "tasks-intro_4bd6bc7b406b",
+  "title": "Cost and performance: Warehouse sizes \u00b6",
+  "content": "To make sure serverless tasks run efficiently, you can set the minimum and maximum warehouse sizes by setting the following parameters: SERVERLESS_TASK_MIN_STATEMENT_SIZE: the minimum warehouse size for predictable performance (default: XSMALL). SERVERLESS_TASK_MAX_STATEMENT_SIZE: the maximum warehouse size to prevent unexpected costs (default: XXLARGE). SERVERLESS_TASK_MIN_STATEMENT_SIZE: the minimum warehouse size for predictable performance (default: XSMALL). SERVERLESS_TASK_MAX_STATEMENT_SIZE: the maximum warehouse size to prevent unexpected costs (default: XXLARGE). After a task completes, Snowflake reviews the performance and adjusts compute resources for future runs within these limits. The following example shows a task that runs every 30 seconds, with a minimum warehouse size of SMALL and a maximum warehouse size of LARGE. ```CREATE TASK SCHEDULED_T2 SCHEDULE = '30 SECONDS' SERVERLESS_TASK_MIN_STATEMENT_SIZE = 'SMALL' SERVERLESS_TASK_MAX_STATEMENT_SIZE = 'LARGE' AS SELECT 1 ;``` ```from datetime import timedelta from snowflake.core.task import Cron, Task\n\ntasks = root.databases[ \"TEST_DB\" ].schemas[ \"TEST_SCHEMA\" ].tasks\n\ntask = tasks.create(\n    Task(\n        name= \"SCHEDULED_T2\" ,\n        definition= \"SELECT 1\" ,\n        schedule=timedelta(seconds= 30 ),\n        serverless_task_min_statement_size= \"SMALL\" ,\n        serverless_task_max_statement_size= \"LARGE\" ,\n        ),\n    )```",
+  "section_type": "api",
+  "source_system": "snowflake",
+  "heading_depth": 4,
+  "chunk_position": 0.1458,
+  "url": "https://docs.snowflake.com/en/user-guide/tasks-intro",
+  "url_depth": 3,
+  "has_code_block": true,
+  "has_table": false,
+  "doc_length_tokens": 161,
+  "last_updated": null,
+  "parent_doc_id": "tasks-intro_22cdaf82db39"
+}

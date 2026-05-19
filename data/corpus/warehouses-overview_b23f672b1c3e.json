@@ -1,0 +1,16 @@
+{
+  "doc_id": "warehouses-overview_b23f672b1c3e",
+  "title": "Precedence for warehouse defaults \u00b6",
+  "content": "When a user connects to Snowflake and start a session, Snowflake determines the default warehouse for the session in the following order: Default warehouse for the user, \u00bb overridden by\u2026 Default warehouse in the configuration file for the client utility (SnowSQL, JDBC driver, etc.) used to connect to Snowflake (if the\nclient supports configuration files), \u00bb overridden by\u2026 Default warehouse specified on the client command line or through the driver/connector parameters passed to Snowflake. Default warehouse for the user, \u00bb overridden by\u2026 Default warehouse for the user, \u00bb overridden by\u2026 Default warehouse in the configuration file for the client utility (SnowSQL, JDBC driver, etc.) used to connect to Snowflake (if the\nclient supports configuration files), \u00bb overridden by\u2026 Default warehouse in the configuration file for the client utility (SnowSQL, JDBC driver, etc.) used to connect to Snowflake (if the\nclient supports configuration files), \u00bb overridden by\u2026 Default warehouse specified on the client command line or through the driver/connector parameters passed to Snowflake. Default warehouse specified on the client command line or through the driver/connector parameters passed to Snowflake. Note In addition, the default warehouse for a session can be changed at any time by executing the USE WAREHOUSE command within the session. Was this page helpful? On this page Warehouse size Auto-suspension and auto-resumption Query processing and concurrency Warehouse usage in sessions Warehouse size Auto-suspension and auto-resumption Query processing and concurrency Warehouse usage in sessions Related content Understanding compute cost Working with resource monitors Understanding compute cost Working with resource monitors",
+  "section_type": "guide",
+  "source_system": "snowflake",
+  "heading_depth": 3,
+  "chunk_position": 0.9375,
+  "url": "https://docs.snowflake.com/en/user-guide/warehouses-overview",
+  "url_depth": 3,
+  "has_code_block": false,
+  "has_table": false,
+  "doc_length_tokens": 251,
+  "last_updated": null,
+  "parent_doc_id": "warehouses-overview_bd9b5536b57f"
+}

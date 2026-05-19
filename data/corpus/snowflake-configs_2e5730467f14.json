@@ -1,0 +1,16 @@
+{
+  "doc_id": "snowflake-configs_2e5730467f14",
+  "title": "Query tags \u200b",
+  "content": "a query_tag model config or by overriding the default set_query_tag macro: ```query_tag``` ```set_query_tag``` ```models : <resource-path> : +query_tag : dbt_special``` ```models : <resource-path> : +query_tag : dbt_special``` ```{{ config ( query_tag = 'dbt_special' ) }} select . . .``` ```{{ config ( query_tag = 'dbt_special' ) }} select . . .``` In this example, you can set up a query tag to be applied to every query with the model's name. { % macro set_query_tag ( ) - % } { % set new_query_tag = model . name % } { % if new_query_tag % } { % set original_query_tag = get_current_query_tag ( ) % } {{ log ( \"Setting query_tag to '\" ~ new_query_tag ~ \"'. Will reset to '\" ~ original_query_tag ~ \"' after materialization.\" ) }} { % do run_query ( \"alter session set query_tag = '{}'\" . format ( new_query_tag ) ) % } {{ return ( original_query_tag ) }} { % endif % } {{ return ( none ) }} { % endmacro % } Note: query tags are set at the session level. At the start of each model materialization , if the model has a custom query_tag configured, dbt will run alter session set query_tag to set the new value. At the end of the materialization, dbt will run another alter statement to reset the tag to its default value. As such, build failures midway through a materialization may result in subsequent queries running with an incorrect tag. ```{ % macro set_query_tag ( ) - % } { % set new_query_tag = model . name % } { % if new_query_tag % } { % set original_query_tag = get_current_query_tag ( ) % } {{ log ( \"Setting query_tag to '\" ~ new_query_tag ~ \"'. Will reset to '\" ~ original_query_tag ~ \"' after materialization.\" ) }} { % do run_query ( \"alter session set query_tag = '{}'\" . format ( new_query_tag ) ) % } {{ return ( original_query_tag ) }} { % endif % } {{ return ( none ) }} { % endmacro % }``` ```{ % macro set_query_tag ( ) - % } { % set new_query_tag = model . name % } { % if new_query_tag % } { % set original_query_tag = get_current_query_tag ( ) % } {{ log ( \"Setting query_tag to '\" ~ new_query_tag ~ \"'. Will reset to '\" ~ original_query_tag ~ \"' after materialization.\" ) }} { % do run_query ( \"alter session set query_tag = '{}'\" . format ( new_query_tag ) ) % } {{ return ( original_query_tag ) }} { % endif % } {{ return ( none ) }} { % endmacro % }``` Note: query tags are set at the session level. At the start of each model materialization , if the model has a custom query_tag configured, dbt will run alter session set query_tag to set the new value",
+  "section_type": "reference",
+  "source_system": "dbt",
+  "heading_depth": 2,
+  "chunk_position": 0.5591,
+  "url": "https://docs.getdbt.com/reference/resource-configs/snowflake-configs",
+  "url_depth": 3,
+  "has_code_block": true,
+  "has_table": false,
+  "doc_length_tokens": 480,
+  "last_updated": null,
+  "parent_doc_id": "snowflake-configs_630692246a83"
+}

@@ -1,0 +1,16 @@
+{
+  "doc_id": "tables-clustering-micropartiti_945d9737c390",
+  "title": "Dropping a Column in a Table \u00b6",
+  "content": "When a column in a table is dropped, the micro-partitions that contain the data for the dropped column are not re-written when the drop\nstatement is executed. The data in the dropped column remains in storage. For more information, see the usage notes for ALTER TABLE.",
+  "section_type": "guide",
+  "source_system": "snowflake",
+  "heading_depth": 3,
+  "chunk_position": 0.4167,
+  "url": "https://docs.snowflake.com/en/user-guide/tables-clustering-micropartitions",
+  "url_depth": 3,
+  "has_code_block": false,
+  "has_table": false,
+  "doc_length_tokens": 46,
+  "last_updated": null,
+  "parent_doc_id": "tables-clustering-micropartiti_696a94c923b9"
+}

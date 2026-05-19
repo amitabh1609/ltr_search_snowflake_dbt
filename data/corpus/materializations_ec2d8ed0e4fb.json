@@ -1,0 +1,16 @@
+{
+  "doc_id": "materializations_ec2d8ed0e4fb",
+  "title": "Ephemeral \u200b",
+  "content": ". You cannot select directly from this model. Operations (for example, macros called using dbt run-operation cannot ref() ephemeral nodes) ```dbt run-operation``` ```ref()``` Overuse of ephemeral materialization can also make queries harder to debug. Ephemeral materialization doesn't support model contracts . Advice: Use the ephemeral materialization for: Very light-weight transformations that are early on in your DAG Are only used in one or two downstream models, and Don't need to be queried directly Very light-weight transformations that are early on in your DAG Are only used in one or two downstream models, and Don't need to be queried directly Very light-weight transformations that are early on in your DAG Are only used in one or two downstream models, and Don't need to be queried directly",
+  "section_type": "guide",
+  "source_system": "dbt",
+  "heading_depth": 3,
+  "chunk_position": 0.5417,
+  "url": "https://docs.getdbt.com/docs/build/materializations",
+  "url_depth": 3,
+  "has_code_block": true,
+  "has_table": false,
+  "doc_length_tokens": 125,
+  "last_updated": null,
+  "parent_doc_id": "materializations_303aab121b77"
+}

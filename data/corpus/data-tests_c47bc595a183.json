@@ -1,0 +1,16 @@
+{
+  "doc_id": "data-tests_c47bc595a183",
+  "title": "3. Use the dbt_utils.unique_combination_of_columns test \u200b",
+  "content": "```dbt_utils.unique_combination_of_columns``` This is especially useful for large datasets since it is more performant. Check out the docs on packages for more information. ```models : - name : orders data_tests : - dbt_utils.unique_combination_of_columns : arguments : # available in v1.10.5 and higher. Older versions can set the <argument_name> as the top-level property. combination_of_columns : - country_code - order_id``` ```models : - name : orders data_tests : - dbt_utils.unique_combination_of_columns : arguments : # available in v1.10.5 and higher. Older versions can set the <argument_name> as the top-level property. combination_of_columns : - country_code - order_id```",
+  "section_type": "guide",
+  "source_system": "dbt",
+  "heading_depth": 4,
+  "chunk_position": 0.8667,
+  "url": "https://docs.getdbt.com/docs/build/data-tests",
+  "url_depth": 3,
+  "has_code_block": true,
+  "has_table": false,
+  "doc_length_tokens": 92,
+  "last_updated": null,
+  "parent_doc_id": "data-tests_8e5f6a1c2a0c"
+}

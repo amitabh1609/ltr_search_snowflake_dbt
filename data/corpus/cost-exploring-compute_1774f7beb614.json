@@ -1,0 +1,16 @@
+{
+  "doc_id": "cost-exploring-compute_1774f7beb614",
+  "title": "Compute for Snowpipe and Snowpipe Streaming \u00b6",
+  "content": "This query returns an aggregated daily summary of all loads for each table in Snowflake showing average file size, total rows, total\nvolume and the ingest method (copy or Snowpipe). If file sizes are too small or big for optimal ingest, additional\ninvestigation/optimization may be required. By mapping the volume to credit consumption, it is possible to determine which tables are\nconsuming more credits per TB loaded. ```SELECT TO_DATE ( last_load_time ) AS load_date , status , table_catalog_name AS database_name , table_schema_name AS schema_name , table_name , CASE WHEN pipe_name IS NULL THEN 'COPY' ELSE 'SNOWPIPE' END AS ingest_method , SUM ( row_count ) AS row_count , SUM ( row_parsed ) AS rows_parsed , AVG ( file_size ) AS avg_file_size_bytes , SUM ( file_size ) AS total_file_size_bytes , SUM ( file_size ) / POWER ( 1024 , 1 ) AS total_file_size_kb , SUM ( file_size ) / POWER ( 1024 , 2 ) AS total_file_size_mb , SUM ( file_size ) / POWER ( 1024 , 3 ) AS total_file_size_gb , SUM ( file_size ) / POWER ( 1024 , 4 ) AS total_file_size_tb FROM snowflake . account_usage . copy_history GROUP BY 1 , 2 , 3 , 4 , 5 , 6 ORDER BY 3 , 4 , 5 , 1 , 2 ;``` Query: Snowpipe cost history (by day, by object) This query provides a full list of pipes and the volume of credits consumed via the service over the last 30 days, broken out by day.\nAny irregularities in the credit consumption or consistently high consumption are flags for additional investigation. ```SELECT TO_DATE ( start_time ) AS date , pipe_name , SUM ( credits_used ) AS credits_used FROM snowflake . account_usage . pipe_usage_history WHERE start_time > = DATEADD ( month , - 1 , CURRENT_TIMESTAMP ( ) ) GROUP BY 1 , 2 ORDER BY 3 DESC ;``` Query: Snowpipe History & m-day average This query shows the average daily credits consumed by Snowpipe grouped by week over the last year. It can help identify anomalies in",
+  "section_type": "guide",
+  "source_system": "snowflake",
+  "heading_depth": 4,
+  "chunk_position": 0.5,
+  "url": "https://docs.snowflake.com/en/user-guide/cost-exploring-compute",
+  "url_depth": 3,
+  "has_code_block": true,
+  "has_table": false,
+  "doc_length_tokens": 339,
+  "last_updated": null,
+  "parent_doc_id": "cost-exploring-compute_3adfcdc7b0e3"
+}

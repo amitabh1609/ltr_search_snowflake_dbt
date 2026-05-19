@@ -1,0 +1,81 @@
+query_id,query_text,query_type,notes
+q001,dbt incremental model unique key configuration,exact_keyword,Core config term
+q002,dbt snapshot strategy timestamp vs check,exact_keyword,Config comparison
+q003,dbt source freshness configuration,exact_keyword,Source config
+q004,Snowflake warehouse auto-suspend setting,exact_keyword,Warehouse config param
+q005,FLATTEN function syntax Snowflake,exact_keyword,SQL function reference
+q006,PARSE_JSON Snowflake example,exact_keyword,SQL function
+q007,dbt seed column types configuration,exact_keyword,Seed config
+q008,Snowflake clustering key definition,exact_keyword,DDL term
+q009,dbt materialization table view incremental,exact_keyword,Core concept
+q010,Snowflake VARIANT data type,exact_keyword,Data type reference
+q011,dbt on_schema_change behavior,exact_keyword,Config parameter
+q012,Snowflake resource monitor threshold,exact_keyword,Admin config
+q013,dbt exposure definition yaml,exact_keyword,YAML schema term
+q014,Snowflake micro-partition pruning,exact_keyword,Performance concept
+q015,dbt tests not_null unique accepted_values,exact_keyword,Test names
+q016,how to update only changed rows in dbt,semantic,Describes incremental purpose
+q017,how does Snowflake decide which micro-partitions to scan,semantic,Query optimization question
+q018,why would I use a dbt snapshot instead of a table model,semantic,Design choice question
+q019,how to reduce Snowflake compute costs,semantic,Cost optimization
+q020,when should I cluster a Snowflake table,semantic,Performance decision
+q021,how to handle JSON data in Snowflake queries,semantic,Semi-structured data
+q022,how do I test data quality in a dbt project,semantic,Testing strategy
+q023,how to make dbt models run faster,semantic,Performance question
+q024,what happens when a dbt seed file is too large,semantic,Operational concern
+q025,how to share results between dbt models,semantic,Architecture pattern
+q026,how to pass variables into dbt models at runtime,semantic,Runtime config
+q027,why is my Snowflake query not using the cache,semantic,Troubleshooting question
+q028,how to track lineage between dbt models and downstream consumers,semantic,Observability
+q029,how does Snowflake charge for storage,semantic,Billing question
+q030,how to reload a dbt seed without full refresh,semantic,Operational question
+q031,how does dbt incremental strategy behave differently on Snowflake,multi_hop,Requires dbt + Snowflake context
+q032,what Snowflake clustering strategy works best with dbt incremental models,multi_hop,Performance + architecture
+q033,dbt snapshot combined with Snowflake time travel for auditing,multi_hop,Two Snowflake features
+q034,Snowflake warehouse sizing impact on dbt job runtime,multi_hop,Compute + dbt
+q035,how dbt sources connect to Snowflake external stages,multi_hop,Integration question
+q036,dbt incremental model performance on clustered Snowflake tables,multi_hop,Performance cross-system
+q037,using dbt variables to control Snowflake warehouse selection,multi_hop,Config cross-system
+q038,dbt test failures when Snowflake VARIANT column is null,multi_hop,Typing + testing
+q039,Snowflake dynamic tables vs dbt incremental models comparison,multi_hop,Architecture comparison
+q040,dbt seed data loaded into Snowflake VARIANT column,multi_hop,Load + type
+q041,clustering,ambiguous,Could mean dbt cluster, Snowflake cluster key, k-means
+q042,incremental,ambiguous,Could mean dbt incremental, Snowflake incremental load
+q043,snapshot,ambiguous,Could mean dbt snapshot or Snowflake time travel snapshot
+q044,materialization,ambiguous,dbt materialization type vs Snowflake materializations
+q045,cost,ambiguous,Could mean Snowflake compute cost, storage cost, credits
+q046,strategy,ambiguous,dbt strategy config, clustering strategy, business strategy
+q047,refresh,ambiguous,dbt full-refresh, Snowflake dynamic table refresh, cache refresh
+q048,partitioning,ambiguous,Snowflake micro-partitions or dbt partition_by config
+q049,schema,ambiguous,dbt on_schema_change vs Snowflake schema objects
+q050,merge,ambiguous,SQL MERGE, dbt merge strategy, Snowflake MERGE statement
+q051,Snowflake warehouse cost optimization dbt incremental,adversarial,Multiple systems mixed
+q052,dbt unique key Snowflake primary key constraint,adversarial,Similar concepts different systems
+q053,FLATTEN vs dbt incremental append_only strategy,adversarial,Unrelated concepts superficially similar
+q054,dbt source configuration Snowflake clustering depth,adversarial,Real config + invented config
+q055,Snowflake credits consumed by dbt test runs,adversarial,Two real concepts linked incorrectly
+q056,dbt seed materialization VARIANT type Snowflake,adversarial,Mixed real concepts
+q057,dbt snapshot check strategy JSON columns Snowflake,adversarial,Multi-system edge case
+q058,resource monitor threshold dbt on-run-end hook,adversarial,Two admin concepts from different systems
+q059,Snowflake dynamic table target lag dbt schedule,adversarial,Scheduling concepts from different systems
+q060,dbt exposure owner Snowflake role mapping,adversarial,Governance concepts cross-system
+q061,why is my dbt model slow after materialization change,failure_prone,Real troubleshooting
+q062,dbt incremental model not picking up new rows,failure_prone,Common incremental bug
+q063,Snowflake query running indefinitely no results,failure_prone,Query timeout issue
+q064,dbt unique test failing on nullable column,failure_prone,Null handling edge case
+q065,dbt snapshot not capturing deletes,failure_prone,Snapshot config issue
+q066,Snowflake warehouse suspended mid-query,failure_prone,Compute failure
+q067,dbt model compiling but returning empty result set,failure_prone,Silent failure pattern
+q068,PARSE_JSON returning null for valid JSON string,failure_prone,Type coercion issue
+q069,dbt source freshness check always failing,failure_prone,Config or data issue
+q070,Snowflake FLATTEN producing duplicate rows,failure_prone,Semi-structured data issue
+q071,dbt run selecting wrong target schema,failure_prone,Environment config issue
+q072,dbt incremental delete+insert strategy leaving orphan rows,failure_prone,Incremental edge case
+q073,Snowflake clustering not improving query performance,failure_prone,Clustering misconfiguration
+q074,dbt test on source taking too long to run,failure_prone,Performance troubleshooting
+q075,why does my dbt seed overwrite production data,failure_prone,Dangerous operational mistake
+q076,dbt ref function resolving to wrong model version,exact_keyword,Version config
+q077,Snowflake search optimization service cost,exact_keyword,Feature config
+q078,dbt project variable vs environment variable difference,semantic,Config distinction
+q079,how Snowflake handles concurrent writes to same table,semantic,Concurrency behavior
+q080,dbt selector syntax for tagging models,exact_keyword,CLI syntax

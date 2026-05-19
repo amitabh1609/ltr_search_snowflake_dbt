@@ -1,0 +1,16 @@
+{
+  "doc_id": "tasks-intro_73446c451e15",
+  "title": "Run a task manually \u00b6",
+  "content": "After you have set up a new task and its parameters using CREATE TASK or ALTER TASK , you can start a single run of the task using EXECUTE TASK .\nThis command is useful for testing new or modified tasks. Note You can call this SQL command directly in scripts or in stored procedures. This command supports integrating tasks in external data pipelines. Any third-party service that can authenticate into your Snowflake account and authorize SQL actions can run tasks with the EXECUTE TASK command. You can call this SQL command directly in scripts or in stored procedures. This command supports integrating tasks in external data pipelines. Any third-party service that can authenticate into your Snowflake account and authorize SQL actions can run tasks with the EXECUTE TASK command.",
+  "section_type": "guide",
+  "source_system": "snowflake",
+  "heading_depth": 3,
+  "chunk_position": 0.4375,
+  "url": "https://docs.snowflake.com/en/user-guide/tasks-intro",
+  "url_depth": 3,
+  "has_code_block": false,
+  "has_table": false,
+  "doc_length_tokens": 130,
+  "last_updated": null,
+  "parent_doc_id": "tasks-intro_22cdaf82db39"
+}

@@ -1,0 +1,16 @@
+{
+  "doc_id": "credits_704ffa143180",
+  "title": "Introduction",
+  "content": "Overview Snowflake Horizon Catalog Applications and tools for connecting to Snowflake Virtual warehouses Databases, Tables, & Views Data types Data Integration Snowflake Openflow Apache Iceberg\u2122 Apache Iceberg\u2122 Tables Snowflake Open Catalog Zero-Copy Connectors About SAP\u00ae and Snowflake Data engineering Data loading Dynamic tables Streams and tasks Row timestamps DCM Projects dbt Projects on Snowflake Data Unloading Storage lifecycle policies Migrations Queries Listings Collaboration Snowflake AI & ML Snowflake Postgres Alerts & Notifications Security Data Governance Privacy Organizations & Accounts Business continuity & data recovery Performance optimization Cost & Billing Cost Management Overview Understanding cost Understanding compute cost Understanding storage cost Understanding data transfer cost Access control Visibility Exploring cost Cost anomalies Attributing cost Control Optimization Billing Management Accessing billing invoices Accessing payment history Accessing usage statements Reconciling usage statements Updating billing contacts Overview Snowflake Horizon Catalog Applications and tools for connecting to Snowflake Virtual warehouses Databases, Tables, & Views Data types Data Integration Snowflake Openflow Apache Iceberg\u2122 Apache Iceberg\u2122 Tables Snowflake Open Catalog Zero-Copy Connectors About SAP\u00ae and Snowflake Snowflake Openflow Apache Iceberg\u2122 Apache Iceberg\u2122 Tables Snowflake Open Catalog Zero-Copy Connectors About SAP\u00ae and Snowflake Snowflake Openflow Apache Iceberg\u2122 Apache Iceberg\u2122 Tables Snowflake Open Catalog Apache Iceberg\u2122 Tables Snowflake Open Catalog Apache Iceberg\u2122 Tables Snowflake Open Catalog Zero-Copy Connectors About SAP\u00ae and Snowflake About SAP\u00ae and Snowflake About SAP\u00ae and Snowflake Data engineering Data loading Dynamic tables Streams and tasks Row timestamps DCM Projects dbt Projects on Snowflake Data Unloading Data loading Dynamic tables Streams and tasks Row timestamps DCM Projects dbt Projects on Snowflake Data Unloading Data loading Dynamic tables Streams and tasks Row timestamps DCM Projects dbt Projects on Snowflake Data Unloading Storage lifecycle policies Migrations Queries Listings Collaboration Snowflake AI & ML Snowflake Postgres Alerts & Notifications Security Data Governance Privacy Organizations & Accounts Business continuity & data recovery Performance optimization Cost & Billing Cost Management Overview Understanding cost Understanding compute cost Understanding storage cost Understanding data transfer cost Access control Visibility Exploring cost Cost anomalies",
+  "section_type": "guide",
+  "source_system": "snowflake",
+  "heading_depth": 1,
+  "chunk_position": 0.0,
+  "url": "https://docs.snowflake.com/en/user-guide/credits",
+  "url_depth": 3,
+  "has_code_block": false,
+  "has_table": false,
+  "doc_length_tokens": 329,
+  "last_updated": null,
+  "parent_doc_id": "credits_704ffa143180"
+}

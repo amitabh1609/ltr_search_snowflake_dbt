@@ -1,0 +1,16 @@
+{
+  "doc_id": "sources_1c5d3f21f946",
+  "title": "Selecting from a source \u200b",
+  "content": "Once a source has been defined, it can be referenced from a model using the {{ source()}} function . ```{{ source()}}``` ```select . . . from {{ source ( 'jaffle_shop' , 'orders' ) }} left join {{ source ( 'jaffle_shop' , 'customers' ) }} using ( customer_id )``` ```select . . . from {{ source ( 'jaffle_shop' , 'orders' ) }} left join {{ source ( 'jaffle_shop' , 'customers' ) }} using ( customer_id )``` dbt will compile this to the full table name: ```select . . . from raw . jaffle_shop . orders left join raw . jaffle_shop . customers using ( customer_id )``` ```select . . . from raw . jaffle_shop . orders left join raw . jaffle_shop . customers using ( customer_id )``` Using the {{ source () }} function also creates a dependency between the model and the source table. ```{{ source () }}```",
+  "section_type": "guide",
+  "source_system": "dbt",
+  "heading_depth": 3,
+  "chunk_position": 0.2667,
+  "url": "https://docs.getdbt.com/docs/build/sources",
+  "url_depth": 3,
+  "has_code_block": true,
+  "has_table": false,
+  "doc_length_tokens": 148,
+  "last_updated": null,
+  "parent_doc_id": "sources_1373c9f830d5"
+}

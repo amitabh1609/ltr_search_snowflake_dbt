@@ -1,0 +1,16 @@
+{
+  "doc_id": "tables-clustering-keys_bd8cbebbfc7a",
+  "title": "Benefits of Defining Clustering Keys (for Very Large Tables) \u00b6",
+  "content": "Using a clustering key to co-locate similar rows in the same micro-partitions enables several benefits for very large tables, including: Improved scan efficiency in queries by skipping data that does not match filtering predicates. Better column compression than in tables with no clustering. This is especially true when other columns are strongly correlated with the columns that comprise the clustering key. After a key has been defined on a table, no additional administration is required, unless you chose to drop or modify the key. All future maintenance on the rows in the table\n(to ensure optimal clustering) is performed automatically by Snowflake. Improved scan efficiency in queries by skipping data that does not match filtering predicates. Better column compression than in tables with no clustering. This is especially true when other columns are strongly correlated with the columns that comprise the clustering key. After a key has been defined on a table, no additional administration is required, unless you chose to drop or modify the key. All future maintenance on the rows in the table\n(to ensure optimal clustering) is performed automatically by Snowflake. Although clustering can substantially improve the performance and reduce the cost of some queries, the compute resources used to perform clustering consume credits. As such, you\nshould cluster only when queries will benefit substantially from the clustering. Typically, queries benefit from clustering when the queries filter or sort on the clustering key for the table. Sorting is commonly done for ORDER BY operations,\nfor GROUP BY operations, and for some joins. For example, the following join would likely cause Snowflake to perform a sort operation: ```ORDER BY``` ```GROUP BY``` ```SELECT . . . FROM my_table INNER JOIN my_materialized_view ON my_materialized_view . col1 = my_table . col1 . . .``` In this pseudo-example, Snowflake is likely to sort the values in either my_materialized_view.col1 or my_table.col1 . For example, if the values in my_table.col1 are\nsorted, then as the materialized view is being scanned, Snowflake can quickly find the corresponding row in my_table . ```my_materialized_view.col1``` ```my_table.col1``` ```my_table.col1``` ```my_table``` The more frequently a table is queried, the more benefit clustering provides. However, the more frequently a table changes, the more expensive it will be to keep it",
+  "section_type": "guide",
+  "source_system": "snowflake",
+  "heading_depth": 2,
+  "chunk_position": 0.2,
+  "url": "https://docs.snowflake.com/en/user-guide/tables-clustering-keys",
+  "url_depth": 3,
+  "has_code_block": true,
+  "has_table": false,
+  "doc_length_tokens": 368,
+  "last_updated": null,
+  "parent_doc_id": "tables-clustering-keys_2db85972795c"
+}

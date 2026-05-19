@@ -1,0 +1,16 @@
+{
+  "doc_id": "resource-monitors_0898a4c13caf",
+  "title": "Viewing resource monitors \u00b6",
+  "content": "Resource monitors can be viewed through the web interface or SQL. Sign in to Snowsight . In the navigation menu, select Admin \u00bb Cost management . Select Resource Monitors to see a list of resource monitors for which your role has been granted the MODIFY or MONITOR\nprivilege. Account administrator users can see all resource monitors. Select a resource monitor to view detailed information about resource monitor settings, current credit usage, and a list of\nroles with privileges on the resource monitor. Select Account \u00bb Resource Monitors . Sign in to Snowsight . In the navigation menu, select Admin \u00bb Cost management . Select Resource Monitors to see a list of resource monitors for which your role has been granted the MODIFY or MONITOR\nprivilege. Account administrator users can see all resource monitors. Select a resource monitor to view detailed information about resource monitor settings, current credit usage, and a list of\nroles with privileges on the resource monitor. Select Account \u00bb Resource Monitors . Using the ACCOUNTADMIN role or a role that has been granted the MONITOR or MODIFY privilege on the resource monitor, execute\na SHOW RESOURCE MONITORS statement. In addition, using any role, you can execute a SHOW WAREHOUSES statement to view the warehouses owned\nby the role (or for which the role has been granted USAGE privilege). The output includes the resource monitor, if any, to which\nthe warehouse is assigned. Note For provider accounts that have created reader accounts, Snowflake provides an additional view, RESOURCE_MONITORS . This view can be used for querying resource monitor usage\nin the provider\u2019s reader accounts. For more information, see Account Usage .",
+  "section_type": "guide",
+  "source_system": "snowflake",
+  "heading_depth": 2,
+  "chunk_position": 0.9091,
+  "url": "https://docs.snowflake.com/en/user-guide/resource-monitors",
+  "url_depth": 3,
+  "has_code_block": false,
+  "has_table": false,
+  "doc_length_tokens": 273,
+  "last_updated": null,
+  "parent_doc_id": "resource-monitors_b5d67d8bad28"
+}

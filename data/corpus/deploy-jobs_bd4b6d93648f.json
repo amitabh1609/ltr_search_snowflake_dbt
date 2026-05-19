@@ -1,0 +1,16 @@
+{
+  "doc_id": "deploy-jobs_bd4b6d93648f",
+  "title": "Deploy jobs",
+  "content": "You can use deploy jobs to build production data assets. Deploy jobs make it easy to run dbt commands against a project in your cloud data platform, triggered either by schedule or events. Each job run in dbt will have an entry in the job's run history and a detailed run overview, which provides you with: Job trigger type Commit SHA Environment name Sources and documentation info, if applicable Job run details, including run timing, model timing data , and artifacts Detailed run steps with logs and their run step statuses Job trigger type Commit SHA Environment name Sources and documentation info, if applicable Job run details, including run timing, model timing data , and artifacts Detailed run steps with logs and their run step statuses You can create a deploy job and configure it to run on scheduled days and times , enter a custom cron schedule , or trigger the job after another job completes .",
+  "section_type": "guide",
+  "source_system": "dbt",
+  "heading_depth": 1,
+  "chunk_position": 0.0833,
+  "url": "https://docs.getdbt.com/docs/deploy/deploy-jobs",
+  "url_depth": 3,
+  "has_code_block": false,
+  "has_table": false,
+  "doc_length_tokens": 158,
+  "last_updated": null,
+  "parent_doc_id": "deploy-jobs_b4d299d10bda"
+}

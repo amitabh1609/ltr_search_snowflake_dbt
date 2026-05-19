@@ -1,0 +1,16 @@
+{
+  "doc_id": "snowflake-configs_26131333574a",
+  "title": "Dynamic table clustering \u200b",
+  "content": "Starting in dbt Core v1.11, dynamic tables support the cluster_by configuration. When set, dbt includes the clustering specification in the CREATE DYNAMIC TABLE statement. ```cluster_by``` ```CREATE DYNAMIC TABLE``` For example: ```{{ config ( materialized = 'dynamic_table' , snowflake_warehouse = 'COMPUTE_WH' , target_lag = '1 minute' , cluster_by = [ 'session_start' , 'user_id' ] ) }} select session_id , user_id , min ( event_time ) as session_start , max ( event_time ) as session_end , count ( * ) as count_pageviews from {{ source ( 'snowplow' , 'event' ) }} group by 1 , 2``` ```{{ config ( materialized = 'dynamic_table' , snowflake_warehouse = 'COMPUTE_WH' , target_lag = '1 minute' , cluster_by = [ 'session_start' , 'user_id' ] ) }} select session_id , user_id , min ( event_time ) as session_start , max ( event_time ) as session_end , count ( * ) as count_pageviews from {{ source ( 'snowplow' , 'event' ) }} group by 1 , 2``` This config generates the following SQL when compiled: ```create or replace dynamic table my_database . my_schema . my_table target_lag = '1 minute' warehouse = COMPUTE_WH cluster by ( session_start , user_id ) as ( select session_id , user_id , min ( event_time ) as session_start , max ( event_time ) as session_end , count ( * ) as count_pageviews from source_table group by 1 , 2 ) ;``` ```create or replace dynamic table my_database . my_schema . my_table target_lag = '1 minute' warehouse = COMPUTE_WH cluster by ( session_start , user_id ) as ( select session_id , user_id , min ( event_time ) as session_start , max ( event_time ) as session_end , count ( * ) as count_pageviews from source_table group by 1 , 2 ) ;``` You can specify clustering for dynamic tables when you create them using CLUSTER BY in the CREATE DYNAMIC TABLE statement. You don\u2019t need to run a separate ALTER TABLE statement. ```CLUSTER BY``` ```CREATE DYNAMIC TABLE``` ```ALTER TABLE```",
+  "section_type": "reference",
+  "source_system": "dbt",
+  "heading_depth": 3,
+  "chunk_position": 0.7097,
+  "url": "https://docs.getdbt.com/reference/resource-configs/snowflake-configs",
+  "url_depth": 3,
+  "has_code_block": true,
+  "has_table": false,
+  "doc_length_tokens": 323,
+  "last_updated": null,
+  "parent_doc_id": "snowflake-configs_630692246a83"
+}

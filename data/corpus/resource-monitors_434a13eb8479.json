@@ -1,0 +1,16 @@
+{
+  "doc_id": "resource-monitors_434a13eb8479",
+  "title": "Setting a resource monitor for your account \u00b6",
+  "content": ". To view whether a resource monitor is set for your account, use the web interface or the SHOW RESOURCE MONITORS command. The LEVEL column for a resource monitor displays whether it is set for your account or individual warehouses. ```LEVEL``` Important An account-level resource monitor only controls the virtual warehouses explicitly created in your account; it does not control credit",
+  "section_type": "guide",
+  "source_system": "snowflake",
+  "heading_depth": 2,
+  "chunk_position": 0.8409,
+  "url": "https://docs.snowflake.com/en/user-guide/resource-monitors",
+  "url_depth": 3,
+  "has_code_block": true,
+  "has_table": false,
+  "doc_length_tokens": 61,
+  "last_updated": null,
+  "parent_doc_id": "resource-monitors_b5d67d8bad28"
+}

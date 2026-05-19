@@ -1,0 +1,16 @@
+{
+  "doc_id": "tasks-intro_b44d0d705d77",
+  "title": "Task Data Definition Language (DDL) operations \u00b6",
+  "content": "control DDL: GRANT <privileges> \u2026 TO ROLE REVOKE <privileges> \u2026 FROM ROLE SHOW GRANTS GRANT <privileges> \u2026 TO ROLE REVOKE <privileges> \u2026 FROM ROLE SHOW GRANTS DatabaseRoleResource methods: grant_future_privileges grant_privileges grant_privileges_on_all grant_role iter_future_grants_to iter_grants_to revoke_future_privileges revoke_grant_option_for_future_privileges revoke_grant_option_for_privileges revoke_grant_option_for_privileges_on_all revoke_privileges revoke_privileges_on_all revoke_role grant_future_privileges ```grant_future_privileges``` grant_privileges ```grant_privileges``` grant_privileges_on_all ```grant_privileges_on_all``` grant_role ```grant_role``` iter_future_grants_to ```iter_future_grants_to``` iter_grants_to ```iter_grants_to``` revoke_future_privileges ```revoke_future_privileges``` revoke_grant_option_for_future_privileges ```revoke_grant_option_for_future_privileges``` revoke_grant_option_for_privileges ```revoke_grant_option_for_privileges``` revoke_grant_option_for_privileges_on_all ```revoke_grant_option_for_privileges_on_all``` revoke_privileges ```revoke_privileges``` revoke_privileges_on_all ```revoke_privileges_on_all``` revoke_role ```revoke_role``` RoleResource (account role) methods: grant_future_privileges grant_privileges grant_privileges_on_all grant_role iter_future_grants_to iter_grants_of iter_grants_on iter_grants_to revoke_future_privileges revoke_grant_option_for_future_privileges revoke_grant_option_for_privileges revoke_grant_option_for_privileges_on_all revoke_privileges revoke_privileges_on_all revoke_role grant_future_privileges ```grant_future_privileges``` grant_privileges ```grant_privileges``` grant_privileges_on_all ```grant_privileges_on_all``` grant_role ```grant_role``` iter_future_grants_to ```iter_future_grants_to``` iter_grants_of ```iter_grants_of``` iter_grants_on ```iter_grants_on``` iter_grants_to ```iter_grants_to``` revoke_future_privileges ```revoke_future_privileges``` revoke_grant_option_for_future_privileges ```revoke_grant_option_for_future_privileges``` revoke_grant_option_for_privileges ```revoke_grant_option_for_privileges``` revoke_grant_option_for_privileges_on_all ```revoke_grant_option_for_privileges_on_all``` revoke_privileges ```revoke_privileges``` revoke_privileges_on_all ```revoke_privileges_on_all``` revoke_role ```revoke_role``` UserResource methods: grant_role iter_grants_to revoke_role grant_role ```grant_role``` iter_grants_to ```iter_grants_to``` revoke_role ```revoke_role```",
+  "section_type": "guide",
+  "source_system": "snowflake",
+  "heading_depth": 2,
+  "chunk_position": 0.9479,
+  "url": "https://docs.snowflake.com/en/user-guide/tasks-intro",
+  "url_depth": 3,
+  "has_code_block": true,
+  "has_table": false,
+  "doc_length_tokens": 127,
+  "last_updated": null,
+  "parent_doc_id": "tasks-intro_22cdaf82db39"
+}

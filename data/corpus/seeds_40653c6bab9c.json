@@ -1,0 +1,16 @@
+{
+  "doc_id": "seeds_40653c6bab9c",
+  "title": "Introduction",
+  "content": "Build dbt projects Build your DAG Seeds Build dbt projects Build your DAG Seeds Build dbt projects Build your DAG Seeds Build your DAG Seeds Seeds",
+  "section_type": "guide",
+  "source_system": "dbt",
+  "heading_depth": 1,
+  "chunk_position": 0.0,
+  "url": "https://docs.getdbt.com/docs/build/seeds",
+  "url_depth": 3,
+  "has_code_block": false,
+  "has_table": false,
+  "doc_length_tokens": 26,
+  "last_updated": null,
+  "parent_doc_id": "seeds_40653c6bab9c"
+}

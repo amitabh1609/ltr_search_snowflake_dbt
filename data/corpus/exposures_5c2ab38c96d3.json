@@ -1,0 +1,16 @@
+{
+  "doc_id": "exposures_5c2ab38c96d3",
+  "title": "Related docs \u200b",
+  "content": "Exposure properties exposure: selection method Data health tiles Exposure properties exposure: selection method ```exposure:``` Data health tiles",
+  "section_type": "guide",
+  "source_system": "dbt",
+  "heading_depth": 2,
+  "chunk_position": 0.7143,
+  "url": "https://docs.getdbt.com/docs/build/exposures",
+  "url_depth": 3,
+  "has_code_block": true,
+  "has_table": false,
+  "doc_length_tokens": 17,
+  "last_updated": null,
+  "parent_doc_id": "exposures_3fb70bf270c8"
+}

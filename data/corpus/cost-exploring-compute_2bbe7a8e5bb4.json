@@ -1,0 +1,16 @@
+{
+  "doc_id": "cost-exploring-compute_2bbe7a8e5bb4",
+  "title": "Compute for Cortex Fine-tuning \u00b6",
+  "content": "This query shows the training credit consumption for each Cortex Fine-tuning,\naggregated in one hour increments. ```SELECT * FROM SNOWFLAKE . ACCOUNT_USAGE . CORTEX_FINE_TUNING_USAGE_HISTORY ;```",
+  "section_type": "guide",
+  "source_system": "snowflake",
+  "heading_depth": 4,
+  "chunk_position": 0.7667,
+  "url": "https://docs.snowflake.com/en/user-guide/cost-exploring-compute",
+  "url_depth": 3,
+  "has_code_block": true,
+  "has_table": false,
+  "doc_length_tokens": 25,
+  "last_updated": null,
+  "parent_doc_id": "cost-exploring-compute_3adfcdc7b0e3"
+}

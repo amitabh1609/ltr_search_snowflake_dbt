@@ -1,0 +1,16 @@
+{
+  "doc_id": "sources_84eebdaee62b",
+  "title": "Fusion and state-aware orchestration \u200b",
+  "content": "If you're using the dbt Fusion engine with state-aware orchestration , dbt automatically tracks source freshness using warehouse metadata. You don't need to configure warn_after or error_after for dbt to detect when source data changes. ```warn_after``` ```error_after``` However, you should still configure source freshness if you want to: Receive SLA alerts when sources don't update within expected timeframes. Define custom freshness logic using advanced configurations loaded_at_field or loaded_at_query (for example, for streaming data or partial loads). Track freshness for source views. Fusion treats views as \"always fresh\" since it can't determine freshness from view metadata. Receive SLA alerts when sources don't update within expected timeframes. Define custom freshness logic using advanced configurations loaded_at_field or loaded_at_query (for example, for streaming data or partial loads). ```loaded_at_field``` ```loaded_at_query``` Track freshness for source views. Fusion treats views as \"always fresh\" since it can't determine freshness from view metadata.",
+  "section_type": "guide",
+  "source_system": "dbt",
+  "heading_depth": 3,
+  "chunk_position": 0.5333,
+  "url": "https://docs.getdbt.com/docs/build/sources",
+  "url_depth": 3,
+  "has_code_block": true,
+  "has_table": false,
+  "doc_length_tokens": 144,
+  "last_updated": null,
+  "parent_doc_id": "sources_1373c9f830d5"
+}

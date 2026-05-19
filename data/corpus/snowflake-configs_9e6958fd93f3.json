@@ -1,0 +1,16 @@
+{
+  "doc_id": "snowflake-configs_9e6958fd93f3",
+  "title": "Configuring virtual warehouses \u200b",
+  "content": ". models/events/sessions.sql # override the Snowflake virtual warehouse for just this model {{ config ( materialized = 'table' , snowflake_warehouse = 'EXTRA_LARGE' ) }} with aggregated_page_events as ( select session_id , min ( event_time ) as session_start , max ( event_time ) as session_end , count ( * ) as count_page_views from {{ source ( 'snowplow' , 'event' ) }} group by 1 ) , index_sessions as ( select * , row_number ( ) over ( partition by session_id order by session_start ) as page_view_in_session_index from aggregated_page_events ) select * from index_sessions ```# override the Snowflake virtual warehouse for just this model {{ config ( materialized = 'table' , snowflake_warehouse = 'EXTRA_LARGE' ) }} with aggregated_page_events as ( select session_id , min ( event_time ) as session_start , max ( event_time ) as session_end , count ( * ) as count_page_views from {{ source ( 'snowplow' , 'event' ) }} group by 1 ) , index_sessions as ( select * , row_number ( ) over ( partition by session_id order by session_start ) as page_view_in_session_index from aggregated_page_events ) select * from index_sessions``` ```# override the Snowflake virtual warehouse for just this model {{ config ( materialized = 'table' , snowflake_warehouse = 'EXTRA_LARGE' ) }} with aggregated_page_events as ( select session_id , min ( event_time ) as session_start , max ( event_time ) as session_end , count ( * ) as count_page_views from {{ source ( 'snowplow' , 'event' ) }} group by 1 ) , index_sessions as ( select * , row_number ( ) over ( partition by session_id order by session_start ) as page_view_in_session_index from aggregated_page_events ) select * from index_sessions```",
+  "section_type": "reference",
+  "source_system": "dbt",
+  "heading_depth": 2,
+  "chunk_position": 0.8602,
+  "url": "https://docs.getdbt.com/reference/resource-configs/snowflake-configs",
+  "url_depth": 3,
+  "has_code_block": true,
+  "has_table": false,
+  "doc_length_tokens": 272,
+  "last_updated": null,
+  "parent_doc_id": "snowflake-configs_630692246a83"
+}

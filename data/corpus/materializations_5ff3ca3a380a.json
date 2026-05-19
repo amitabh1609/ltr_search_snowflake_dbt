@@ -1,0 +1,16 @@
+{
+  "doc_id": "materializations_5ff3ca3a380a",
+  "title": "Materialized View \u200b",
+  "content": "The materialized_view materialization allows the creation and maintenance of materialized views in the target database.\nMaterialized views are a combination of a view and a table, and serve use cases similar to incremental models. ```materialized_view``` Pros: Materialized views combine the query performance of a table with the data freshness of a view Materialized views operate much like incremental materializations, however they are usually\nable to be refreshed without manual interference on a regular cadence (depending on the database), forgoing the regular dbt batch refresh\nrequired with incremental materializations dbt run on materialized views corresponds to a code deployment, just like views Pros: Materialized views combine the query performance of a table with the data freshness of a view Materialized views operate much like incremental materializations, however they are usually\nable to be refreshed without manual interference on a regular cadence (depending on the database), forgoing the regular dbt batch refresh\nrequired with incremental materializations dbt run on materialized views corresponds to a code deployment, just like views Materialized views combine the query performance of a table with the data freshness of a view Materialized views operate much like incremental materializations, however they are usually\nable to be refreshed without manual interference on a regular cadence (depending on the database), forgoing the regular dbt batch refresh\nrequired with incremental materializations dbt run on materialized views corresponds to a code deployment, just like views Materialized views combine the query performance of a table with the data freshness of a view Materialized views operate much like incremental materializations, however they are usually\nable to be refreshed without manual interference on a regular cadence (depending on the database), forgoing the regular dbt batch refresh\nrequired with incremental materializations dbt run on materialized views corresponds to a code deployment, just like views ```dbt run``` Cons: Due to the fact that materialized views are more complex database objects, database platforms tend to have\nfewer configuration options available; see your database platform's docs for more details Materialized views may not be supported by every database platform Cons: Due to the fact that materialized views are more complex database objects, database platforms tend to have",
+  "section_type": "guide",
+  "source_system": "dbt",
+  "heading_depth": 3,
+  "chunk_position": 0.5833,
+  "url": "https://docs.getdbt.com/docs/build/materializations",
+  "url_depth": 3,
+  "has_code_block": true,
+  "has_table": false,
+  "doc_length_tokens": 357,
+  "last_updated": null,
+  "parent_doc_id": "materializations_303aab121b77"
+}

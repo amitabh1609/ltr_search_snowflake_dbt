@@ -1,0 +1,16 @@
+{
+  "doc_id": "data-tests_07dd34a4d02d",
+  "title": "More generic data tests \u200b",
+  "content": "Those four tests are enough to get you started. You'll quickly find you want to use a wider variety of data tests \u2014 a good thing! You can also install generic data tests from a package, or write your own, to use (and reuse) across your dbt project. Check out the guide on custom generic data tests for more information. There are generic data tests defined in some open-source packages, such as dbt-utils and dbt-expectations \u2014 skip ahead to the docs on packages to learn more!",
+  "section_type": "guide",
+  "source_system": "dbt",
+  "heading_depth": 3,
+  "chunk_position": 0.3333,
+  "url": "https://docs.getdbt.com/docs/build/data-tests",
+  "url_depth": 3,
+  "has_code_block": false,
+  "has_table": false,
+  "doc_length_tokens": 86,
+  "last_updated": null,
+  "parent_doc_id": "data-tests_8e5f6a1c2a0c"
+}

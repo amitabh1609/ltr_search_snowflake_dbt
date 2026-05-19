@@ -1,0 +1,16 @@
+{
+  "doc_id": "tasks-intro_716b9ab847af",
+  "title": "Create a custom role to create tasks \u00b6",
+  "content": "Snowflake requires different permissions to create serverless and user-managed tasks. For example, to create user-managed tasks, create a custom role named warehouse_task_creation and grant that role the CREATE TASK and USAGE privileges on the warehouse that the role can create tasks in. ```warehouse_task_creation``` ```USE SYSADMIN ; CREATE ROLE warehouse_task_creation COMMENT = 'This role can create user-managed tasks.' ;``` ```from snowflake.core.role import Role\n\nroot.session.use_role( \"SYSADMIN\" )\n\nmy_role = Role(\n    name= \"warehouse_task_creation\" ,\n    comment= \"This role can create user-managed tasks.\" )\nroot.roles.create(my_role)``` ```USE ACCOUNTADMIN ; GRANT CREATE TASK ON SCHEMA schema1 TO ROLE warehouse_task_creation ;``` ```from snowflake.core.role import Securable\n\nroot.session.use_role( \"ACCOUNTADMIN\" )\n\nroot.roles[ 'warehouse_task_creation' ].grant_privileges(\n    privileges=[ \"CREATE TASK\" ], securable_type= \"schema\" , securable=Securable(name= 'schema1' )\n)``` ```GRANT USAGE ON WAREHOUSE warehouse1 TO ROLE warehouse_task_creation ;``` ```from snowflake.core.role import Securable\n\nroot.roles[ 'warehouse_task_creation' ].grant_privileges(\n    privileges=[ \"USAGE\" ], securable_type= \"warehouse\" , securable=Securable(name= 'warehouse1' )\n)``` As an example of a role that can create serverless tasks; create a custom role named serverless_task_creation and grant the role the CREATE TASK privilege and the account level EXECUTE MANAGED TASK privilege. ```serverless_task_creation``` ```USE SYSADMIN ; CREATE ROLE serverless_task_creation COMMENT = 'This role can create serverless tasks.' ;``` ```from snowflake.core.role import Role\n\nroot.session.use_role( \"SYSADMIN\" )\n\nmy_role = Role(\n    name= \"serverless_task_creation\" ,\n    comment= \"This role can create serverless tasks.\" )\nroot.roles.create(my_role)``` ```USE ACCOUNTADMIN ; GRANT CREATE TASK ON SCHEMA schema1 TO ROLE serverless_task_creation ;``` ```from snowflake.core.role import Securable\n\nroot.session.use_role( \"ACCOUNTADMIN\" )\n\nroot.roles[ 'serverless_task_creation' ].grant_privileges(\n    privileges=[ \"CREATE TASK\" ], securable_type= \"schema\" , securable=Securable(name= 'schema1' )\n)``` ```GRANT EXECUTE MANAGED TASK ON ACCOUNT TO ROLE serverless_task_creation ;``` ```root.roles[ 'serverless_task_creation' ].grant_privileges(\n    privileges=[ \"EXECUTE MANAGED TASK\" ], securable_type= \"account\" )```",
+  "section_type": "guide",
+  "source_system": "snowflake",
+  "heading_depth": 4,
+  "chunk_position": 0.7292,
+  "url": "https://docs.snowflake.com/en/user-guide/tasks-intro",
+  "url_depth": 3,
+  "has_code_block": true,
+  "has_table": false,
+  "doc_length_tokens": 266,
+  "last_updated": null,
+  "parent_doc_id": "tasks-intro_22cdaf82db39"
+}

@@ -1,0 +1,16 @@
+{
+  "doc_id": "job-scheduler_3c584d4f23ed",
+  "title": "Resolution \u200b",
+  "content": "There are various reasons why you could be experiencing this error but they are mostly the outcome of retrieving too much data back into dbt. For example, using the run_query() operations or similar macros, or even using database/schemas that have a lot of other non-dbt related tables/views. Try to reduce the amount of data / number of rows retrieved back into dbt by refactoring the SQL in your run_query() operation using group , where , or limit clauses. Additionally, you can also use a database/schema with fewer non-dbt related tables/views. ```run_query()``` ```run_query()``` ```group``` ```where``` ```limit``` As an additional resource, check out this example video , which demonstrates how to refactor the sample code by reducing the number of rows returned. If you've tried the earlier suggestions and are still experiencing failed job runs with this error about hitting the memory limits of your account, please reach out to support . We're happy to help!",
+  "section_type": "guide",
+  "source_system": "dbt",
+  "heading_depth": 3,
+  "chunk_position": 0.7333,
+  "url": "https://docs.getdbt.com/docs/deploy/job-scheduler",
+  "url_depth": 3,
+  "has_code_block": true,
+  "has_table": false,
+  "doc_length_tokens": 154,
+  "last_updated": null,
+  "parent_doc_id": "job-scheduler_079156bbc40a"
+}

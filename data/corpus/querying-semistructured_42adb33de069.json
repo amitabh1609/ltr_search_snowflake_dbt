@@ -1,0 +1,16 @@
+{
+  "doc_id": "querying-semistructured_42adb33de069",
+  "title": "Retrieving a Single Instance of a Repeating Element \u00b6",
+  "content": "Retrieve a specific numbered instance of a child element in a repeating array by adding a numbered predicate (starting from 0) to the array reference. Note that to retrieve all instances of a child element in a repeating array, it is necessary to flatten the array. See an example in Using the FLATTEN Function to Parse Arrays in this topic. Get the vehicle details for each sale: ```SELECT src :customer [ 0 ] . name , src :vehicle [ 0 ] FROM car_sales ORDER BY 1 ; +----------------------+-------------------------+ | SRC :CUSTOMER [ 0 ] . NAME | SRC :VEHICLE [ 0 ] | |----------------------+-------------------------| | \"Bradley Greenbloom\" | { | | | \"extras\" : [ | | | \"ext warranty\" , | | | \"rust proofing\" , | | | \"fabric protection\" | | | ] , | | | \"make\" : \"Toyota\" , | | | \"model\" : \"Camry\" , | | | \"price\" : \"23500\" , | | | \"year\" : \"2017\" | | | } | | \"Joyce Ridgely\" | { | | | \"extras\" : [ | | | \"ext warranty\" , | | | \"paint protection\" | | | ] , | | | \"make\" : \"Honda\" , | | | \"model\" : \"Civic\" , | | | \"price\" : \"20275\" , | | | \"year\" : \"2017\" | | | } | +----------------------+-------------------------+``` Get the price of each car sold: ```SELECT src :customer [ 0 ] . name , src :vehicle [ 0 ] . price FROM car_sales ORDER BY 1 ; +----------------------+----------------------+ | SRC :CUSTOMER [ 0 ] . NAME | SRC :VEHICLE [ 0 ] . PRICE | |----------------------+----------------------| | \"Bradley Greenbloom\" | \"23500\" | | \"Joyce Ridgely\" | \"20275\" | +----------------------+----------------------+```",
+  "section_type": "guide",
+  "source_system": "snowflake",
+  "heading_depth": 2,
+  "chunk_position": 0.2857,
+  "url": "https://docs.snowflake.com/en/user-guide/querying-semistructured",
+  "url_depth": 3,
+  "has_code_block": true,
+  "has_table": false,
+  "doc_length_tokens": 290,
+  "last_updated": null,
+  "parent_doc_id": "querying-semistructured_b882afcb9db3"
+}

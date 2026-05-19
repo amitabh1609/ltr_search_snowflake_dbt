@@ -1,0 +1,16 @@
+{
+  "doc_id": "deploy-jobs_1c1715d39cbd",
+  "title": "Create and schedule jobs \u200b",
+  "content": ". If the step fails, the job can succeed if subsequent steps pass. Run source freshness \u2014 Enable this option to invoke the dbt source freshness command before running the deploy job. If the step fails, the job can succeed if subsequent steps pass. Refer to Source freshness for more details. Commands \u2014 By default, it includes the dbt build command. Click Add command to add more commands that you want to be invoked when the job runs. During a job run, built-in commands are \"chained\" together and if one run step fails, the entire job fails with an \"Error\" status. ```dbt build``` Generate docs on run \u2014 Enable this option if you want to generate project docs when this deploy job runs. If the step fails, the job can succeed if subsequent steps pass. Run source freshness \u2014 Enable this option to invoke the dbt source freshness command before running the deploy job. If the step fails, the job can succeed if subsequent steps pass. Refer to Source freshness for more details. ```dbt source freshness``` Options in the Triggers section: Run on schedule \u2014 Run the deploy job on a set schedule. Timing \u2014 Specify whether to schedule the deploy job using Intervals that run the job every specified number of hours, Specific hours that run the job at specific times of day, or Cron schedule that run the job specified using cron syntax . Days of the week \u2014 By default, it\u2019s set to every day when Intervals or Specific hours is chosen for Timing . Run when another job finishes \u2014 Run the deploy job when another upstream deploy job completes . Project \u2014 Specify the parent project that has that upstream deploy job. Job \u2014 Specify the upstream deploy job. Completes on \u2014 Select the job run status(es) that will enqueue the deploy job. Run on schedule \u2014 Run the deploy job on a set schedule. Timing \u2014 Specify whether to schedule the deploy job using Intervals that run the job every specified number of hours, Specific hours that run the job at specific times of day, or Cron schedule that run the job specified using cron syntax . Days of the week \u2014 By default, it\u2019s set to every day when Intervals or Specific hours is chosen for Timing . Run when another job finishes \u2014 Run the deploy job when another upstream deploy job completes . Project \u2014 Specify the parent project that has that upstream deploy job. Job \u2014 Specify the upstream deploy job. Completes on \u2014 Select the job run status(es) that will enqueue the deploy job. Run on schedule \u2014 Run the deploy job on a set schedule",
+  "section_type": "guide",
+  "source_system": "dbt",
+  "heading_depth": 2,
+  "chunk_position": 0.2738,
+  "url": "https://docs.getdbt.com/docs/deploy/deploy-jobs",
+  "url_depth": 3,
+  "has_code_block": true,
+  "has_table": false,
+  "doc_length_tokens": 447,
+  "last_updated": null,
+  "parent_doc_id": "deploy-jobs_b4d299d10bda"
+}

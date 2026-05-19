@@ -1,0 +1,16 @@
+{
+  "doc_id": "warehouses-overview_316003c8bf5b",
+  "title": "Default warehouse for users \u00b6",
+  "content": "To facilitate querying immediately after a session is initiated, Snowflake supports specifying a default warehouse for each individual user.\nThe default warehouse for a user is used as the warehouse for all sessions initiated by the user. A default warehouse can be specified when creating or modifying the user, either through the web interface or using CREATE USER / ALTER USER .",
+  "section_type": "guide",
+  "source_system": "snowflake",
+  "heading_depth": 3,
+  "chunk_position": 0.625,
+  "url": "https://docs.snowflake.com/en/user-guide/warehouses-overview",
+  "url_depth": 3,
+  "has_code_block": false,
+  "has_table": false,
+  "doc_length_tokens": 62,
+  "last_updated": null,
+  "parent_doc_id": "warehouses-overview_bd9b5536b57f"
+}

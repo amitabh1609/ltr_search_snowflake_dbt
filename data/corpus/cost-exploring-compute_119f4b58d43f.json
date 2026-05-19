@@ -1,0 +1,16 @@
+{
+  "doc_id": "cost-exploring-compute_119f4b58d43f",
+  "title": "View consumption by type, service, or resource \u00b6",
+  "content": "When viewing the bar graph that displays compute history, you can filter the data By Type , By Service or By Resource . Separates resource consumption into compute (virtual warehouses and serverless resources) and cloud services. For the purpose\nof this filter, cloud services is separated out from the other types of compute resources. Separates resource consumption into warehouse consumption and consumption by each serverless feature. For example,\nWAREHOUSE_METERING represents credits consumed by warehouses while PIPE represents credits consumed by the serverless Snowpipe feature.\nCloud services compute is included in warehouse consumption. Separates resource consumption by the Snowflake object that consumed credits. For example, each warehouse is represented,\nas is every table that incurred serverless costs.",
+  "section_type": "guide",
+  "source_system": "snowflake",
+  "heading_depth": 3,
+  "chunk_position": 0.1333,
+  "url": "https://docs.snowflake.com/en/user-guide/cost-exploring-compute",
+  "url_depth": 3,
+  "has_code_block": false,
+  "has_table": false,
+  "doc_length_tokens": 116,
+  "last_updated": null,
+  "parent_doc_id": "cost-exploring-compute_3adfcdc7b0e3"
+}

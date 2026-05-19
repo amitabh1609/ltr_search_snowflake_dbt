@@ -1,0 +1,16 @@
+{
+  "doc_id": "tasks-intro_91256b5c566a",
+  "title": "More Python examples \u00b6",
+  "content": "For more Python examples, see Managing Snowflake tasks and task graphs with Python . Was this page helpful? On this page Task creation workflow overview Define compute resources Serverless tasks User-managed virtual warehouse model Recommendations for choosing a compute model Define schedules or triggers Run a task on a fixed schedule Run a task whenever a stream has new data Run on a schedule, but only if a stream has new data Define what happens when a task fails Automatically suspend tasks after failed runs Automatically retry failed task runs Define additional session parameters Run tasks Run a task manually Versioning of task runs View the task history for your account Task costs Monitor cost Task duration Timeouts Considerations Task security Access control privileges Create custom roles to manage task permissions Tasks run by a system service Run tasks with user privileges Task Data Definition Language (DDL) operations Task functions More Python examples Task creation workflow overview Define compute resources Serverless tasks User-managed virtual warehouse model Recommendations for choosing a compute model Define schedules or triggers Run a task on a fixed schedule Run a task whenever a stream has new data Run on a schedule, but only if a stream has new data Define what happens when a task fails Automatically suspend tasks after failed runs Automatically retry failed task runs Define additional session parameters Run tasks Run a task manually Versioning of task runs View the task history for your account Task costs Monitor cost Task duration Timeouts Considerations Task security Access control privileges Create custom roles to manage task permissions Tasks run by a system service Run tasks with user privileges Task Data Definition Language (DDL) operations Task functions More Python examples Related content Create a sequence of tasks with a task graph View tasks and task graphs in Snowsight Managing Snowflake tasks and task graphs with Python Getting Started with Streams and Tasks (Snowflake Quickstart) Create a sequence of tasks with a task graph View tasks and task graphs in Snowsight Managing Snowflake tasks and task graphs with Python Getting Started with Streams and Tasks (Snowflake Quickstart)",
+  "section_type": "guide",
+  "source_system": "snowflake",
+  "heading_depth": 2,
+  "chunk_position": 0.9792,
+  "url": "https://docs.snowflake.com/en/user-guide/tasks-intro",
+  "url_depth": 3,
+  "has_code_block": false,
+  "has_table": false,
+  "doc_length_tokens": 351,
+  "last_updated": null,
+  "parent_doc_id": "tasks-intro_22cdaf82db39"
+}

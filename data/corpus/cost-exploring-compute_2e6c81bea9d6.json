@@ -1,0 +1,16 @@
+{
+  "doc_id": "cost-exploring-compute_2e6c81bea9d6",
+  "title": "Viewing credit usage \u00b6",
+  "content": "All compute resources (virtual warehouses, serverless, cloud services) consume Snowflake credits. Users can use Snowsight to\nview the overall cost of compute usage for any given day, week, or month. To explore compute cost: Sign in to Snowsight . Switch to a role with access to cost and usage data . In the navigation menu, select Admin \u00bb Cost management . Select a warehouse to use to view the usage data. Snowflake recommends using an XS warehouse for this purpose. Select Consumption . Select Compute from the Usage Type drop-down. Sign in to Snowsight . Switch to a role with access to cost and usage data . In the navigation menu, select Admin \u00bb Cost management . Select a warehouse to use to view the usage data. Snowflake recommends using an XS warehouse for this purpose. Select Consumption . Select Compute from the Usage Type drop-down. For usage notes related to the Consumption page, see Usage notes .",
+  "section_type": "guide",
+  "source_system": "snowflake",
+  "heading_depth": 2,
+  "chunk_position": 0.0667,
+  "url": "https://docs.snowflake.com/en/user-guide/cost-exploring-compute",
+  "url_depth": 3,
+  "has_code_block": false,
+  "has_table": false,
+  "doc_length_tokens": 158,
+  "last_updated": null,
+  "parent_doc_id": "cost-exploring-compute_3adfcdc7b0e3"
+}

@@ -1,0 +1,16 @@
+{
+  "doc_id": "data-load-overview_4d553f96f303",
+  "title": "Log errors when inserting rows directly \u00b6",
+  "content": "error table: Copy code Expand code block INSERT INTO test_dml_error_logging VALUES ( 'invalid_cast' , '1' ) , ( 10 , 'valid' ) , ( NULL , 'toolong' ) ; Show less See more Scroll to top Expand code block 100038 ( 22018 ) : DML operation to table TEST_DML_ERROR_LOGGING failed on column N with error : Numeric value 'invalid_cast' is not recognized Show less See more Scroll to top Create a table and turn on DML error logging for it: Copy code Expand code block CREATE TABLE test_dml_error_logging ( n NUMBER ( 4 , 0 ) NOT NULL , t VARCHAR ( 5 ) ) ERROR_LOGGING = true ; Show less See more Scroll to top Create a table and turn on DML error logging for it: ```CREATE TABLE test_dml_error_logging ( n NUMBER ( 4 , 0 ) NOT NULL , t VARCHAR ( 5 ) ) ERROR_LOGGING = true ;``` Run an INSERT statement that tries to insert several rows, including both valid and invalid\nvalues: Copy code Expand code block INSERT INTO test_dml_error_logging VALUES ( 'invalid_cast' , '1' ) , ( 10 , 'valid' ) , ( NULL , 'toolong' ) ; Show less See more Scroll to top Expand code block +-------------------------+ | number of rows inserted | |-------------------------| | 1 | +-------------------------+ Show less See more Scroll to top Run an INSERT statement that tries to insert several rows, including both valid and invalid\nvalues: ```INSERT INTO test_dml_error_logging VALUES ( 'invalid_cast' , '1' ) , ( 10 , 'valid' ) , ( NULL , 'toolong' ) ;``` ```+-------------------------+ | number of rows inserted | |-------------------------| | 1 | +-------------------------+``` Query the table to confirm that one valid row was inserted: Copy code Expand code block SELECT * FROM test_dml_error_logging ; Show less See more Scroll to top Expand code block +----+-------+ | N | T | |----+-------| | 10 | valid | +----+-------+ Show less See more Scroll to top Query the table to confirm that one valid row was inserted: ```SELECT * FROM test_dml_error_logging ;``` ```+----+-------+ | N | T | |----+-------| | 10 | valid | +----+-------+``` Query the error table for the test_dml_error_logging base table to view the errors that",
+  "section_type": "guide",
+  "source_system": "snowflake",
+  "heading_depth": 4,
+  "chunk_position": 0.5778,
+  "url": "https://docs.snowflake.com/en/user-guide/data-load-overview",
+  "url_depth": 3,
+  "has_code_block": true,
+  "has_table": true,
+  "doc_length_tokens": 367,
+  "last_updated": null,
+  "parent_doc_id": "data-load-overview_a76b77c2f1e9"
+}

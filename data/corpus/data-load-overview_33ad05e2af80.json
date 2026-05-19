@@ -1,0 +1,16 @@
+{
+  "doc_id": "data-load-overview_33ad05e2af80",
+  "title": "External stages \u00b6",
+  "content": "Loading data from any of the following cloud storage services is supported regardless of the cloud platform that hosts your Snowflake account: Amazon S3 Google Cloud Storage Microsoft Azure Amazon S3 Google Cloud Storage Microsoft Azure You cannot access data held in archival cloud storage classes that requires restoration before it can be retrieved. These archival storage classes include, for example, the Amazon S3 Glacier Flexible Retrieval or Glacier Deep Archive storage class, or Microsoft Azure Archive Storage. Upload (i.e. stage ) files to your cloud storage account using the tools provided by the cloud storage service. A named external stage is a database object created in a schema. This object stores the URL to files in cloud storage, the settings used to access the cloud storage account, and convenience settings such as the options that describe the format of staged files. Create stages using the CREATE STAGE command. Note Some data transfer billing charges may apply when loading data from files in a cloud storage service in a different region or cloud platform from your Snowflake account. For more information, see Understanding data transfer cost .",
+  "section_type": "guide",
+  "source_system": "snowflake",
+  "heading_depth": 3,
+  "chunk_position": 0.1,
+  "url": "https://docs.snowflake.com/en/user-guide/data-load-overview",
+  "url_depth": 3,
+  "has_code_block": false,
+  "has_table": false,
+  "doc_length_tokens": 187,
+  "last_updated": null,
+  "parent_doc_id": "data-load-overview_a76b77c2f1e9"
+}

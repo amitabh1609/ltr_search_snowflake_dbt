@@ -1,0 +1,16 @@
+{
+  "doc_id": "snowflake-configs_709687163077",
+  "title": "Python model configuration \u200b",
+  "content": "The Snowflake adapter supports Python models. Snowflake uses its own framework, Snowpark, which has many similarities to PySpark. Additional setup: You will need to acknowledge and accept Snowflake Third Party Terms to use Anaconda packages. Installing packages: Snowpark supports several popular packages via Anaconda. Refer to the complete list for more details. Packages are installed when your model is run. Different models can have different package dependencies. If you use third-party packages, Snowflake recommends using a dedicated virtual warehouse for best performance rather than one with many concurrent users. Python version: To specify a different Python version, use the following configuration: ```def model ( dbt , session ) : dbt . config ( materialized = \"table\" , python_version = \"3.11\" )``` ```def model ( dbt , session ) : dbt . config ( materialized = \"table\" , python_version = \"3.11\" )``` You can use the python_version config to run a Snowpark model with Python versions 3.9, 3.10, or 3.11. ```python_version``` External access integrations and secrets : To query external APIs within dbt Python models, use Snowflake\u2019s external access together with secrets . Here are some additional configurations you can use: ```import pandas import snowflake . snowpark as snowpark def model ( dbt , session : snowpark . Session ) : dbt . config ( materialized = \"table\" , secrets = { \"secret_variable_name\" : \"test_secret\" } , external_access_integrations = [ \"test_external_access_integration\" ] , ) import _snowflake return session . create_dataframe ( pandas . DataFrame ( [ { \"secret_value\" : _snowflake . get_generic_secret_string ( 'secret_variable_name' ) } ] ) )``` ```import pandas import snowflake . snowpark as snowpark def model ( dbt , session : snowpark . Session ) : dbt . config ( materialized = \"table\" , secrets = { \"secret_variable_name\" : \"test_secret\" } , external_access_integrations = [ \"test_external_access_integration\" ] , ) import _snowflake return session . create_dataframe ( pandas . DataFrame ( [ { \"secret_value\" : _snowflake . get_generic_secret_string ( 'secret_variable_name' ) } ] ) )``` Docs: \"Developer Guide: Snowpark Python\"",
+  "section_type": "reference",
+  "source_system": "dbt",
+  "heading_depth": 2,
+  "chunk_position": 0.7742,
+  "url": "https://docs.getdbt.com/reference/resource-configs/snowflake-configs",
+  "url_depth": 3,
+  "has_code_block": true,
+  "has_table": false,
+  "doc_length_tokens": 331,
+  "last_updated": null,
+  "parent_doc_id": "snowflake-configs_630692246a83"
+}

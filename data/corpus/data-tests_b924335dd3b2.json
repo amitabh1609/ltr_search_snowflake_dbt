@@ -1,0 +1,16 @@
+{
+  "doc_id": "data-tests_b924335dd3b2",
+  "title": "Related reference docs \u200b",
+  "content": "Test command Data test properties Data test configurations Test selection examples Test command Data test properties Data test configurations Test selection examples Tests are now called data tests to disambiguate from unit tests . The YAML key tests: is still supported as an alias for data_tests: . Refer to New data_tests: syntax for more information. ```tests:``` ```data_tests:``` ```data_tests:```",
+  "section_type": "guide",
+  "source_system": "dbt",
+  "heading_depth": 2,
+  "chunk_position": 0.0667,
+  "url": "https://docs.getdbt.com/docs/build/data-tests",
+  "url_depth": 3,
+  "has_code_block": true,
+  "has_table": false,
+  "doc_length_tokens": 58,
+  "last_updated": null,
+  "parent_doc_id": "data-tests_8e5f6a1c2a0c"
+}

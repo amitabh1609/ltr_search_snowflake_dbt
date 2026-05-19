@@ -1,0 +1,16 @@
+{
+  "doc_id": "tasks-intro_92d40291465f",
+  "title": "Introduction to tasks \u00b6",
+  "content": "Tasks are a powerful way to automate data processing and to optimize business procedures on your data pipeline. Tasks can run at scheduled times or can be triggered by events, such as when new data arrives in a stream . Tasks can run SQL commands and stored procedures that use supported languages and tools ,\nincluding JavaScript, Python, Java, Scala, and Snowflake scripting . For complex workflows, you can create sequences of tasks called task graphs .\nTask graphs can use logic to perform dynamic behavior, running tasks in parallel or in series.",
+  "section_type": "guide",
+  "source_system": "snowflake",
+  "heading_depth": 1,
+  "chunk_position": 0.0208,
+  "url": "https://docs.snowflake.com/en/user-guide/tasks-intro",
+  "url_depth": 3,
+  "has_code_block": false,
+  "has_table": false,
+  "doc_length_tokens": 93,
+  "last_updated": null,
+  "parent_doc_id": "tasks-intro_22cdaf82db39"
+}

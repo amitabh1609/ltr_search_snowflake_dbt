@@ -1,0 +1,16 @@
+{
+  "doc_id": "flatten_df37da74e484",
+  "title": "Output \u00b6",
+  "content": "The returned rows consist of a fixed set of columns: ```+-----+------+------+-------+-------+------+ | SEQ | KEY | PATH | INDEX | VALUE | THIS | |-----+------+------+-------+-------+------|``` A unique sequence number associated with the input record; the sequence is not guaranteed to be gap-free or ordered in any particular way. For maps or objects, this column contains the key to the exploded value. The path to the element within a data structure that needs to be flattened. The index of the element, if it is an array; otherwise NULL. The value of the element of the flattened array/object. The element being flattened (useful in recursive flattening). Note The columns of the original (correlated) table that was used as the source of data for FLATTEN are also accessible. If a single row from the original table resulted in multiple rows in the flattened view, the values in this input row are replicated to match the number of rows produced by FLATTEN.",
+  "section_type": "reference",
+  "source_system": "snowflake",
+  "heading_depth": 2,
+  "chunk_position": 0.5,
+  "url": "https://docs.snowflake.com/en/sql-reference/functions/flatten",
+  "url_depth": 4,
+  "has_code_block": true,
+  "has_table": false,
+  "doc_length_tokens": 158,
+  "last_updated": null,
+  "parent_doc_id": "flatten_ca50a7997a17"
+}

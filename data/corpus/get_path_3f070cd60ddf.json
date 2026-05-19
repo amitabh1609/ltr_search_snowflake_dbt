@@ -1,0 +1,16 @@
+{
+  "doc_id": "get_path_3f070cd60ddf",
+  "title": "Syntax \u00b6",
+  "content": "```GET_PATH ( <column_identifier> , '<path_name>' ) <column_identifier> :<path_name> : ( <column_identifier> , '<path_name>' )```",
+  "section_type": "reference",
+  "source_system": "snowflake",
+  "heading_depth": 2,
+  "chunk_position": 0.25,
+  "url": "https://docs.snowflake.com/en/sql-reference/functions/get_path",
+  "url_depth": 4,
+  "has_code_block": true,
+  "has_table": false,
+  "doc_length_tokens": 14,
+  "last_updated": null,
+  "parent_doc_id": "get_path_dd25dff11933"
+}

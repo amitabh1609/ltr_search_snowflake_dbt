@@ -1,0 +1,16 @@
+{
+  "doc_id": "data-load-overview_220daf345d66",
+  "title": "Simple transformations during a load \u00b6",
+  "content": "The COPY statement in a pipe definition supports the same COPY transformation options as when bulk loading data. In addition, data pipelines can leverage Snowpipe to continuously load micro-batches of data into staging tables for transformation and optimization using automated tasks and the change data capture (CDC) information in streams.",
+  "section_type": "guide",
+  "source_system": "snowflake",
+  "heading_depth": 4,
+  "chunk_position": 0.3667,
+  "url": "https://docs.snowflake.com/en/user-guide/data-load-overview",
+  "url_depth": 3,
+  "has_code_block": false,
+  "has_table": false,
+  "doc_length_tokens": 50,
+  "last_updated": null,
+  "parent_doc_id": "data-load-overview_a76b77c2f1e9"
+}

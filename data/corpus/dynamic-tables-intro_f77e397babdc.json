@@ -1,0 +1,16 @@
+{
+  "doc_id": "dynamic-tables-intro_f77e397babdc",
+  "title": "How dynamic tables work \u00b6",
+  "content": "Snowflake runs the definition query specified in your CREATE DYNAMIC TABLE statement and your dynamic tables are updated through an automated\nrefresh process. The following diagram shows how this process computes the changes made to the base objects and merges them into the dynamic table by using\ncompute resources associated with the table.",
+  "section_type": "guide",
+  "source_system": "snowflake",
+  "heading_depth": 2,
+  "chunk_position": 0.375,
+  "url": "https://docs.snowflake.com/en/user-guide/dynamic-tables-intro",
+  "url_depth": 3,
+  "has_code_block": false,
+  "has_table": false,
+  "doc_length_tokens": 53,
+  "last_updated": null,
+  "parent_doc_id": "dynamic-tables-intro_1e0f35d19382"
+}

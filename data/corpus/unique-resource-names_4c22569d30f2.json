@@ -1,0 +1,16 @@
+{
+  "doc_id": "unique-resource-names_4c22569d30f2",
+  "title": "Do ref-able resource names need to be unique?",
+  "content": "Within one project: yes! To build dependencies between resources (such as models, seeds, and snapshots), you need to use the ref function, and pass in the resource name as an argument. dbt uses that resource name to uniquely resolve the ref to a specific resource. As a result, these resource names need to be unique, even if they are in distinct folders . ```ref``` ```ref``` A resource in one project can have the same name as a resource in another project (installed as a dependency). dbt uses the project name to uniquely identify each resource. We call this \"namespacing.\" If you ref a resource with a duplicated name, it will resolve to the resource within the same namespace (package or project), or raise an error because of an ambiguous reference. Use two-argument ref to disambiguate references by specifying the namespace. ```ref``` ```ref``` Those resource will still need to land in distinct locations in the data warehouse. Read the docs on custom aliases and custom schemas for details on how to achieve this. Was this page helpful? Yes No Privacy policy Create a GitHub issue This site is protected by reCAPTCHA and the Google Privacy Policy and Terms of Service apply.",
+  "section_type": "faq",
+  "source_system": "dbt",
+  "heading_depth": 1,
+  "chunk_position": 0.3333,
+  "url": "https://docs.getdbt.com/faqs/Project/unique-resource-names",
+  "url_depth": 3,
+  "has_code_block": true,
+  "has_table": false,
+  "doc_length_tokens": 200,
+  "last_updated": null,
+  "parent_doc_id": "unique-resource-names_0d4ed6571753"
+}

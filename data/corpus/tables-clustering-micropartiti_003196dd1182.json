@@ -1,0 +1,16 @@
+{
+  "doc_id": "tables-clustering-micropartiti_003196dd1182",
+  "title": "Benefits of Micro-partitioning \u00b6",
+  "content": "The benefits of Snowflake\u2019s approach to partitioning table data include: In contrast to traditional static partitioning, Snowflake micro-partitions are derived automatically; they don\u2019t need to be explicitly defined up-front or maintained by users. As the name suggests, micro-partitions are small in size (50 to 500 MB, before compression), which enables extremely efficient DML and fine-grained pruning for faster queries. Micro-partitions can overlap in their range of values, which, combined with their uniformly small size, helps prevent skew. Columns are stored independently within micro-partitions, often referred to as columnar storage . This enables efficient scanning of individual columns; only the columns referenced by a query\nare scanned. Columns are also compressed individually within micro-partitions. Snowflake automatically determines the most efficient compression algorithm for the columns in each micro-partition. In contrast to traditional static partitioning, Snowflake micro-partitions are derived automatically; they don\u2019t need to be explicitly defined up-front or maintained by users. As the name suggests, micro-partitions are small in size (50 to 500 MB, before compression), which enables extremely efficient DML and fine-grained pruning for faster queries. Micro-partitions can overlap in their range of values, which, combined with their uniformly small size, helps prevent skew. Columns are stored independently within micro-partitions, often referred to as columnar storage . This enables efficient scanning of individual columns; only the columns referenced by a query\nare scanned. Columns are also compressed individually within micro-partitions. Snowflake automatically determines the most efficient compression algorithm for the columns in each micro-partition. You can enable clustering on specific tables by specifying a clustering key for each of those tables. For information about\nspecifying a clustering key, see: CREATE TABLE ALTER TABLE CREATE TABLE ALTER TABLE For additional information about clustering, including strategies for choosing which tables to cluster, see: Automatic Clustering Automatic Clustering",
+  "section_type": "guide",
+  "source_system": "snowflake",
+  "heading_depth": 2,
+  "chunk_position": 0.25,
+  "url": "https://docs.snowflake.com/en/user-guide/tables-clustering-micropartitions",
+  "url_depth": 3,
+  "has_code_block": false,
+  "has_table": false,
+  "doc_length_tokens": 295,
+  "last_updated": null,
+  "parent_doc_id": "tables-clustering-micropartiti_696a94c923b9"
+}

@@ -1,0 +1,16 @@
+{
+  "doc_id": "dynamic-tables-intro_7d1e941f15d0",
+  "title": "When to use dynamic tables \u00b6",
+  "content": "Dynamic tables are ideal for the following scenarios: You want to materialize query results without writing custom code. You want to avoid manually tracking data dependencies and managing refresh schedules. Dynamic tables enable you to define pipeline outcomes\ndeclaratively, without managing transformation steps manually. You want to chain together multiple tables for data transformations in a pipeline. You don\u2019t need fine-grained control over refresh schedules, and you only need to specify a target freshness for the pipeline. Snowflake\nhandles the orchestration of data refreshes, including scheduling and execution, based on your target freshness requirements. You want to materialize query results without writing custom code. You want to avoid manually tracking data dependencies and managing refresh schedules. Dynamic tables enable you to define pipeline outcomes\ndeclaratively, without managing transformation steps manually. You want to chain together multiple tables for data transformations in a pipeline. You don\u2019t need fine-grained control over refresh schedules, and you only need to specify a target freshness for the pipeline. Snowflake\nhandles the orchestration of data refreshes, including scheduling and execution, based on your target freshness requirements.",
+  "section_type": "guide",
+  "source_system": "snowflake",
+  "heading_depth": 2,
+  "chunk_position": 0.75,
+  "url": "https://docs.snowflake.com/en/user-guide/dynamic-tables-intro",
+  "url_depth": 3,
+  "has_code_block": false,
+  "has_table": false,
+  "doc_length_tokens": 180,
+  "last_updated": null,
+  "parent_doc_id": "dynamic-tables-intro_1e0f35d19382"
+}

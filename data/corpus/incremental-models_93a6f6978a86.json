@@ -1,0 +1,16 @@
+{
+  "doc_id": "incremental-models_93a6f6978a86",
+  "title": "Configure incremental materializations \u200b",
+  "content": "Like the other materializations built into dbt, incremental models are defined with select statements, with the materialization defined in a config block. ```select``` ```{{ config ( materialized = 'incremental' ) }} select . . .``` ```{{ config ( materialized = 'incremental' ) }} select . . .``` To use incremental models, you also need to tell dbt: How to filter the rows on an incremental run The unique key of the model (if any) How to filter the rows on an incremental run The unique key of the model (if any)",
+  "section_type": "guide",
+  "source_system": "dbt",
+  "heading_depth": 2,
+  "chunk_position": 0.1667,
+  "url": "https://docs.getdbt.com/docs/build/incremental-models",
+  "url_depth": 3,
+  "has_code_block": true,
+  "has_table": false,
+  "doc_length_tokens": 91,
+  "last_updated": null,
+  "parent_doc_id": "incremental-models_331abe84434e"
+}

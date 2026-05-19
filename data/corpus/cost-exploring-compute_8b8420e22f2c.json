@@ -1,0 +1,16 @@
+{
+  "doc_id": "cost-exploring-compute_8b8420e22f2c",
+  "title": "Compute for Cortex REST API \u00b6",
+  "content": "This query shows the credit consumption for Cortex REST API calls, including the number of tokens processed\nand the model used for each request. ```SELECT * FROM SNOWFLAKE . ACCOUNT_USAGE . CORTEX_REST_API_USAGE_HISTORY ;```",
+  "section_type": "guide",
+  "source_system": "snowflake",
+  "heading_depth": 4,
+  "chunk_position": 0.8333,
+  "url": "https://docs.snowflake.com/en/user-guide/cost-exploring-compute",
+  "url_depth": 3,
+  "has_code_block": true,
+  "has_table": false,
+  "doc_length_tokens": 33,
+  "last_updated": null,
+  "parent_doc_id": "cost-exploring-compute_3adfcdc7b0e3"
+}

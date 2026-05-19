@@ -1,0 +1,16 @@
+{
+  "doc_id": "job-scheduler_b8edfea30ed8",
+  "title": "Run cancellation for over-scheduled jobs \u200b",
+  "content": "The scheduler will not cancel over-scheduled jobs triggered by the API . The dbt scheduler prevents too many job runs from clogging the queue by canceling unnecessary ones. If a job takes longer to run than its scheduled frequency, the queue will grow faster than the scheduler can process the runs, leading to an ever-expanding queue with runs that don\u2019t need to be processed (called over-scheduled jobs ). The scheduler prevents queue clog by canceling runs that aren't needed, ensuring there is only one run of the job in the queue at any given time. If a newer run is queued, the scheduler cancels any previously queued run for that job and displays an error message. To prevent over-scheduling, users will need to take action by either refactoring the job so it runs faster or modifying its schedule .",
+  "section_type": "guide",
+  "source_system": "dbt",
+  "heading_depth": 2,
+  "chunk_position": 0.4667,
+  "url": "https://docs.getdbt.com/docs/deploy/job-scheduler",
+  "url_depth": 3,
+  "has_code_block": false,
+  "has_table": false,
+  "doc_length_tokens": 139,
+  "last_updated": null,
+  "parent_doc_id": "job-scheduler_079156bbc40a"
+}

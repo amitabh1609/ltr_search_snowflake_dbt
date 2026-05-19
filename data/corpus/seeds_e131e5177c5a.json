@@ -1,0 +1,16 @@
+{
+  "doc_id": "seeds_e131e5177c5a",
+  "title": "Example \u200b",
+  "content": "```seeds : - name : country_codes description : A mapping of two letter country codes to country names columns : - name : country_code data_tests : - unique - not_null - name : country_name data_tests : - unique - not_null``` ```seeds : - name : country_codes description : A mapping of two letter country codes to country names columns : - name : country_code data_tests : - unique - not_null - name : country_name data_tests : - unique - not_null``` dbt will infer the datatype for each column based on the data in your CSV. You can also explicitly set a datatype using the column_types configuration like so: ```column_types``` ```seeds : jaffle_shop : # you must include the project name warehouse_locations : +column_types : zipcode : varchar(5)``` ```seeds : jaffle_shop : # you must include the project name warehouse_locations : +column_types : zipcode : varchar(5)``` You can run models downstream of a seed using the model selection syntax , and treating the seed like a model. For example, the following would run all models downstream of a seed named country_codes : ```country_codes``` ```$ dbt run --select country_codes+``` ```$ dbt run --select country_codes+``` If you need to preserve leading zeros (for example in a zipcode or mobile number), include leading zeros in your seed file, and use the column_types configuration with a varchar datatype of the correct length. ```column_types``` You can use a --select option with the dbt seed command, like so: ```--select``` ```dbt seed``` ```$ dbt seed --select country_codes``` ```$ dbt seed --select country_codes``` There is also an --exclude option. ```--exclude``` Check out more in the model selection syntax documentation. Yes! The following hooks are available: pre-hooks & post-hooks on-run-start & on-run-end hooks pre-hooks & post-hooks on-run-start & on-run-end hooks Configure these in your dbt_project.yml file. ```dbt_project.yml```",
+  "section_type": "guide",
+  "source_system": "dbt",
+  "heading_depth": 2,
+  "chunk_position": 0.7778,
+  "url": "https://docs.getdbt.com/docs/build/seeds",
+  "url_depth": 3,
+  "has_code_block": true,
+  "has_table": false,
+  "doc_length_tokens": 297,
+  "last_updated": null,
+  "parent_doc_id": "seeds_40653c6bab9c"
+}

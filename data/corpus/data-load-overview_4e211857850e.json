@@ -1,0 +1,16 @@
+{
+  "doc_id": "data-load-overview_4e211857850e",
+  "title": "DML error logging usage notes \u00b6",
+  "content": "The following usage notes apply when error logging is turned on for a table: Only errors directly related to the base table are logged. The following types of errors are logged: NOT NULL table constraint violations. Type conversion errors that occur when attempting to convert a value from to the base table column. Incompatible precision and scale values. Incompatible length for string and binary types. Some expression evaluation failures, such as division by zero or PARSE_JSON function failures. Multi-table INSERT and CREATE TABLE \u2026 AS SELECT (CTAS) statements run normally. They fail on DML\nerrors and don\u2019t log them. If you try to run a COPY INTO statement on a table with error logging enabled, the Error logging is not supported in statement 'COPY INTO' error is returned at compilation time. Errors that aren\u2019t supported by DML error logging cause the DML operation to fail directly. If a SQL statement results in a compilation error, the operation ends and no errors are logged in the\nerror table. Failures that occur in other ingestion paths, such as COPY and Snowpipe, aren\u2019t logged in error tables.\nFor Snowpipe Streaming high-performance error logging, see Error logging in Snowpipe Streaming with high-performance architecture . The following are considerations related to DML error logging and performance: When DML error logging is enabled for a base table, and there are no errors in a DML statement that is run on the\nbase table, no performance difference or very little performance difference is expected. When DML error logging is enabled for a base table, and there are errors in a DML statement that is run on the\nbase table, additional time is required to complete the DML statement because the error information is inserted into\nthe error table. When a base table with an associated error table is cloned, the behavior is as follows: The base table\u2019s schema and content are cloned. The error table\u2019s content isn\u2019t cloned The cloned base table has the ERROR_LOGGING property turned on, which implicitly creates an empty error",
+  "section_type": "guide",
+  "source_system": "snowflake",
+  "heading_depth": 3,
+  "chunk_position": 0.8333,
+  "url": "https://docs.snowflake.com/en/user-guide/data-load-overview",
+  "url_depth": 3,
+  "has_code_block": false,
+  "has_table": false,
+  "doc_length_tokens": 337,
+  "last_updated": null,
+  "parent_doc_id": "data-load-overview_a76b77c2f1e9"
+}

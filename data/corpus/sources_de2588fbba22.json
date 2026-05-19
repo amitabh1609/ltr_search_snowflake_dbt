@@ -1,0 +1,16 @@
+{
+  "doc_id": "sources_de2588fbba22",
+  "title": "Testing and documenting sources \u200b",
+  "content": "You can also: Add data tests to sources Add descriptions to sources, that get rendered as part of your documentation site Add data tests to sources Add descriptions to sources, that get rendered as part of your documentation site These should be familiar concepts if you've already added data tests and descriptions to your models (if not check out the guides on testing and documentation ). ```sources : - name : jaffle_shop description : This is a replica of the Postgres database used by our app tables : - name : orders database : raw description : > One record per order. Includes cancelled and deleted orders. columns : - name : id description : Primary key of the orders table data_tests : - unique - not_null - name : status description : Note that the status can change over time - name : ... - name : ...``` ```sources : - name : jaffle_shop description : This is a replica of the Postgres database used by our app tables : - name : orders database : raw description : > One record per order. Includes cancelled and deleted orders. columns : - name : id description : Primary key of the orders table data_tests : - unique - not_null - name : status description : Note that the status can change over time - name : ... - name : ...``` You can find more details on the available properties for sources in the reference section .",
+  "section_type": "guide",
+  "source_system": "dbt",
+  "heading_depth": 3,
+  "chunk_position": 0.3333,
+  "url": "https://docs.getdbt.com/docs/build/sources",
+  "url_depth": 3,
+  "has_code_block": true,
+  "has_table": false,
+  "doc_length_tokens": 248,
+  "last_updated": null,
+  "parent_doc_id": "sources_1373c9f830d5"
+}

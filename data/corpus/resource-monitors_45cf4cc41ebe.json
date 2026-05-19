@@ -1,0 +1,16 @@
+{
+  "doc_id": "resource-monitors_45cf4cc41ebe",
+  "title": "Modifying a resource monitor \u00b6",
+  "content": ". Check the resource_monitor column for my_rm : Copy code Expand code block SHOW WAREHOUSES ; Show less See more Scroll to top Returns the following results: Expand code block +--------+-----------+----------+---------+---------+--------+------------+------------+--------------+-------------+-----------+--------------+-----------+-------+-------------------------------+-------------------------------+-------------------------------+--------------+---------+------------------+---------+----------+--------+-----------+------------+--------+-----------------+ | name | state | type | size | running | queued | is_default | is_current | auto_suspend | auto_resume | available | provisioning | quiescing | other | created_on | resumed_on | updated_on | owner | comment | resource_monitor | actives | pendings | failed | suspended | uuid | budget | owner_role_type | |--------+-----------+----------+---------+---------+--------+------------+------------+--------------+-------------+-----------+--------------+-----------+-------+-------------------------------+-------------------------------+-------------------------------+--------------+---------+------------------+---------+----------+--------+-----------+------------+--------+-----------------| | MY_WH1 | STARTED | STANDARD | X - Small | 0 | 0 | N | N | 600 | true | | | | | 2024 - 01 - 17 14 : 37 : 36.223 - 0800 | 2024 - 01 - 17 14 : 37 : 36.325 - 0800 | 2024 - 01 - 17 14 : 47 : 49.854 - 0800 | MY_ROLE | | null | 0 | 0 | 0 | 1 | 1222706972 | NULL | ROLE | | MY_WH2 | SUSPENDED | STANDARD | X - Small | 0 | 0 | N | Y | 600 | true | | | | | 2023 - 12 - 20 13 : 50 : 50.972 - 0800 | 2024 - 01 - 17 14 : 28 : 39.170 - 0800 | 2024 - 01 - 17 14 : 37 : 57.560 - 0800 | ACCOUNTADMIN | | MY_RM | 0 | 0 | 0 | 1 | 1222706948 | NULL | ROLE | | MY_WH3 | SUSPENDED | STANDARD | Small | 0 | 0 | N | N | 600 | true | | | | | 2024 - 01 - 17 14 : 26 : 26.911 - 0800 | 2024 - 01 - 17 14 : 33 : 39.260 - 0800 | 2024 - 01 - 17 14 : 38 : 31.192 - 0800 | ACCOUNTADMIN | | MY_RM | 0 | 0 | 0 | 2 | 1222706960 | NULL | ROLE | +--------+-----------+----------+---------+---------+--------+------------+------------+--------------+-------------+-----------+--------------+-----------+-------+-------------------------------+-------------------------------+-------------------------------+--------------+---------+------------------+---------+----------+--------+-----------+------------+--------+-----------------+ Show less See more Scroll to top Resource monitor my_rm is monitoring two warehouses my_wh2 and my_wh3",
+  "section_type": "guide",
+  "source_system": "snowflake",
+  "heading_depth": 2,
+  "chunk_position": 0.7358,
+  "url": "https://docs.snowflake.com/en/user-guide/resource-monitors",
+  "url_depth": 3,
+  "has_code_block": false,
+  "has_table": false,
+  "doc_length_tokens": 358,
+  "last_updated": null,
+  "parent_doc_id": "resource-monitors_b5d67d8bad28"
+}

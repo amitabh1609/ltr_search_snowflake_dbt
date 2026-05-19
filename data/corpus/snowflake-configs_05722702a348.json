@@ -1,0 +1,16 @@
+{
+  "doc_id": "snowflake-configs_05722702a348",
+  "title": "Temporary tables \u200b",
+  "content": "To save compile time and avoid the database write step initiated by a temporary table, incremental table merges for Snowflake prefer to utilize a view rather than a temporary table . ```view``` ```temporary table``` Sometimes a temporary table achieves results faster or more safely. You can opt in to temporary or transient tables for incremental builds by using the tmp_relation_type configuration  This is defined as part of the model configuration. ```tmp_relation_type``` To guarantee accuracy, an incremental model using the delete+insert strategy with a unique_key defined requires a temporary table; trying to change this to a view will result in an error. ```delete+insert``` ```unique_key``` tmp_relation_type accepts these values: ```tmp_relation_type``` view (default): Skips intermediate step of creating a temporary physical table for the tmp relation; fastest but not suitable for all strategies. table : A session-scoped temporary table; not visible in the Snowflake catalog and isolated per session. transient : A transient table; persists in the catalog, enabling Snowflake native lineage tracking , while avoiding the 7-day fail-safe storage costs of permanent tables. Note: This value is distinct from the separate model-level transient config described later, which controls the final model relation. view (default): Skips intermediate step of creating a temporary physical table for the tmp relation; fastest but not suitable for all strategies. ```view``` table : A session-scoped temporary table; not visible in the Snowflake catalog and isolated per session. ```table``` transient : A transient table; persists in the catalog, enabling Snowflake native lineage tracking , while avoiding the 7-day fail-safe storage costs of permanent tables. Note: This value is distinct from the separate model-level transient config described later, which controls the final model relation. ```transient``` ```transient``` Defined in the project YAML: ```name : my_project ... models : <resource-path> : +tmp_relation_type : table | view | transient ## If not defined, view is the default.``` ```name : my_project ... models : <resource-path> : +tmp_relation_type : table | view | transient ## If not defined, view is the default.``` In the configuration format for the model SQL file: ```{{ config ( tmp_relation_type = \"table | view | transient\" , -- If not defined, view is the default. ) }}``` ```{{ config ( tmp_relation_type = \"table | view | transient\" , -- If not defined, view is the default",
+  "section_type": "reference",
+  "source_system": "dbt",
+  "heading_depth": 2,
+  "chunk_position": 0.3871,
+  "url": "https://docs.getdbt.com/reference/resource-configs/snowflake-configs",
+  "url_depth": 3,
+  "has_code_block": true,
+  "has_table": false,
+  "doc_length_tokens": 376,
+  "last_updated": null,
+  "parent_doc_id": "snowflake-configs_630692246a83"
+}

@@ -1,0 +1,16 @@
+{
+  "doc_id": "data-tests_54ad206711d8",
+  "title": "Generic data tests \u200b",
+  "content": "Certain data tests are generic: they can be reused over and over again. A generic data test is defined in a test block, which contains a parameterized query and accepts arguments. It might look like: ```test``` ```{ % test not_null ( model , column_name ) % } select * from {{ model }} where {{ column_name }} is null { % endtest % }``` ```{ % test not_null ( model , column_name ) % } select * from {{ model }} where {{ column_name }} is null { % endtest % }``` You'll notice that there are two arguments, model and column_name , which are then templated into the query. This is what makes the data test \"generic\": it can be defined on as many columns as you like, across as many models as you like, and dbt will pass the values of model and column_name accordingly. Once that generic test has been defined, it can be added as a property on any existing model (or source, seed, or snapshot). These properties are added in .yml files in the same directory as your resource. ```model``` ```column_name``` ```model``` ```column_name``` ```.yml``` If this is your first time working with adding properties to a resource, check out the docs on declaring properties . Out of the box, dbt ships with four generic data tests already defined: unique , not_null , accepted_values , and relationships . Here's a full example using those tests on an orders model: ```unique``` ```not_null``` ```accepted_values``` ```relationships``` ```orders``` ```models : - name : orders columns : - name : order_id data_tests : - unique - not_null - name : status data_tests : - accepted_values : arguments : # available in v1.10.5 and higher. Older versions can set the <argument_name> as the top-level property. values : [ 'placed' , 'shipped' , 'completed' , 'returned' ] - name : customer_id data_tests : - relationships : arguments : to : ref('customers') field : id``` ```models : - name : orders columns : - name : order_id data_tests : - unique - not_null - name : status data_tests : - accepted_values : arguments : # available in v1.10.5 and higher. Older versions can set the <argument_name> as the top-level property",
+  "section_type": "guide",
+  "source_system": "dbt",
+  "heading_depth": 2,
+  "chunk_position": 0.2667,
+  "url": "https://docs.getdbt.com/docs/build/data-tests",
+  "url_depth": 3,
+  "has_code_block": true,
+  "has_table": false,
+  "doc_length_tokens": 366,
+  "last_updated": null,
+  "parent_doc_id": "data-tests_8e5f6a1c2a0c"
+}

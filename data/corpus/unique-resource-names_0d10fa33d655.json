@@ -1,0 +1,16 @@
+{
+  "doc_id": "unique-resource-names_0d10fa33d655",
+  "title": "Was this page helpful?",
+  "content": "This site is protected by reCAPTCHA and the Google Privacy Policy and Terms of Service apply.",
+  "section_type": "faq",
+  "source_system": "dbt",
+  "heading_depth": 2,
+  "chunk_position": 0.6667,
+  "url": "https://docs.getdbt.com/faqs/Project/unique-resource-names",
+  "url_depth": 3,
+  "has_code_block": false,
+  "has_table": false,
+  "doc_length_tokens": 16,
+  "last_updated": null,
+  "parent_doc_id": "unique-resource-names_0d4ed6571753"
+}

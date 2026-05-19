@@ -1,0 +1,16 @@
+{
+  "doc_id": "materializations_86ef5ca0ab5b",
+  "title": "Materialized View \u200b",
+  "content": "fewer configuration options available; see your database platform's docs for more details Materialized views may not be supported by every database platform Cons: Due to the fact that materialized views are more complex database objects, database platforms tend to have\nfewer configuration options available; see your database platform's docs for more details Materialized views may not be supported by every database platform Due to the fact that materialized views are more complex database objects, database platforms tend to have\nfewer configuration options available; see your database platform's docs for more details Materialized views may not be supported by every database platform Due to the fact that materialized views are more complex database objects, database platforms tend to have\nfewer configuration options available; see your database platform's docs for more details Materialized views may not be supported by every database platform Advice: Consider materialized views for use cases where incremental models are sufficient, but you would like the data platform to manage the incremental logic and refresh. Advice: Consider materialized views for use cases where incremental models are sufficient, but you would like the data platform to manage the incremental logic and refresh. Consider materialized views for use cases where incremental models are sufficient, but you would like the data platform to manage the incremental logic and refresh. Consider materialized views for use cases where incremental models are sufficient, but you would like the data platform to manage the incremental logic and refresh.",
+  "section_type": "guide",
+  "source_system": "dbt",
+  "heading_depth": 3,
+  "chunk_position": 0.625,
+  "url": "https://docs.getdbt.com/docs/build/materializations",
+  "url_depth": 3,
+  "has_code_block": false,
+  "has_table": false,
+  "doc_length_tokens": 242,
+  "last_updated": null,
+  "parent_doc_id": "materializations_303aab121b77"
+}

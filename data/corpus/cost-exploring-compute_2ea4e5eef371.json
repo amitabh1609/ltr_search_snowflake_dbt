@@ -1,0 +1,16 @@
+{
+  "doc_id": "cost-exploring-compute_2ea4e5eef371",
+  "title": "General cost views \u00b6",
+  "content": "The following views contain information related to the compute costs of all Snowflake features. You can focus on a particular feature by filtering on the service_type column. ```service_type``` For additional views that focus on the cost of a specific feature, see Feature-specific cost views . View Compute resource Description Schema METERING_DAILY_HISTORY Warehouses Serverless Cloud Services Openflow runtimes Credits consumed by all compute resources (warehouses, serverless, cloud services and Openflow) in a given day. Can be used to determine whether cloud services compute costs were actually billed for a specific day (that is, cloud services credit\nconsumption exceeded 10% of warehouse consumption). ORGANIZATION_USAGE ACCOUNT_USAGE METERING_HISTORY Warehouses Serverless Cloud Services Openflow runtimes Credits consumed by warehouses, cloud services, serverless, and Openflow features on an hourly basis. To see how many credits an individual\nwarehouse is consuming, query the WAREHOUSE_METERING_HISTORY view. ACCOUNT_USAGE USAGE_IN_CURRENCY_DAILY Warehouses Serverless Cloud Services Daily credit consumption by all compute resources along with the cost of that usage in the organization\u2019s currency. ORGANIZATION_USAGE Warehouses Serverless Cloud Services Openflow runtimes Credits consumed by all compute resources (warehouses, serverless, cloud services and Openflow) in a given day. Can be used to determine whether cloud services compute costs were actually billed for a specific day (that is, cloud services credit\nconsumption exceeded 10% of warehouse consumption). ORGANIZATION_USAGE ACCOUNT_USAGE Warehouses Serverless Cloud Services Openflow runtimes Credits consumed by warehouses, cloud services, serverless, and Openflow features on an hourly basis. To see how many credits an individual\nwarehouse is consuming, query the WAREHOUSE_METERING_HISTORY view. Warehouses Serverless Cloud Services",
+  "section_type": "guide",
+  "source_system": "snowflake",
+  "heading_depth": 3,
+  "chunk_position": 0.2,
+  "url": "https://docs.snowflake.com/en/user-guide/cost-exploring-compute",
+  "url_depth": 3,
+  "has_code_block": true,
+  "has_table": false,
+  "doc_length_tokens": 253,
+  "last_updated": null,
+  "parent_doc_id": "cost-exploring-compute_3adfcdc7b0e3"
+}

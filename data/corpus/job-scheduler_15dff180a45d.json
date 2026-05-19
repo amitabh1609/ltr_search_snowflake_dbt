@@ -1,0 +1,16 @@
+{
+  "doc_id": "job-scheduler_15dff180a45d",
+  "title": "Scheduler queue \u200b",
+  "content": "The scheduler queues a deployment job to be processed when it's triggered to run by a set schedule , a job completed , an API call, or manual action. Before the job starts executing, the scheduler checks these conditions to determine if the run can start executing: Is there a run slot that's available on the account for use? \u2014 If all run slots are occupied, the queued run will wait. The wait time is displayed in dbt . If there are long wait times, upgrading to an Enterprise-tier plan can provide more run slots and allow for higher job concurrency. Does this same job have a run already in progress? \u2014 The scheduler executes distinct runs of the same dbt job serially to avoid model build collisions. If there's a job already running, the queued job will wait, and the wait time will be displayed in dbt . Is there a run slot that's available on the account for use? \u2014 If all run slots are occupied, the queued run will wait. The wait time is displayed in dbt . If there are long wait times, upgrading to an Enterprise-tier plan can provide more run slots and allow for higher job concurrency. Is there a run slot that's available on the account for use? \u2014 If all run slots are occupied, the queued run will wait. The wait time is displayed in dbt . If there are long wait times, upgrading to an Enterprise-tier plan can provide more run slots and allow for higher job concurrency. Does this same job have a run already in progress? \u2014 The scheduler executes distinct runs of the same dbt job serially to avoid model build collisions. If there's a job already running, the queued job will wait, and the wait time will be displayed in dbt . Does this same job have a run already in progress? \u2014 The scheduler executes distinct runs of the same dbt job serially to avoid model build collisions. If there's a job already running, the queued job will wait, and the wait time will be displayed in dbt . If there is an available run slot and there isn't an actively running instance of the job, the scheduler will prepare the job to run in your cloud data platform. This prep involves readying a Kubernetes pod with the right version of dbt installed, setting environment variables, loading data platform credentials, and Git provider authorization, amongst other environment-setting tasks. The time it takes to prepare the job is displayed as Prep time in the UI.",
+  "section_type": "guide",
+  "source_system": "dbt",
+  "heading_depth": 2,
+  "chunk_position": 0.2,
+  "url": "https://docs.getdbt.com/docs/deploy/job-scheduler",
+  "url_depth": 3,
+  "has_code_block": false,
+  "has_table": false,
+  "doc_length_tokens": 428,
+  "last_updated": null,
+  "parent_doc_id": "job-scheduler_079156bbc40a"
+}

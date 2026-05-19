@@ -1,0 +1,16 @@
+{
+  "doc_id": "seed-configs_9f1956e280aa",
+  "title": "Apply the schema configuration to all seeds \u200b",
+  "content": "```schema``` To apply a configuration to all seeds, including those in any installed packages , nest the configuration directly under the seeds key: ```seeds``` ```seeds : +schema : seed_data``` ```seeds : +schema : seed_data```",
+  "section_type": "reference",
+  "source_system": "dbt",
+  "heading_depth": 4,
+  "chunk_position": 0.4444,
+  "url": "https://docs.getdbt.com/reference/seed-configs",
+  "url_depth": 2,
+  "has_code_block": true,
+  "has_table": false,
+  "doc_length_tokens": 34,
+  "last_updated": null,
+  "parent_doc_id": "seed-configs_6f80eb016df7"
+}

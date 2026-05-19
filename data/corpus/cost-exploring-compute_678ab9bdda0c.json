@@ -1,0 +1,16 @@
+{
+  "doc_id": "cost-exploring-compute_678ab9bdda0c",
+  "title": "Example queries \u00b6",
+  "content": "by Cortex Agents Query: Credit consumption by Cortex Agents Query: Credit consumption by Cortex Analyst Query: Credit consumption by Cortex Analyst Query: Credit consumption by Cortex Fine-tuning Query: Credit consumption by Cortex Fine-tuning Query: Credit consumption by Cortex functions Query: Credit consumption by Cortex functions query Query: Credit consumption by Cortex functions Query: Credit consumption by Cortex functions query Query: Daily credit consumption by Cortex Search Query: Credit consumption by Cortex Search serving Query: Daily credit consumption by Cortex Search Query: Credit consumption by Cortex Search serving Query: Credit consumption by Document AI Query: Credit consumption by Document AI Query: Credit consumption by Snowflake Intelligence Query: Credit consumption by Snowflake Intelligence Query: Hourly credit consumption by notebooks Query: Cost to run a specific notebook Query: Total compute pool cost per notebook Query: Identify users who ran a specific notebook Query: Hourly credit consumption by notebooks Query: Cost to run a specific notebook Query: Total compute pool cost per notebook Query: Identify users who ran a specific notebook",
+  "section_type": "guide",
+  "source_system": "snowflake",
+  "heading_depth": 3,
+  "chunk_position": 0.2917,
+  "url": "https://docs.snowflake.com/en/user-guide/cost-exploring-compute",
+  "url_depth": 3,
+  "has_code_block": false,
+  "has_table": false,
+  "doc_length_tokens": 167,
+  "last_updated": null,
+  "parent_doc_id": "cost-exploring-compute_3adfcdc7b0e3"
+}

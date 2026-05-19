@@ -1,0 +1,16 @@
+{
+  "doc_id": "cost-exploring-compute_4968a2142ce0",
+  "title": "Example queries \u00b6",
+  "content": ". Query: Billed cloud services Query: Total cloud services cost by type of query Query: Cloud services cost for queries of a given type Query: Warehouses with high cloud services usage Query: Cloud services cost sorted by portion of query time Query: Billed cloud services Query: Total cloud services cost by type of query Query: Cloud services cost for queries of a given type Query: Warehouses with high cloud services usage Query: Cloud services cost sorted by portion of query time Query: Automatic Clustering cost history (by day, by object) Query: Automatic Clustering History & m-day average Query: Automatic Clustering cost history (by day, by object) Query: Automatic Clustering History & m-day average Query: Search Optimization cost history (by day, by object) Query: Search Optimization History & m-day average Query: Search Optimization cost history (by day, by object) Query: Search Optimization History & m-day average Query: Materialized Views cost history (by day, by object) Query: Materialized Views History & m-day average Query: Materialized Views cost history (by day, by object) Query: Materialized Views History & m-day average Query: Query Acceleration Service cost by warehouse Query: Query Acceleration Service cost by warehouse Query: Cumulative usage of data ingest (Snowpipe and \u201cCopy\u201d) Query: Snowpipe cost history (by day, by object) Query: Snowpipe History & m-day average Query: Cumulative usage of data ingest (Snowpipe and \u201cCopy\u201d) Query: Snowpipe cost history (by day, by object) Query: Snowpipe History & m-day average Query: Snowpipe Streaming cost Query: Snowpipe Streaming cost Query: Total serverless alert cost Query: Total serverless alert cost Query: Total serverless task cost Query: Total serverless task cost Query: Account replication cost Query: Database replication cost history (by day, by object) Query: Database replication History & m-day average Query: Account replication cost Query: Database replication cost history (by day, by object) Query: Database replication History & m-day average Query: Credit consumption by partner tools Query: Credit consumption by partner tools Query: Credit consumption by hybrid tables Query: Credit consumption by hybrid tables Query: Credit consumption by Cortex Agents Query: Credit consumption by Cortex Agents Query: Credit consumption by Cortex Analyst Query: Credit consumption by Cortex Analyst Query: Credit consumption by Cortex Fine-tuning Query: Credit consumption by Cortex Fine-tuning Query: Credit consumption by Cortex functions Query: Credit consumption",
+  "section_type": "guide",
+  "source_system": "snowflake",
+  "heading_depth": 3,
+  "chunk_position": 0.2833,
+  "url": "https://docs.snowflake.com/en/user-guide/cost-exploring-compute",
+  "url_depth": 3,
+  "has_code_block": false,
+  "has_table": false,
+  "doc_length_tokens": 374,
+  "last_updated": null,
+  "parent_doc_id": "cost-exploring-compute_3adfcdc7b0e3"
+}

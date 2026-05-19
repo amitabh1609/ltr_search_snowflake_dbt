@@ -1,0 +1,16 @@
+{
+  "doc_id": "credits_4cedb300e27c",
+  "title": "How are costs incurred? \u00b6",
+  "content": "The total cost of using Snowflake is the aggregate of the cost of using data transfer, storage, and compute resources. Snowflake\u2019s\ninnovative cloud architecture separates the cost of accomplishing any task into one of these\nusage types. Using compute resources within Snowflake consumes Snowflake credits. The billed cost of using compute resources is\ncalculated by multiplying the number of consumed credits by the price of a credit. For the current price of a credit, see the Snowflake Pricing Guide . There are three types of compute resources that consume credits within Snowflake: Virtual Warehouse Compute : Virtual warehouses are user-managed compute resources that consume\ncredits when loading data, executing queries, and performing other DML operations. Because Snowflake utilizes per-second billing (with a\n60-second minimum each time the warehouse starts), warehouses are billed only for the credits they actually consume when they are\nactively working. Serverless Compute : There are Snowflake features such as Search Optimization and Snowpipe that use Snowflake-managed compute\nresources rather than virtual warehouses. To minimize cost, these serverless compute resources are automatically resized and scaled\nup or down by Snowflake as required for each workload. Cloud Services Compute : The cloud services layer of the Snowflake architecture consumes credits as it performs behind-the-scenes\ntasks such as authentication, metadata management, and access control. Usage of the cloud services layer is charged only if the daily\nconsumption of cloud services resources exceeds 10% of the daily warehouse usage. Virtual Warehouse Compute : Virtual warehouses are user-managed compute resources that consume\ncredits when loading data, executing queries, and performing other DML operations. Because Snowflake utilizes per-second billing (with a\n60-second minimum each time the warehouse starts), warehouses are billed only for the credits they actually consume when they are\nactively working. Serverless Compute : There are Snowflake features such as Search Optimization and Snowpipe that use Snowflake-managed compute\nresources rather than virtual warehouses. To minimize cost, these serverless compute resources are automatically resized and scaled\nup or down by Snowflake as required for each workload. Cloud Services Compute : The cloud services layer of the Snowflake architecture consumes credits as it performs behind-the-scenes",
+  "section_type": "guide",
+  "source_system": "snowflake",
+  "heading_depth": 2,
+  "chunk_position": 0.5,
+  "url": "https://docs.snowflake.com/en/user-guide/credits",
+  "url_depth": 3,
+  "has_code_block": false,
+  "has_table": false,
+  "doc_length_tokens": 353,
+  "last_updated": null,
+  "parent_doc_id": "credits_704ffa143180"
+}

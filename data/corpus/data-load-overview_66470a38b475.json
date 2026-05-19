@@ -1,0 +1,16 @@
+{
+  "doc_id": "data-load-overview_66470a38b475",
+  "title": "Log errors when inserting rows from one table into another table \u00b6",
+  "content": "were logged: Copy code Expand code block SELECT * FROM ERROR_TABLE ( dml_error_logging_target ) ; Show less See more Scroll to top Expand code block +-------------------------------+--------------------------------------+------------+----------------------------------------+-------------+ | TIMESTAMP | QUERY_ID | ERROR_CODE | ERROR_METADATA | ERROR_DATA | |-------------------------------+--------------------------------------+------------+----------------------------------------+-------------| | 2026 - 03 - 12 12 : 25 : 56.297 - 0700 | 01c2fc0d - 000e - 6696 - 0000 - 76b90170b64a | 100051 | { | { | | | | | \"error_code\" : 100051 , | \"COL1\" : [ | | | | | \"error_message\" : \"Division by zero\" , | 1 , | | | | | \"error_source\" : \"COL1\" , | 0 | | | | | \"sql_state\" : \"22012\" | ] | | | | | } | } | +-------------------------------+--------------------------------------+------------+----------------------------------------+-------------+ Show less See more Scroll to top Create a source table and insert values: Copy code Expand code block CREATE TABLE dml_error_logging_source ( col1 INT ) ; INSERT INTO dml_error_logging_source VALUES ( 1 ) , ( 0 ) , ( - 1 ) ; Show less See more Scroll to top Create a source table and insert values: ```CREATE TABLE dml_error_logging_source ( col1 INT ) ; INSERT INTO dml_error_logging_source VALUES ( 1 ) , ( 0 ) , ( - 1 ) ;``` Create a target table with the same definition as the source table: Copy code Expand code block CREATE TABLE dml_error_logging_target ( col1 INT ) ; Show less See more Scroll to top Create a target table with the same definition as the source table: ```CREATE TABLE dml_error_logging_target ( col1 INT ) ;``` Turn on DML error logging on the dml_error_logging_target table: Copy code Expand code block ALTER TABLE dml_error_logging_target SET ERROR_LOGGING = true ; Show less See more Scroll to top Turn on DML error logging on the dml_error_logging_target table: ```dml_error_logging_target``` ```ALTER TABLE dml_error_logging_target SET ERROR_LOGGING = true ;``` Insert values into the target table by querying the source table so that one of the inserts",
+  "section_type": "guide",
+  "source_system": "snowflake",
+  "heading_depth": 4,
+  "chunk_position": 0.6083,
+  "url": "https://docs.snowflake.com/en/user-guide/data-load-overview",
+  "url_depth": 3,
+  "has_code_block": true,
+  "has_table": false,
+  "doc_length_tokens": 324,
+  "last_updated": null,
+  "parent_doc_id": "data-load-overview_a76b77c2f1e9"
+}

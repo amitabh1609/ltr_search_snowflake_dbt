@@ -1,0 +1,16 @@
+{
+  "doc_id": "config_a1abc854c20b",
+  "title": "About config variable",
+  "content": "The config variable exists to handle end-user configuration for custom materializations . Configs like unique_key can be implemented using the config variable in your own materializations. ```config``` ```unique_key``` ```config``` For example, code in the incremental materialization like this: ```incremental``` ```{% materialization incremental, default -%} {%- set unique_key = config.get('unique_key') -%} ...``` ```{% materialization incremental, default -%} {%- set unique_key = config.get('unique_key') -%} ...``` is responsible for handling model code that looks like this: ```{{ config( materialized='incremental', unique_key='id' ) }}``` ```{{ config( materialized='incremental', unique_key='id' ) }}``` Review Model configurations for examples and more information on valid arguments.",
+  "section_type": "reference",
+  "source_system": "dbt",
+  "heading_depth": 1,
+  "chunk_position": 0.1429,
+  "url": "https://docs.getdbt.com/reference/dbt-jinja-functions/config",
+  "url_depth": 3,
+  "has_code_block": true,
+  "has_table": false,
+  "doc_length_tokens": 96,
+  "last_updated": null,
+  "parent_doc_id": "config_b063c577c789"
+}

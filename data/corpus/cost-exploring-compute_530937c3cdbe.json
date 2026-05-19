@@ -1,0 +1,16 @@
+{
+  "doc_id": "cost-exploring-compute_530937c3cdbe",
+  "title": "Compute for warehouses \u00b6",
+  "content": "This query shows the total credit consumption on an hourly basis to help understand consumption trends (peaks, valleys) over the past m\ndays. This helps identify times of day when there are spikes in consumption. ```SELECT start_time , warehouse_name , credits_used_compute FROM snowflake . account_usage . warehouse_metering_history WHERE start_time > = DATEADD ( day , - m , CURRENT_TIMESTAMP ( ) ) AND warehouse_id > 0 -- Skip pseudo-VWs such as \"CLOUD_SERVICES_ONLY\" ORDER BY 1 DESC , 2 ; -- by hour SELECT DATE_PART ( 'HOUR' , start_time ) AS start_hour , warehouse_name , AVG ( credits_used_compute ) AS credits_used_compute_avg FROM snowflake . account_usage . warehouse_metering_history WHERE start_time > = DATEADD ( day , - m , CURRENT_TIMESTAMP ( ) ) AND warehouse_id > 0 -- Skip pseudo-VWs such as \"CLOUD_SERVICES_ONLY\" GROUP BY 1 , 2 ORDER BY 1 , 2 ;``` This query shows the total credit consumption for each warehouse over a specific time period. This helps identify warehouses that are\nconsuming more credits than others and specific warehouses that are consuming more credits than anticipated. ```-- Credits used (all time = past year) SELECT warehouse_name , SUM ( credits_used_compute ) AS credits_used_compute_sum FROM snowflake . account_usage . warehouse_metering_history GROUP BY 1 ORDER BY 2 DESC ; -- Credits used (past N days/weeks/months) SELECT warehouse_name , SUM ( credits_used_compute ) AS credits_used_compute_sum FROM snowflake . account_usage . warehouse_metering_history WHERE start_time > = DATEADD ( day , - m , CURRENT_TIMESTAMP ( ) ) GROUP BY 1 ORDER BY 2 DESC ;``` This query returns the daily average credit consumption grouped by week and warehouse. It can be used to identify anomalies in credit\nconsumption for warehouses across weeks from the past year. ```WITH cte_date_wh AS ( SELECT TO_DATE ( start_time ) AS start_date , warehouse_name , SUM ( credits_used ) AS credits_used_date_wh FROM snowflake . account_usage . warehouse_metering_history GROUP BY start_date , warehouse_name ) SELECT start_date , warehouse_name , credits_used_date_wh , AVG ( credits_used_date_wh ) OVER ( PARTITION BY warehouse_name ORDER BY start_date ROWS m PRECEDING ) AS credits_used_m_day_avg , 100.0 * ( ( credits_used_date_wh / credits_used_m_day_avg ) - 1 ) AS pct_over_to_m_day_average FROM cte_date_wh QUALIFY credits_used_date_wh > 100 -- Minimum N=100 credits AND pct_over_to_m_day_average > = 0.5 -- Minimum 50% increase over past m day average ORDER BY pct_over_to_m_day_average DESC ;```",
+  "section_type": "guide",
+  "source_system": "snowflake",
+  "heading_depth": 4,
+  "chunk_position": 0.3,
+  "url": "https://docs.snowflake.com/en/user-guide/cost-exploring-compute",
+  "url_depth": 3,
+  "has_code_block": true,
+  "has_table": false,
+  "doc_length_tokens": 384,
+  "last_updated": null,
+  "parent_doc_id": "cost-exploring-compute_3adfcdc7b0e3"
+}

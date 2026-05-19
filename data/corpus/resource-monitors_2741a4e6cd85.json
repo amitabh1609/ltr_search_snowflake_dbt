@@ -1,0 +1,16 @@
+{
+  "doc_id": "resource-monitors_2741a4e6cd85",
+  "title": "Modifying a resource monitor \u00b6",
+  "content": ". ```my_rm``` ```my_wh2``` ```my_wh3``` Remove the resource monitor for both warehouses by executing the following statements: Copy code Expand code block ALTER WAREHOUSE my_wh2 UNSET RESOURCE_MONITOR ; ALTER WAREHOUSE my_wh3 UNSET RESOURCE_MONITOR ; Show less See more Scroll to top Remove the resource monitor for both warehouses by executing the following statements: ```ALTER WAREHOUSE my_wh2 UNSET RESOURCE_MONITOR ; ALTER WAREHOUSE my_wh3 UNSET RESOURCE_MONITOR ;``` Change the resource monitor to monitor the account by executing the following statement: Copy code Expand code block ALTER ACCOUNT my_account SET RESOURCE_MONITOR = my_rm ; Show less See more Scroll to top Change the resource monitor to monitor the account by executing the following statement: ```ALTER ACCOUNT my_account SET RESOURCE_MONITOR = my_rm ;``` Note If a resource monitor has a customized schedule, you cannot change the schedule back to the default. You must drop the monitor and",
+  "section_type": "guide",
+  "source_system": "snowflake",
+  "heading_depth": 2,
+  "chunk_position": 0.767,
+  "url": "https://docs.snowflake.com/en/user-guide/resource-monitors",
+  "url_depth": 3,
+  "has_code_block": true,
+  "has_table": false,
+  "doc_length_tokens": 142,
+  "last_updated": null,
+  "parent_doc_id": "resource-monitors_b5d67d8bad28"
+}

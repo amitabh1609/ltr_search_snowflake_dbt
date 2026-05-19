@@ -1,0 +1,16 @@
+{
+  "doc_id": "tasks-intro_39defd81c231",
+  "title": "Examples: Set up the service user and team role \u00b6",
+  "content": "Using the admin role, set up a service user to be used for the task. The following example creates a service user named task_user : Copy code Expand code block USE ROLE ACCOUNTADMIN ; CREATE USER task_user ; Show less See more Scroll to top Create a task role, and then grant it to the service user: Copy code Expand code block CREATE ROLE task_role ; GRANT ROLE task_role to USER task_user ; Show less See more Scroll to top Allow the task role to run queries on behalf of the team user role: Copy code Expand code block GRANT IMPERSONATE ON USER task_user TO ROLE task_role ; Show less See more Scroll to top Grant appropriate privileges to the task role. Copy code Expand code block USE ROLE ACCOUNTADMIN ; -- Grant the team role the privileges to create tasks in a specific schema GRANT CREATE TASK ON SCHEMA schema1 TO ROLE task_role ; -- Grant the team role the privileges to use a specific warehouse GRANT USAGE ON WAREHOUSE warehouse1 TO ROLE task_role ; -- Grant the team role the privileges to run tasks on a serverless compute model GRANT EXECUTE MANAGED TASK ON ACCOUNT TO ROLE task_role ; Show less See more Scroll to top Using the admin role, set up a service user to be used for the task. The following example creates a service user named task_user : Copy code Expand code block USE ROLE ACCOUNTADMIN ; CREATE USER task_user ; Show less See more Scroll to top Using the admin role, set up a service user to be used for the task. The following example creates a service user named task_user : ```task_user``` ```USE ROLE ACCOUNTADMIN ; CREATE USER task_user ;``` Create a task role, and then grant it to the service user: Copy code Expand code block CREATE ROLE task_role ; GRANT ROLE task_role to USER task_user ; Show less See more Scroll to top Create a task role, and then grant it to the service user: ```CREATE ROLE task_role ; GRANT ROLE task_role to USER task_user ;``` Allow the task role to run queries on behalf of the team user role: Copy code Expand code block GRANT IMPERSONATE ON USER task_user TO ROLE task_role ; Show less See more Scroll to top Allow the task role to run queries on behalf of the team user role: ```GRANT IMPERSONATE ON USER task_user TO ROLE task_role ;``` Grant appropriate privileges to the task role",
+  "section_type": "guide",
+  "source_system": "snowflake",
+  "heading_depth": 4,
+  "chunk_position": 0.875,
+  "url": "https://docs.snowflake.com/en/user-guide/tasks-intro",
+  "url_depth": 3,
+  "has_code_block": true,
+  "has_table": false,
+  "doc_length_tokens": 410,
+  "last_updated": null,
+  "parent_doc_id": "tasks-intro_22cdaf82db39"
+}

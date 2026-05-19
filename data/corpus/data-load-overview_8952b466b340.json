@@ -1,0 +1,16 @@
+{
+  "doc_id": "data-load-overview_8952b466b340",
+  "title": "Interact with error tables \u00b6",
+  "content": "You can run SELECT statements and TRUNCATE statements on error tables by using the following\nsyntax: ```SELECT . . . FROM ERROR_TABLE ( <base_table_name> ) TRUNCATE [ TABLE ] [ IF EXISTS ] ERROR_TABLE ( <base_table_name> )``` Where: ```base_table_name``` The name of the table for which the error table was created. For example, if the name of the base table is my_table , the following statement queries\nthe error table for this base table: ```my_table``` ```SELECT * FROM ERROR_TABLE ( my_table ) ;``` The following statement truncates the error table: ```TRUNCATE ERROR_TABLE ( my_table ) ;```",
+  "section_type": "api",
+  "source_system": "snowflake",
+  "heading_depth": 4,
+  "chunk_position": 0.7,
+  "url": "https://docs.snowflake.com/en/user-guide/data-load-overview",
+  "url_depth": 3,
+  "has_code_block": true,
+  "has_table": false,
+  "doc_length_tokens": 96,
+  "last_updated": null,
+  "parent_doc_id": "data-load-overview_a76b77c2f1e9"
+}

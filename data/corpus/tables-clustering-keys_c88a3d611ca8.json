@@ -1,0 +1,16 @@
+{
+  "doc_id": "tables-clustering-keys_c88a3d611ca8",
+  "title": "Considerations for Choosing Clustering for a Table \u00b6",
+  "content": "Whether you want faster response times or lower overall costs, clustering is best for a table that meets all of\nthe following criteria: The table contains a large number of micro-partitions . Typically, this means that\nthe table contains multiple terabytes (TB) of data. The queries can take advantage of clustering. Typically, this means that one or both of the following are true: The queries are selective. In other words, the queries need to read only a small percentage of rows (and thus usually a small\npercentage of micro-partitions) in the table. The queries sort the data. (For example, the query contains an ORDER BY clause on the table.) A high percentage of the queries can benefit from the same clustering key(s). In other words, many/most queries select on,\nor sort on, the same few column(s). The table contains a large number of micro-partitions . Typically, this means that\nthe table contains multiple terabytes (TB) of data. The table contains a large number of micro-partitions . Typically, this means that\nthe table contains multiple terabytes (TB) of data. The queries can take advantage of clustering. Typically, this means that one or both of the following are true: The queries are selective. In other words, the queries need to read only a small percentage of rows (and thus usually a small\npercentage of micro-partitions) in the table. The queries sort the data. (For example, the query contains an ORDER BY clause on the table.) The queries can take advantage of clustering. Typically, this means that one or both of the following are true: The queries are selective. In other words, the queries need to read only a small percentage of rows (and thus usually a small\npercentage of micro-partitions) in the table. The queries sort the data. (For example, the query contains an ORDER BY clause on the table.) The queries are selective. In other words, the queries need to read only a small percentage of rows (and thus usually a small\npercentage of micro-partitions) in the table. The queries sort the data. (For example, the query contains an ORDER BY clause on the table.) A high percentage of the queries can benefit from the same clustering key(s). In other words, many/most queries select on,\nor sort on, the same few column(s). A high percentage of the queries can benefit from the same clustering key(s). In other words, many/most queries select on,\nor sort on, the same few column(s). If your goal is primarily to reduce overall costs, then each clustered table should have a high ratio of queries to DML operations",
+  "section_type": "guide",
+  "source_system": "snowflake",
+  "heading_depth": 2,
+  "chunk_position": 0.2667,
+  "url": "https://docs.snowflake.com/en/user-guide/tables-clustering-keys",
+  "url_depth": 3,
+  "has_code_block": false,
+  "has_table": false,
+  "doc_length_tokens": 431,
+  "last_updated": null,
+  "parent_doc_id": "tables-clustering-keys_2db85972795c"
+}

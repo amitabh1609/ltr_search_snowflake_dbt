@@ -1,0 +1,16 @@
+{
+  "doc_id": "tasks-intro_d4315fd7d748",
+  "title": "Choose a warehouse \u00b6",
+  "content": "When choosing a warehouse, consider the following: Review the best practices in Warehouse considerations . Analyze average task run times using different warehouses based on warehouse size and clustering.\nFor more information, see Task duration . If the warehouse is shared by multiple processes, consider the impact of the task on other workloads. Review the best practices in Warehouse considerations . Analyze average task run times using different warehouses based on warehouse size and clustering.\nFor more information, see Task duration . If the warehouse is shared by multiple processes, consider the impact of the task on other workloads.",
+  "section_type": "guide",
+  "source_system": "snowflake",
+  "heading_depth": 4,
+  "chunk_position": 0.2083,
+  "url": "https://docs.snowflake.com/en/user-guide/tasks-intro",
+  "url_depth": 3,
+  "has_code_block": false,
+  "has_table": false,
+  "doc_length_tokens": 99,
+  "last_updated": null,
+  "parent_doc_id": "tasks-intro_22cdaf82db39"
+}

@@ -1,0 +1,16 @@
+{
+  "doc_id": "incremental-models_7bcf08f63ddc",
+  "title": "Filtering rows on an incremental run \u200b",
+  "content": "To tell dbt which rows it should transform on an incremental run, wrap valid SQL that filters for these rows in the is_incremental() macro. ```is_incremental()``` Often, you'll want to filter for \"new\" rows, as in, rows that have been created since the last time dbt ran this model. The best way to find the timestamp of the most recent run of this model is by checking the most recent timestamp in your target table. dbt makes it easy to query your target table by using the \" {{ this }} \" variable. Also common is wanting to capture both new and updated records. For updated records, you'll need to define a unique key to ensure you don't bring in modified records as duplicates. Your is_incremental() code will check for rows created or modified since the last time dbt ran this model. ```is_incremental()``` For example, a model that includes a computationally slow transformation on a column can be built incrementally, as follows: ```{{ config ( materialized = 'incremental' ) }} select * , my_slow_function ( my_column ) from {{ ref ( 'app_data_events' ) }} { % if is_incremental ( ) % } -- this filter will only be applied on an incremental run -- (uses >= to include records whose timestamp occurred since the last run of this model) -- (If event_time is NULL or the table is truncated, the condition will always be true and load all records) where event_time >= ( select coalesce ( max ( event_time ) , '1900-01-01' ) from {{ this }} ) { % endif % }``` ```{{ config ( materialized = 'incremental' ) }} select * , my_slow_function ( my_column ) from {{ ref ( 'app_data_events' ) }} { % if is_incremental ( ) % } -- this filter will only be applied on an incremental run -- (uses >= to include records whose timestamp occurred since the last run of this model) -- (If event_time is NULL or the table is truncated, the condition will always be true and load all records) where event_time >= ( select coalesce ( max ( event_time ) , '1900-01-01' ) from {{ this }} ) { % endif % }``` For more complex incremental models that make use of Common Table Expressions (CTEs), you should consider the impact of the position of the is_incremental() macro on query performance. In some warehouses, filtering your records early can vastly improve the run time of your query! ```is_incremental()```",
+  "section_type": "guide",
+  "source_system": "dbt",
+  "heading_depth": 3,
+  "chunk_position": 0.3333,
+  "url": "https://docs.getdbt.com/docs/build/incremental-models",
+  "url_depth": 3,
+  "has_code_block": true,
+  "has_table": false,
+  "doc_length_tokens": 408,
+  "last_updated": null,
+  "parent_doc_id": "incremental-models_331abe84434e"
+}

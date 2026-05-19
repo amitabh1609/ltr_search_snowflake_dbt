@@ -1,0 +1,16 @@
+{
+  "doc_id": "snapshot-configs_bb30218062ca",
+  "title": "Snapshot configuration migration \u200b",
+  "content": ". If you want to use the new configs, add required columns to your existing snapshot table using alter statements as needed. Here's an example of what to add if you're going to use dbt_valid_to_current and snapshot_meta_column_names : alter table my_snapshot_table add column dbt_valid_from timestamp , add column dbt_valid_to timestamp ; If you want to use the new configs, add required columns to your existing snapshot table using alter statements as needed. Here's an example of what to add if you're going to use dbt_valid_to_current and snapshot_meta_column_names : ```alter``` ```dbt_valid_to_current``` ```snapshot_meta_column_names``` ```alter table my_snapshot_table add column dbt_valid_from timestamp , add column dbt_valid_to timestamp ;``` ```alter table my_snapshot_table add column dbt_valid_from timestamp , add column dbt_valid_to timestamp ;``` Then update your snapshot config: snapshots : - name : orders_snapshot relation : source('something' , 'orders') config : strategy : timestamp updated_at : updated_at unique_key : id dbt_valid_to_current : \"to_date('9999-12-31')\" snapshot_meta_column_names : dbt_valid_from : start_date dbt_valid_to : end_date Then update your snapshot config: ```snapshots : - name : orders_snapshot relation : source('something' , 'orders') config : strategy : timestamp updated_at : updated_at unique_key : id dbt_valid_to_current : \"to_date('9999-12-31')\" snapshot_meta_column_names : dbt_valid_from : start_date dbt_valid_to : end_date``` ```snapshots : - name : orders_snapshot relation : source('something' , 'orders') config : strategy : timestamp updated_at : updated_at unique_key : id dbt_valid_to_current : \"to_date('9999-12-31')\" snapshot_meta_column_names : dbt_valid_from : start_date dbt_valid_to : end_date``` Test each change before adopting multiple new configs by running dbt snapshot in development or staging. Test each change before adopting multiple new configs by running dbt snapshot in development or staging. ```dbt snapshot``` Confirm if the snapshot run completes without errors, the new columns are created, and historical logic behaves as you\u2019d expect. The table should look like this: id start_date end_date updated_at 1 2024-10-01 09:00:00 2024-10-03 08:00:00 2024-10-01 09:00:00 2 2024-10-03 08:00:00 9999-12-31 00:00:00 2024-10-03 08:00:00 3 2024-10-02 11:15:00 9999-12-31 00:00:00 2024-10-02 11:15:00 Loading table... Confirm if the snapshot run completes without errors, the new columns are created, and historical logic behaves as you\u2019d expect",
+  "section_type": "reference",
+  "source_system": "dbt",
+  "heading_depth": 3,
+  "chunk_position": 0.3611,
+  "url": "https://docs.getdbt.com/reference/snapshot-configs",
+  "url_depth": 2,
+  "has_code_block": true,
+  "has_table": false,
+  "doc_length_tokens": 333,
+  "last_updated": null,
+  "parent_doc_id": "snapshot-configs_c6946ebce9c5"
+}

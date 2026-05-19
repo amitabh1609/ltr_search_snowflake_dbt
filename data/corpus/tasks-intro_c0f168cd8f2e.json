@@ -1,0 +1,16 @@
+{
+  "doc_id": "tasks-intro_c0f168cd8f2e",
+  "title": "Define additional session parameters \u00b6",
+  "content": "A task supports all session parameters. For the complete list, see Parameters .\nTasks don\u2019t support account or user parameters. To set session parameters for a task, add the parameter to the task definition with CREATE TASK , or modify the task using ALTER TASK \u2026 SET . Examples: ```CREATE TASK my_task SCHEDULE = 'USING CRON 0 * * * * UTC' TIMESTAMP_INPUT_FORMAT = 'YYYY-MM-DD HH24' USER_TASK_MANAGED_INITIAL_WAREHOUSE_SIZE = 'XSMALL' AS INSERT INTO mytable ( ts ) VALUES ( CURRENT_TIMESTAMP ) ;``` ```ALTER TASK my_task SET USER_TASK_TIMEOUT_MS = 10000 -- Changes maximum runtime to 10 seconds```",
+  "section_type": "guide",
+  "source_system": "snowflake",
+  "heading_depth": 2,
+  "chunk_position": 0.3958,
+  "url": "https://docs.snowflake.com/en/user-guide/tasks-intro",
+  "url_depth": 3,
+  "has_code_block": true,
+  "has_table": false,
+  "doc_length_tokens": 95,
+  "last_updated": null,
+  "parent_doc_id": "tasks-intro_22cdaf82db39"
+}

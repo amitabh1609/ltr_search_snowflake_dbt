@@ -1,0 +1,16 @@
+{
+  "doc_id": "data-load-overview_f3625774844b",
+  "title": "Simple transformations during a load \u00b6",
+  "content": "Snowflake supports transforming data while loading it into a table using the COPY command. Options include: Column reordering Column omission Casts Truncating text strings that exceed the target column length Column reordering Column omission Casts Truncating text strings that exceed the target column length There is no requirement for your data files to have the same number and ordering of columns as your target table.",
+  "section_type": "guide",
+  "source_system": "snowflake",
+  "heading_depth": 4,
+  "chunk_position": 0.2667,
+  "url": "https://docs.snowflake.com/en/user-guide/data-load-overview",
+  "url_depth": 3,
+  "has_code_block": false,
+  "has_table": false,
+  "doc_length_tokens": 65,
+  "last_updated": null,
+  "parent_doc_id": "data-load-overview_a76b77c2f1e9"
+}

@@ -1,0 +1,16 @@
+{
+  "doc_id": "data-load-overview_d0facd1ca91e",
+  "title": "Log errors when inserting rows from one table into another table \u00b6",
+  "content": "were logged: ```dml_error_logging_target``` ```SELECT * FROM ERROR_TABLE ( dml_error_logging_target ) ;``` ```+-------------------------------+--------------------------------------+------------+----------------------------------------+-------------+ | TIMESTAMP | QUERY_ID | ERROR_CODE | ERROR_METADATA | ERROR_DATA | |-------------------------------+--------------------------------------+------------+----------------------------------------+-------------| | 2026 - 03 - 12 12 : 25 : 56.297 - 0700 | 01c2fc0d - 000e - 6696 - 0000 - 76b90170b64a | 100051 | { | { | | | | | \"error_code\" : 100051 , | \"COL1\" : [ | | | | | \"error_message\" : \"Division by zero\" , | 1 , | | | | | \"error_source\" : \"COL1\" , | 0 | | | | | \"sql_state\" : \"22012\" | ] | | | | | } | } | +-------------------------------+--------------------------------------+------------+----------------------------------------+-------------+```",
+  "section_type": "guide",
+  "source_system": "snowflake",
+  "heading_depth": 4,
+  "chunk_position": 0.625,
+  "url": "https://docs.snowflake.com/en/user-guide/data-load-overview",
+  "url_depth": 3,
+  "has_code_block": true,
+  "has_table": false,
+  "doc_length_tokens": 111,
+  "last_updated": null,
+  "parent_doc_id": "data-load-overview_a76b77c2f1e9"
+}

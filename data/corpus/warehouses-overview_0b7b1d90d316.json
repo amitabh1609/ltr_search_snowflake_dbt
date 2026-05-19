@@ -1,0 +1,16 @@
+{
+  "doc_id": "warehouses-overview_0b7b1d90d316",
+  "title": "Auto-suspension and auto-resumption \u00b6",
+  "content": "You can set a warehouse to automatically resume or suspend, based on activity: By default, auto-suspend is enabled. Snowflake automatically suspends the warehouse if it is inactive for the specified period of time. By default, auto-resume is enabled. Snowflake automatically resumes the warehouse when any statement that requires a warehouse is submitted and the warehouse is the current warehouse for the session. By default, auto-suspend is enabled. Snowflake automatically suspends the warehouse if it is inactive for the specified period of time. By default, auto-resume is enabled. Snowflake automatically resumes the warehouse when any statement that requires a warehouse is submitted and the warehouse is the current warehouse for the session. These properties can be used to simplify and automate your monitoring and usage of warehouses to match your workload. Auto-suspend ensures\nthat you don\u2019t leave a warehouse running (and consuming credits) when there are no incoming queries. Similarly, auto-resume ensures that\nthe warehouse starts up again as soon as it is needed. Note Auto-suspend and auto-resume apply only to the entire warehouse and not to the individual clusters in the warehouse.\nFor a multi-cluster warehouse : Auto-suspend only occurs when the minimum number of clusters is running and there is no activity for the specified period of time. The\nminimum is typically 1 (cluster), but could be more than 1. Auto-resume only applies when the entire warehouse is suspended (i.e. no clusters are running). Auto-suspend only occurs when the minimum number of clusters is running and there is no activity for the specified period of time. The\nminimum is typically 1 (cluster), but could be more than 1. Auto-resume only applies when the entire warehouse is suspended (i.e. no clusters are running).",
+  "section_type": "guide",
+  "source_system": "snowflake",
+  "heading_depth": 2,
+  "chunk_position": 0.4375,
+  "url": "https://docs.snowflake.com/en/user-guide/warehouses-overview",
+  "url_depth": 3,
+  "has_code_block": false,
+  "has_table": false,
+  "doc_length_tokens": 283,
+  "last_updated": null,
+  "parent_doc_id": "warehouses-overview_bd9b5536b57f"
+}

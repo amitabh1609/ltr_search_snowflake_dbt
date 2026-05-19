@@ -1,0 +1,16 @@
+{
+  "doc_id": "snowflake-configs_631cb9958e94",
+  "title": "Materialize models as Snowflake Semantic Views \u200b",
+  "content": ". I_ITEM_SK as i_item_sk , STORE . MARKET as S_MARKET_ID , STORE . SQUAREFOOTAGE as S_FLOOR_SPACE , STORE . STATE as S_STATE , STORE . STORECOUNTRY as S_COUNTRY , STORE . S_STORE_SK as s_store_sk , STORESALES . SS_CDEMO_SK as ss_cdemo_sk , STORESALES . SS_CUSTOMER_SK as ss_customer_sk , STORESALES . SS_ITEM_SK as ss_item_sk , STORESALES . SS_SOLD_DATE_SK as ss_sold_date_sk , STORESALES . SS_STORE_SK as ss_store_sk ) metrics ( STORESALES . TOTALCOST as SUM ( item . cost ) , STORESALES . TOTALSALESPRICE as SUM ( SS_SALES_PRICE ) , STORESALES . TOTALSALESQUANTITY as SUM ( SS_QUANTITY ) WITH SYNONYMS = ( 'total sales quantity' , 'total sales amount' ) )``` When you run dbt, this model compiles to a Snowflake CREATE SEMANTIC VIEW statement. ```CREATE SEMANTIC VIEW```",
+  "section_type": "reference",
+  "source_system": "dbt",
+  "heading_depth": 4,
+  "chunk_position": 0.3441,
+  "url": "https://docs.getdbt.com/reference/resource-configs/snowflake-configs",
+  "url_depth": 3,
+  "has_code_block": true,
+  "has_table": false,
+  "doc_length_tokens": 125,
+  "last_updated": null,
+  "parent_doc_id": "snowflake-configs_630692246a83"
+}

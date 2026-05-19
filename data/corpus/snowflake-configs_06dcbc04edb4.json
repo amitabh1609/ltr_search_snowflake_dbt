@@ -1,0 +1,16 @@
+{
+  "doc_id": "snowflake-configs_06dcbc04edb4",
+  "title": "Query tags \u200b",
+  "content": ". At the start of each model materialization , if the model has a custom query_tag configured, dbt will run alter session set query_tag to set the new value. At the end of the materialization, dbt will run another alter statement to reset the tag to its default value. As such, build failures midway through a materialization may result in subsequent queries running with an incorrect tag. ```query_tag``` ```alter session set query_tag``` ```alter```",
+  "section_type": "reference",
+  "source_system": "dbt",
+  "heading_depth": 2,
+  "chunk_position": 0.5699,
+  "url": "https://docs.getdbt.com/reference/resource-configs/snowflake-configs",
+  "url_depth": 3,
+  "has_code_block": true,
+  "has_table": false,
+  "doc_length_tokens": 73,
+  "last_updated": null,
+  "parent_doc_id": "snowflake-configs_630692246a83"
+}

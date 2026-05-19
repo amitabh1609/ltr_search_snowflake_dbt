@@ -1,0 +1,16 @@
+{
+  "doc_id": "tasks-intro_ca0e8e76b131",
+  "title": "Task security \u00b6",
+  "content": "To run tasks, you must have the correct access privileges. This section describes how to manage access to tasks. For information about task graph ownership, see Manage task graph ownership .",
+  "section_type": "guide",
+  "source_system": "snowflake",
+  "heading_depth": 2,
+  "chunk_position": 0.6042,
+  "url": "https://docs.snowflake.com/en/user-guide/tasks-intro",
+  "url_depth": 3,
+  "has_code_block": false,
+  "has_table": false,
+  "doc_length_tokens": 31,
+  "last_updated": null,
+  "parent_doc_id": "tasks-intro_22cdaf82db39"
+}

@@ -1,0 +1,16 @@
+{
+  "doc_id": "cost-exploring-compute_6093fb0618ea",
+  "title": "Example queries \u00b6",
+  "content": "using the corresponding view in the Organization Usage schema. For example, both schemas include a WAREHOUSE_METERING_HISTORY view. Click the name of a query below to see the full SQL example. Query: Average hour-by-hour Snowflake spend (across all warehouses) over the past m days Query: Credit consumption by warehouse over specific time period Query: Warehouse usage over m-day average Query: Warehouse cost attribution by query tag . Query: Warehouse cost attribution by user . Query: Average hour-by-hour Snowflake spend (across all warehouses) over the past m days Query: Credit consumption by warehouse over specific time period Query: Warehouse usage over m-day average Query: Warehouse cost attribution by query tag . Query: Warehouse cost attribution by user",
+  "section_type": "guide",
+  "source_system": "snowflake",
+  "heading_depth": 3,
+  "chunk_position": 0.275,
+  "url": "https://docs.snowflake.com/en/user-guide/cost-exploring-compute",
+  "url_depth": 3,
+  "has_code_block": false,
+  "has_table": false,
+  "doc_length_tokens": 115,
+  "last_updated": null,
+  "parent_doc_id": "cost-exploring-compute_3adfcdc7b0e3"
+}

@@ -1,0 +1,16 @@
+{
+  "doc_id": "tasks-intro_79d587b633f4",
+  "title": "Automatically retry failed task runs \u00b6",
+  "content": "If any task completes in a FAILED state, Snowflake can automatically retry the task.\nThe automatic task retry is disabled by default.\nTo enable this feature, set TASK_AUTO_RETRY_ATTEMPTS to a value greater than 0. Tasks that use error notifications send notifications for each failed retry attempt.\nFor more information, see Configure a task to send error notifications . When you set the TASK_AUTO_RETRY_ATTEMPTS parameter value at the account, database, or schema level, the change is applied to tasks contained in the modified object during their next scheduled run.",
+  "section_type": "guide",
+  "source_system": "snowflake",
+  "heading_depth": 3,
+  "chunk_position": 0.375,
+  "url": "https://docs.snowflake.com/en/user-guide/tasks-intro",
+  "url_depth": 3,
+  "has_code_block": false,
+  "has_table": false,
+  "doc_length_tokens": 88,
+  "last_updated": null,
+  "parent_doc_id": "tasks-intro_22cdaf82db39"
+}

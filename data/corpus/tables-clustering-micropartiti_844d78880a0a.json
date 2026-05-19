@@ -1,0 +1,16 @@
+{
+  "doc_id": "tables-clustering-micropartiti_844d78880a0a",
+  "title": "Micro-partitions & Data Clustering \u00b6",
+  "content": "Traditional data warehouses rely on static partitioning of large tables to achieve acceptable performance and enable better scaling. In these systems, a partition is a unit of management that is\nmanipulated independently using specialized DDL and syntax; however, static partitioning has a number of well-known limitations, such as maintenance overhead and data skew, which can result in\ndisproportionately-sized partitions. In contrast to a data warehouse, the Snowflake Data Platform implements a powerful and unique form of partitioning, called micro-partitioning , that delivers all the advantages of static partitioning without the known limitations, as well as\nproviding additional significant benefits. Attention Hybrid tables are based on an architecture that does not support some of the\nfeatures that are available in standard Snowflake tables, such as clustering keys.",
+  "section_type": "guide",
+  "source_system": "snowflake",
+  "heading_depth": 1,
+  "chunk_position": 0.0833,
+  "url": "https://docs.snowflake.com/en/user-guide/tables-clustering-micropartitions",
+  "url_depth": 3,
+  "has_code_block": false,
+  "has_table": false,
+  "doc_length_tokens": 126,
+  "last_updated": null,
+  "parent_doc_id": "tables-clustering-micropartiti_696a94c923b9"
+}

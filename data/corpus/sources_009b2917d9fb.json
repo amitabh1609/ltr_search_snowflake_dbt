@@ -1,0 +1,16 @@
+{
+  "doc_id": "sources_009b2917d9fb",
+  "title": "Filter \u200b",
+  "content": "Some databases can have tables where a filter over certain columns are required, in order prevent a full scan of the table, which could be costly. In order to do a freshness check on such tables a filter argument can be added to the configuration, for example, filter: _etl_loaded_at >= date_sub(current_date(), interval 1 day) . For the example above, the resulting query would look like ```filter``` ```filter: _etl_loaded_at >= date_sub(current_date(), interval 1 day)``` ```select max ( _etl_loaded_at ) as max_loaded_at , convert_timezone ( 'UTC' , current_timestamp ( ) ) as calculated_at from raw . jaffle_shop . orders where _etl_loaded_at >= date_sub ( current_date ( ) , interval 1 day )``` ```select max ( _etl_loaded_at ) as max_loaded_at , convert_timezone ( 'UTC' , current_timestamp ( ) ) as calculated_at from raw . jaffle_shop . orders where _etl_loaded_at >= date_sub ( current_date ( ) , interval 1 day )```",
+  "section_type": "guide",
+  "source_system": "dbt",
+  "heading_depth": 3,
+  "chunk_position": 0.8,
+  "url": "https://docs.getdbt.com/docs/build/sources",
+  "url_depth": 3,
+  "has_code_block": true,
+  "has_table": false,
+  "doc_length_tokens": 147,
+  "last_updated": null,
+  "parent_doc_id": "sources_1373c9f830d5"
+}

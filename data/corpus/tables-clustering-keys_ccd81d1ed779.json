@@ -1,0 +1,16 @@
+{
+  "doc_id": "tables-clustering-keys_ccd81d1ed779",
+  "title": "Strategies for Selecting Clustering Keys \u00b6",
+  "content": "an event column as a clustering key.) If there is room for additional cluster keys, then consider columns frequently used in join predicates, for example\n\u201cFROM table1 JOIN table2 ON table2.column_A = table1.column_B\u201d. If you typically filter queries by two dimensions (e.g. application_id and user_status columns), then\nclustering on both columns can improve performance. ```application_id``` ```user_status``` The number of distinct values (i.e. cardinality) in a column/expression is a critical aspect of selecting it as a clustering key. It is important to choose a clustering key that has: A large enough number of distinct values to enable effective pruning on the table. A small enough number of distinct values to allow Snowflake to effectively group rows in the same micro-partitions. A large enough number of distinct values to enable effective pruning on the table. A small enough number of distinct values to allow Snowflake to effectively group rows in the same micro-partitions. A column with very low cardinality might yield only minimal pruning, such as a column named IS_NEW_CUSTOMER that contains only Boolean values.\nAt the other extreme, a column with very high cardinality is also typically not a good candidate to use as a clustering key directly.\nFor example, a column that contains nanosecond timestamp values would not make a good clustering key. ```IS_NEW_CUSTOMER``` Tip In general, if a column (or expression) has higher cardinality, then maintaining clustering on that column is\nmore expensive. The cost of clustering on a unique key might be more than the benefit of clustering on that key,\nespecially if point lookups are not the primary use case for that table. If you want to use a column with very high cardinality as a clustering key, Snowflake recommends defining the key as an\nexpression on the column, rather than on the column directly, to reduce the number of distinct values. The\nexpression should preserve the original ordering of the column so that the minimum and maximum values in each\npartition still enable pruning. For example, if a fact table has a TIMESTAMP column c_timestamp containing many discrete values (many more than\nthe number of micro-partitions in the table), then a clustering key could be defined on the column by casting the\nvalues to dates instead of timestamps (e.g. to_date(c_timestamp) ). This would reduce the cardinality to the",
+  "section_type": "guide",
+  "source_system": "snowflake",
+  "heading_depth": 2,
+  "chunk_position": 0.3556,
+  "url": "https://docs.snowflake.com/en/user-guide/tables-clustering-keys",
+  "url_depth": 3,
+  "has_code_block": true,
+  "has_table": false,
+  "doc_length_tokens": 382,
+  "last_updated": null,
+  "parent_doc_id": "tables-clustering-keys_2db85972795c"
+}

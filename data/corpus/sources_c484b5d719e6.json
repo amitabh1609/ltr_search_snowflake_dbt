@@ -1,0 +1,16 @@
+{
+  "doc_id": "sources_c484b5d719e6",
+  "title": "Using sources \u200b",
+  "content": "Sources make it possible to name and describe the data loaded into your warehouse by your Extract and Load tools. By declaring these tables as sources in dbt, you can then select from source tables in your models using the {{ source() }} function, helping define the lineage of your data test your assumptions about your source data calculate the freshness of your source data select from source tables in your models using the {{ source() }} function, helping define the lineage of your data ```{{ source() }}``` test your assumptions about your source data calculate the freshness of your source data",
+  "section_type": "guide",
+  "source_system": "dbt",
+  "heading_depth": 2,
+  "chunk_position": 0.1333,
+  "url": "https://docs.getdbt.com/docs/build/sources",
+  "url_depth": 3,
+  "has_code_block": true,
+  "has_table": false,
+  "doc_length_tokens": 102,
+  "last_updated": null,
+  "parent_doc_id": "sources_1373c9f830d5"
+}

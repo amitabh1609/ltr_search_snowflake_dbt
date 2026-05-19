@@ -1,0 +1,16 @@
+{
+  "doc_id": "source-configs_52d3e8397907",
+  "title": "Examples \u200b",
+  "content": "The following examples show how to configure sources in your dbt project. \u2014 Disable all sources imported from a package \u2014 Conditionally enable a single source \u2014 Disable a single source from a package \u2014 Configure a source with an event_time \u2014 Configure meta to a source \u2014 Configure source freshness ```event_time```",
+  "section_type": "reference",
+  "source_system": "dbt",
+  "heading_depth": 3,
+  "chunk_position": 0.25,
+  "url": "https://docs.getdbt.com/reference/source-configs",
+  "url_depth": 2,
+  "has_code_block": true,
+  "has_table": false,
+  "doc_length_tokens": 52,
+  "last_updated": null,
+  "parent_doc_id": "source-configs_805ca540df3c"
+}

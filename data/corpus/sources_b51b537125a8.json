@@ -1,0 +1,16 @@
+{
+  "doc_id": "sources_b51b537125a8",
+  "title": "FAQs \u200b",
+  "content": "By default, dbt will use the name: parameters to construct the source reference. ```name:``` If these names are a little less-than-perfect, use the schema and identifier properties to define the names as per the database, and use your name: property for the name that makes sense! ```name:``` ```sources : - name : jaffle_shop database : raw schema : postgres_backend_public_schema tables : - name : orders identifier : api_orders``` ```sources : - name : jaffle_shop database : raw schema : postgres_backend_public_schema tables : - name : orders identifier : api_orders``` In a downstream model: ```select * from {{ source ( 'jaffle_shop' , 'orders' ) }}``` ```select * from {{ source ( 'jaffle_shop' , 'orders' ) }}``` Will get compiled to: ```select * from raw . postgres_backend_public_schema . api_orders``` ```select * from raw . postgres_backend_public_schema . api_orders``` Use the database property to define the database that the source is in. ```database``` ```sources : - name : jaffle_shop database : raw schema : jaffle_shop tables : - name : orders - name : customers``` ```sources : - name : jaffle_shop database : raw schema : jaffle_shop tables : - name : orders - name : customers``` This is reasonably common on Snowflake in particular. By default, dbt will not quote the database, schema, or identifier for the source tables that you've specified",
+  "section_type": "guide",
+  "source_system": "dbt",
+  "heading_depth": 3,
+  "chunk_position": 0.4,
+  "url": "https://docs.getdbt.com/docs/build/sources",
+  "url_depth": 3,
+  "has_code_block": true,
+  "has_table": false,
+  "doc_length_tokens": 219,
+  "last_updated": null,
+  "parent_doc_id": "sources_1373c9f830d5"
+}

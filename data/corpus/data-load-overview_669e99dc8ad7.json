@@ -1,0 +1,16 @@
+{
+  "doc_id": "data-load-overview_669e99dc8ad7",
+  "title": "DML error logging \u00b6",
+  "content": "When you execute a set of DML statements and one of the statements fails with an error, the DML operation ends\nand the changes made by the DML statement are rolled back. If you want to continue to execute the rest of the\nDML statements and log the error that occurred, you can turn on DML error logging for the table. The table for\nwhich DML error logging is turned on is called the base table . Errors are logged in an error table that is\nassociated with the base table. DML error logging is turned on for a table only when both of the following conditions are met: The ERROR_LOGGING property is set to TRUE for the table. The OPT_OUT_ERROR_LOGGING parameter is set to FALSE for the current session. The ERROR_LOGGING property is set to TRUE for the table. ```TRUE``` The OPT_OUT_ERROR_LOGGING parameter is set to FALSE for the current session. ```FALSE``` DML error logging is turned off for a table only when either of the following conditions are met: The ERROR_LOGGING property is set to FALSE for the table. The OPT_OUT_ERROR_LOGGING parameter is set to TRUE for the current session. The ERROR_LOGGING property is set to FALSE for the table. ```FALSE``` The OPT_OUT_ERROR_LOGGING parameter is set to TRUE for the current session. ```TRUE``` The following sections provide more information about DML error logging: Use cases for DML error logging Configure DML error logging for a table Error logging and error tables Metadata for error logging Streams on error tables DML error logging usage notes Use cases for DML error logging Configure DML error logging for a table Error logging and error tables Metadata for error logging Streams on error tables DML error logging usage notes",
+  "section_type": "guide",
+  "source_system": "snowflake",
+  "heading_depth": 2,
+  "chunk_position": 0.4667,
+  "url": "https://docs.snowflake.com/en/user-guide/data-load-overview",
+  "url_depth": 3,
+  "has_code_block": true,
+  "has_table": false,
+  "doc_length_tokens": 287,
+  "last_updated": null,
+  "parent_doc_id": "data-load-overview_a76b77c2f1e9"
+}

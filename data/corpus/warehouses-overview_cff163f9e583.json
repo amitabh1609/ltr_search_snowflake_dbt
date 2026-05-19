@@ -1,0 +1,16 @@
+{
+  "doc_id": "warehouses-overview_cff163f9e583",
+  "title": "Impact on data loading \u00b6",
+  "content": "Increasing the size of a warehouse does not always improve data loading performance. Data loading performance is influenced more by\nthe number of files being loaded (and the size of each file) than the size of the warehouse. Tip Unless you are bulk loading a large number of files concurrently (i.e. hundreds or thousands of files), a smaller warehouse\n(Small, Medium, Large) is generally sufficient. Using a larger warehouse (X-Large, 2X-Large, etc.) will consume more credits and may not\nresult in any performance increase. For more data loading tips and guidelines, see Data loading considerations .",
+  "section_type": "guide",
+  "source_system": "snowflake",
+  "heading_depth": 3,
+  "chunk_position": 0.3125,
+  "url": "https://docs.snowflake.com/en/user-guide/warehouses-overview",
+  "url_depth": 3,
+  "has_code_block": false,
+  "has_table": false,
+  "doc_length_tokens": 96,
+  "last_updated": null,
+  "parent_doc_id": "warehouses-overview_bd9b5536b57f"
+}

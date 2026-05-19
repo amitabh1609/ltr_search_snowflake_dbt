@@ -1,0 +1,16 @@
+{
+  "doc_id": "cost-exploring-compute_a30a9d7572db",
+  "title": "Filter by tag \u00b6",
+  "content": "You can use tags to attribute the cost of using resources to a logical\nunit within your organization. A tag is a Snowflake object that can have one or more values associated with it. A user with the\nappropriate privileges applies a tag/value pair to each resource that is used by a cost center or other logical unit (e.g. the Development\nenvironment, a business unit, or business line). Once resources have been tagged, you can isolate costs based on a\nspecific tag/value pair, allowing you to attribute this cost to a specific logical unit. To filter the Consumption dashboard to show costs associated with a specific tag/value combination: Sign in to Snowsight . Switch to a role with access to cost and usage data . In the navigation menu, select Admin \u00bb Cost management . Select a warehouse to use to view the usage data. Snowflake recommends using an XS warehouse for this purpose. Select Consumption . Select Compute from the Usage Type drop-down. From the Tags drop-down, select the tag. Select the value from the list of the tag\u2019s values. Select Apply . Sign in to Snowsight . Switch to a role with access to cost and usage data . In the navigation menu, select Admin \u00bb Cost management . Select a warehouse to use to view the usage data. Snowflake recommends using an XS warehouse for this purpose. Select Consumption . Select Compute from the Usage Type drop-down. From the Tags drop-down, select the tag. Select the value from the list of the tag\u2019s values. Select Apply . For example, you can use the drop-down to select the COST_CENTER tag and the SALES value to show usage associated with resources\ntagged with COST_CENTER = SALES while excluding all other usage from the dashboard. ```COST_CENTER``` ```SALES``` ```COST_CENTER = SALES``` You can also display all resources with a tag regardless of their tag value. Use the drop down to select a\ntag, then choose All instead of a specific value.",
+  "section_type": "guide",
+  "source_system": "snowflake",
+  "heading_depth": 3,
+  "chunk_position": 0.1,
+  "url": "https://docs.snowflake.com/en/user-guide/cost-exploring-compute",
+  "url_depth": 3,
+  "has_code_block": true,
+  "has_table": false,
+  "doc_length_tokens": 330,
+  "last_updated": null,
+  "parent_doc_id": "cost-exploring-compute_3adfcdc7b0e3"
+}

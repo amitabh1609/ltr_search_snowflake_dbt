@@ -1,0 +1,16 @@
+{
+  "doc_id": "data-load-overview_4a7cf8014b45",
+  "title": "Working with Amazon S3-compatible storage \u00b6",
+  "content": "You can create external stages and tables in Snowflake to access storage in an application or device that is Amazon S3-compatible.\nThis feature lets you manage, govern, and analyze your data, regardless of where the data is stored.\nFor information, see Work with Amazon S3-compatible storage . Was this page helpful? On this page Supported file locations Bulk vs continuous loading Loading data from Apache Kafka topics DML error logging Schema detection of column definitions from staged semi-structured data files Alternatives to loading data Supported file locations Bulk vs continuous loading Loading data from Apache Kafka topics DML error logging Schema detection of column definitions from staged semi-structured data files Alternatives to loading data Related content Overview of data unloading Data Manipulation Language (DML) commands Enable automatic table schema evolution INFER_SCHEMA Load data into Apache Iceberg\u2122 tables Overview of data unloading Data Manipulation Language (DML) commands Enable automatic table schema evolution INFER_SCHEMA Load data into Apache Iceberg\u2122 tables",
+  "section_type": "guide",
+  "source_system": "snowflake",
+  "heading_depth": 3,
+  "chunk_position": 0.9667,
+  "url": "https://docs.snowflake.com/en/user-guide/data-load-overview",
+  "url_depth": 3,
+  "has_code_block": false,
+  "has_table": false,
+  "doc_length_tokens": 158,
+  "last_updated": null,
+  "parent_doc_id": "data-load-overview_a76b77c2f1e9"
+}

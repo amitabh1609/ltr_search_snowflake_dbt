@@ -1,0 +1,16 @@
+{
+  "doc_id": "parse_json_7dc31d100a55",
+  "title": "Comparing PARSE _ JSON and TO _ VARIANT \u00b6",
+  "content": "Although both the PARSE_JSON function and the TO_VARIANT function can take a string and return\na VARIANT value, they are not equivalent. The following example creates a table with two VARIANT\ncolumns. Then, it uses PARSE_JSON to insert a value into one column and TO_VARIANT to\ninsert a value into the other column. ```CREATE OR REPLACE TABLE jdemo3 ( variant1 VARIANT , variant2 VARIANT ) ; INSERT INTO jdemo3 ( variant1 , variant2 ) SELECT PARSE_JSON ( '{\"PI\":3.14}' ) , TO_VARIANT ( '{\"PI\":3.14}' ) ;``` The query below shows that the functions returned VARIANT values that\nstore values of different data types. ```SELECT variant1 , TYPEOF ( variant1 ) , variant2 , TYPEOF ( variant2 ) , variant1 = variant2 FROM jdemo3 ;``` ```+--------------+------------------+-----------------+------------------+---------------------+ | VARIANT1 | TYPEOF ( VARIANT1 ) | VARIANT2 | TYPEOF ( VARIANT2 ) | VARIANT1 = VARIANT2 | |--------------+------------------+-----------------+------------------+---------------------| | { | OBJECT | \"{\\\" PI \\ \":3.14}\" | VARCHAR | False | | \"PI\" : 3.14 | | | | | | } | | | | | +--------------+------------------+-----------------+------------------+---------------------+``` Was this page helpful?",
+  "section_type": "reference",
+  "source_system": "snowflake",
+  "heading_depth": 3,
+  "chunk_position": 0.8462,
+  "url": "https://docs.snowflake.com/en/sql-reference/functions/parse_json",
+  "url_depth": 4,
+  "has_code_block": true,
+  "has_table": false,
+  "doc_length_tokens": 179,
+  "last_updated": null,
+  "parent_doc_id": "parse_json_33118f2e3a22"
+}

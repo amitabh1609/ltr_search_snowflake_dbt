@@ -1,0 +1,16 @@
+{
+  "doc_id": "parse_json_015fc42287f5",
+  "title": "Usage notes \u00b6",
+  "content": "This function supports an input expression with a maximum size of 64 MB compressed. If the PARSE_JSON function is called with an empty string, or with a string containing only whitespace characters, then\nthe function returns NULL (rather than raising an error), even though an empty string isn\u2019t valid JSON. This behavior allows\nprocessing to continue rather than aborting if some inputs are empty strings. If the input is NULL, the output is also NULL. However, if the input string is 'null' , then it is interpreted as a JSON null value so that the result isn\u2019t SQL NULL, but instead a valid VARIANT value containing null .\nSee the example below. When parsing decimal numbers, PARSE_JSON attempts to preserve the exactness of the representation by treating 123.45 as NUMBER(5,2),\nnot as a DOUBLE value. However, numbers that use scientific notation (for example, 1.2345e+02), or numbers that cannot be stored as fixed-point\ndecimals due to range or scale limitations, are stored as DOUBLE values. Because JSON does not represent values such as TIMESTAMP, DATE,\nTIME, or BINARY natively, these values must be represented as strings. In JSON, an object (also called a \u201cdictionary\u201d or a \u201chash\u201d) is an unordered set of\nkey-value pairs. This function supports an input expression with a maximum size of 64 MB compressed. If the PARSE_JSON function is called with an empty string, or with a string containing only whitespace characters, then\nthe function returns NULL (rather than raising an error), even though an empty string isn\u2019t valid JSON. This behavior allows\nprocessing to continue rather than aborting if some inputs are empty strings. If the input is NULL, the output is also NULL. However, if the input string is 'null' , then it is interpreted as a JSON null value so that the result isn\u2019t SQL NULL, but instead a valid VARIANT value containing null .\nSee the example below. ```'null'``` ```null``` When parsing decimal numbers, PARSE_JSON attempts to preserve the exactness of the representation by treating 123.45 as NUMBER(5,2),\nnot as a DOUBLE value. However, numbers that use scientific notation (for example, 1.2345e+02), or numbers that cannot be stored as fixed-point\ndecimals due to range or scale limitations, are stored as DOUBLE values. Because JSON does not represent values such as TIMESTAMP, DATE,\nTIME, or BINARY natively, these values must be represented as strings. In JSON, an object (also called a \u201cdictionary\u201d or a \u201chash\u201d) is an unordered set of",
+  "section_type": "reference",
+  "source_system": "snowflake",
+  "heading_depth": 2,
+  "chunk_position": 0.3846,
+  "url": "https://docs.snowflake.com/en/sql-reference/functions/parse_json",
+  "url_depth": 4,
+  "has_code_block": true,
+  "has_table": false,
+  "doc_length_tokens": 406,
+  "last_updated": null,
+  "parent_doc_id": "parse_json_33118f2e3a22"
+}

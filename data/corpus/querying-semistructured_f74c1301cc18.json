@@ -1,0 +1,16 @@
+{
+  "doc_id": "querying-semistructured_f74c1301cc18",
+  "title": "Dot Notation \u00b6",
+  "content": "Use dot notation to traverse a path in a JSON object: <column>:<level1_element>.<level2_element>.<level3_element> . Optionally enclose element names in double quotes: <column>:\"<level1_element>\".\"<level2_element>\".\"<level3_element>\" . ```<column>:<level1_element>.<level2_element>.<level3_element>``` ```<column>:\"<level1_element>\".\"<level2_element>\".\"<level3_element>\"``` Note The rules for JSON keys (element names) are different from the rules for\nSnowflake SQL identifiers. For more information about the rules for Snowflake SQL identifiers, see: Identifier requirements . For more information about JSON keys, see http://json.org , in particular the description of a \u201cstring\u201d. If an element name does not conform to Snowflake SQL identifier rules,\nfor example if it contains spaces, then you must enclose the\nname in double quotes. Below are some examples (not all of which are\nfrom the car_sales example above) of valid JSON element names that are not valid Snowflake identifier names\nunless they are surrounded by double quotes: ```-- This contains a blank. SELECT src : \"company name\" FROM partners ; -- This does not start with a letter or underscore. SELECT zipcode_info : \"94987\" FROM addresses ; -- This contains characters that are not letters, digits, or underscores, and -- it does not start with a letter or underscore. SELECT measurements : \"#sPerSquareInch\" FROM english_metrics ;``` Get the names of all salespeople who sold cars: ```_01 SELECT src :salesperson . name FROM car_sales ORDER BY 1 ; +----------------------+ | SRC :SALESPERSON . NAME | |----------------------| | \"Frank Beasley\" | | \"Greg Northrup\" | +----------------------+```",
+  "section_type": "guide",
+  "source_system": "snowflake",
+  "heading_depth": 3,
+  "chunk_position": 0.1905,
+  "url": "https://docs.snowflake.com/en/user-guide/querying-semistructured",
+  "url_depth": 3,
+  "has_code_block": true,
+  "has_table": true,
+  "doc_length_tokens": 228,
+  "last_updated": null,
+  "parent_doc_id": "querying-semistructured_b882afcb9db3"
+}

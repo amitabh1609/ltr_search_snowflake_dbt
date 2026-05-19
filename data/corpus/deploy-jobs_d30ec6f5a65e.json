@@ -1,0 +1,16 @@
+{
+  "doc_id": "deploy-jobs_d30ec6f5a65e",
+  "title": "Create and schedule jobs \u200b",
+  "content": ". While deferral to an environment is more efficient as dbt will compare against the project representation (which is stored in the manifest.json ) of the last successful deploy job run that executed in the deferred environment. By considering all deploy jobs that run in the deferred environment, dbt will get a more accurate, latest project representation state. dbt version \u2014 By default, it\u2019s set to inherit the dbt version from the environment. dbt Labs strongly recommends that you don't change the default setting. This option to change the version at the job level is useful only when you upgrade a project to the next dbt version; otherwise, mismatched versions between the environment and job can lead to confusing behavior. Threads \u2014 By default, it\u2019s set to 4 threads . Increase the thread count to increase model execution concurrency. Example of Advanced Settings on the Deploy Job page (Optional) Options in the Advanced settings section: Environment variables \u2014 Define environment variables to customize the behavior of your project when the deploy job runs. Target name \u2014 Define the target name to customize the behavior of your project when the deploy job runs. Environment variables and target names are often used interchangeably. Run timeout \u2014 Cancel the deploy job if the run time exceeds the timeout value. Compare changes against \u2014 By default, it\u2019s set to No deferral . Select either Environment or This Job to let dbt know what it should compare the changes against. Environment variables \u2014 Define environment variables to customize the behavior of your project when the deploy job runs. Target name \u2014 Define the target name to customize the behavior of your project when the deploy job runs. Environment variables and target names are often used interchangeably. Run timeout \u2014 Cancel the deploy job if the run time exceeds the timeout value. Compare changes against \u2014 By default, it\u2019s set to No deferral . Select either Environment or This Job to let dbt know what it should compare the changes against. Older versions of dbt only allow you to defer to a specific job instead of an environment. Deferral to a job compares state against the project code that was run in the deferred job's last successful run. While deferral to an environment is more efficient as dbt will compare against the project representation (which is stored in the manifest.json ) of the last successful deploy job run that executed in the deferred environment",
+  "section_type": "guide",
+  "source_system": "dbt",
+  "heading_depth": 2,
+  "chunk_position": 0.3095,
+  "url": "https://docs.getdbt.com/docs/deploy/deploy-jobs",
+  "url_depth": 3,
+  "has_code_block": false,
+  "has_table": false,
+  "doc_length_tokens": 408,
+  "last_updated": null,
+  "parent_doc_id": "deploy-jobs_b4d299d10bda"
+}

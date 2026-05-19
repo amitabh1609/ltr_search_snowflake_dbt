@@ -1,0 +1,16 @@
+{
+  "doc_id": "tasks-intro_a1e184b8d40e",
+  "title": "Running tasks \u00b6",
+  "content": "After a task is created, the task owner must have the following privileges for the task to run: Object Privilege Notes Account EXECUTE TASK Required to run any tasks the role owns. Revoking the EXECUTE TASK privilege on a role prevents all subsequent task runs from starting under that role. Account EXECUTE MANAGED TASK Required only for tasks that rely on serverless compute resources. Database USAGE Schema USAGE Task USAGE Warehouse USAGE Required only for tasks that rely on user-managed warehouses. In addition, the role must have the permissions required to run the SQL statement that the task runs. Note By default, Snowflake runs tasks by using the system user with the privileges of the task owner role.\nTo run a task as a specific user, configure the task with EXECUTE AS USER. For more information, see Run tasks with user privileges .",
+  "section_type": "guide",
+  "source_system": "snowflake",
+  "heading_depth": 4,
+  "chunk_position": 0.6458,
+  "url": "https://docs.snowflake.com/en/user-guide/tasks-intro",
+  "url_depth": 3,
+  "has_code_block": false,
+  "has_table": false,
+  "doc_length_tokens": 143,
+  "last_updated": null,
+  "parent_doc_id": "tasks-intro_22cdaf82db39"
+}

@@ -1,0 +1,16 @@
+{
+  "doc_id": "sources_eb3efc499a88",
+  "title": "Declaring a source \u200b",
+  "content": "Sources are defined in .yml files nested under a sources: key. ```.yml``` ```sources:``` ```sources : - name : jaffle_shop database : raw schema : jaffle_shop tables : - name : orders - name : customers - name : stripe tables : - name : payments``` ```sources : - name : jaffle_shop database : raw schema : jaffle_shop tables : - name : orders - name : customers - name : stripe tables : - name : payments``` *By default, schema will be the same as name . Add schema only if you want to use a source name that differs from the existing schema. ```schema``` ```name``` ```schema``` If you're not already familiar with these files, be sure to check out the documentation on properties.yml files before proceeding.",
+  "section_type": "guide",
+  "source_system": "dbt",
+  "heading_depth": 3,
+  "chunk_position": 0.2,
+  "url": "https://docs.getdbt.com/docs/build/sources",
+  "url_depth": 3,
+  "has_code_block": true,
+  "has_table": false,
+  "doc_length_tokens": 127,
+  "last_updated": null,
+  "parent_doc_id": "sources_1373c9f830d5"
+}

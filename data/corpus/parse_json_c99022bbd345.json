@@ -1,0 +1,16 @@
+{
+  "doc_id": "parse_json_c99022bbd345",
+  "title": "Storing values of different data types in a VARIANT column \u00b6",
+  "content": "This example stores different types of data in a VARIANT column by calling PARSE_JSON to parse strings. Create and fill a table. The INSERT statement uses PARSE_JSON to insert VARIANT values in the v column\nof the table. ```v``` ```CREATE OR REPLACE TABLE vartab ( n NUMBER ( 2 ) , v VARIANT ) ; INSERT INTO vartab SELECT column1 AS n , PARSE_JSON ( column2 ) AS v FROM VALUES ( 1 , 'null' ) , ( 2 , null ) , ( 3 , 'true' ) , ( 4 , '-17' ) , ( 5 , '123.12' ) , ( 6 , '1.912e2' ) , ( 7 , '\"Om ara pa ca na dhih\"  ' ) , ( 8 , '[-1, 12, 289, 2188, false,]' ) , ( 9 , '{ \"x\" : \"abc\", \"y\" : false, \"z\": 10} ' ) AS vals ;``` Query the data. The query uses the TYPEOF function to show the data types of\nthe values stored in the VARIANT values. ```SELECT n , v , TYPEOF ( v ) FROM vartab ORDER BY n ;``` ```+---+------------------------+------------+ | N | V | TYPEOF ( V ) | |---+------------------------+------------| | 1 | null | NULL_VALUE | | 2 | NULL | NULL | | 3 | true | BOOLEAN | | 4 | - 17 | INTEGER | | 5 | 123.12 | DECIMAL | | 6 | 1 . 912000000000000e + 02 | DOUBLE | | 7 | \"Om ara pa ca na dhih\" | VARCHAR | | 8 | [ | ARRAY | | | - 1 , | | | | 12 , | | | | 289 , | | | | 2188 , | | | | false , | | | | undefined | | | | ] | | | 9 | { | OBJECT | | | \"x\" : \"abc\" , | | | | \"y\" : false , | | | | \"z\" : 10 | | | | } | | +---+------------------------+------------+```",
+  "section_type": "reference",
+  "source_system": "snowflake",
+  "heading_depth": 3,
+  "chunk_position": 0.5385,
+  "url": "https://docs.snowflake.com/en/sql-reference/functions/parse_json",
+  "url_depth": 4,
+  "has_code_block": true,
+  "has_table": false,
+  "doc_length_tokens": 338,
+  "last_updated": null,
+  "parent_doc_id": "parse_json_33118f2e3a22"
+}

@@ -1,0 +1,16 @@
+{
+  "doc_id": "snowflake-configs_b01c0ba0cef6",
+  "title": "Reference Semantic Views in other dbt models \u200b",
+  "content": "Use ref() for Semantic Views defined in your dbt project, and use source() for existing external Semantic Views. ```ref()``` ```source()``` ```{{ config ( materialized = 'view' ) }} select * from semantic_view ( {{ ref ( '<semantic_view_model_name>' ) }} METRICS . . . DIMENSIONS . . . WHERE . . . )``` ```{{ config ( materialized = 'view' ) }} select * from semantic_view ( {{ ref ( '<semantic_view_model_name>' ) }} METRICS . . . DIMENSIONS . . . WHERE . . . )``` ```{{ config ( materialized = 'table' ) }} select * from semantic_view ( {{ source ( '<source_name>' , '<semantic_view>' ) }} METRICS . . . DIMENSIONS . . . WHERE . . . )``` ```{{ config ( materialized = 'table' ) }} select * from semantic_view ( {{ source ( '<source_name>' , '<semantic_view>' ) }} METRICS . . . DIMENSIONS . . . WHERE . . . )```",
+  "section_type": "reference",
+  "source_system": "dbt",
+  "heading_depth": 4,
+  "chunk_position": 0.3548,
+  "url": "https://docs.getdbt.com/reference/resource-configs/snowflake-configs",
+  "url_depth": 3,
+  "has_code_block": true,
+  "has_table": false,
+  "doc_length_tokens": 152,
+  "last_updated": null,
+  "parent_doc_id": "snowflake-configs_630692246a83"
+}

@@ -1,0 +1,16 @@
+{
+  "doc_id": "warehouses-overview_c555417a2318",
+  "title": "Warehouse usage in sessions \u00b6",
+  "content": "When a session is initiated in Snowflake, the session does not, by default, have a warehouse associated with it. Until a session has a\nwarehouse associated with it, queries cannot be submitted within the session.",
+  "section_type": "guide",
+  "source_system": "snowflake",
+  "heading_depth": 2,
+  "chunk_position": 0.5625,
+  "url": "https://docs.snowflake.com/en/user-guide/warehouses-overview",
+  "url_depth": 3,
+  "has_code_block": false,
+  "has_table": false,
+  "doc_length_tokens": 35,
+  "last_updated": null,
+  "parent_doc_id": "warehouses-overview_bd9b5536b57f"
+}

@@ -1,0 +1,16 @@
+{
+  "doc_id": "credits_ae4282d78325",
+  "title": "Understanding overall cost \u00b6",
+  "content": "Note This topic describes foundational costs associated with using Snowflake (compute costs, storage costs, and data transfer costs).\nSpecific Snowflake features (for example, Snowflake Cortex and Snowpark Container Services) incur costs in unique ways, and are not\ndiscussed in this topic.",
+  "section_type": "guide",
+  "source_system": "snowflake",
+  "heading_depth": 1,
+  "chunk_position": 0.25,
+  "url": "https://docs.snowflake.com/en/user-guide/credits",
+  "url_depth": 3,
+  "has_code_block": false,
+  "has_table": false,
+  "doc_length_tokens": 41,
+  "last_updated": null,
+  "parent_doc_id": "credits_704ffa143180"
+}

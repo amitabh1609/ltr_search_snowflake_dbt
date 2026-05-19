@@ -1,0 +1,16 @@
+{
+  "doc_id": "incremental-models_dc6c27fff892",
+  "title": "What if the columns of my incremental model change? \u200b",
+  "content": "Incremental models can be configured to include an optional on_schema_change parameter to enable additional control when incremental model columns change. These options enable dbt to continue running incremental models in the presence of schema changes, resulting in fewer --full-refresh scenarios and saving query costs. ```on_schema_change``` ```--full-refresh``` You can configure the on_schema_change setting as follows. ```on_schema_change``` ```models : +on_schema_change : \"sync_all_columns\"``` ```models : +on_schema_change : \"sync_all_columns\"``` ```{{ config ( materialized = 'incremental' , unique_key = 'date_day' , on_schema_change = 'fail' ) }}``` ```{{ config ( materialized = 'incremental' , unique_key = 'date_day' , on_schema_change = 'fail' ) }}``` The possible values for on_schema_change are: ```on_schema_change``` ignore : Default behavior (see below). fail : Triggers an error message when the source and target schemas diverge append_new_columns : Append new columns to the existing table. Note that this setting does not remove columns from the existing table that are not present in the new data. sync_all_columns : Adds any new columns to the existing table, and removes any columns that are now missing. Note that this is inclusive of data type changes. On BigQuery, changing column types requires a full table scan; be mindful of the trade-offs when implementing. ignore : Default behavior (see below). ```ignore``` fail : Triggers an error message when the source and target schemas diverge ```fail``` append_new_columns : Append new columns to the existing table. Note that this setting does not remove columns from the existing table that are not present in the new data. ```append_new_columns``` sync_all_columns : Adds any new columns to the existing table, and removes any columns that are now missing. Note that this is inclusive of data type changes. On BigQuery, changing column types requires a full table scan; be mindful of the trade-offs when implementing. ```sync_all_columns``` Note : None of the on_schema_change behaviors backfill values in old records for newly added columns. If you need to populate those values, we recommend running manual updates, or triggering a --full-refresh . ```on_schema_change``` ```--full-refresh``` ```on_schema_change``` Currently, on_schema_change only tracks top-level column changes. It does not track nested column changes. For example, on BigQuery, adding, removing, or modifying a nested column will not trigger a schema change, even if on_schema_change is set appropriately",
+  "section_type": "guide",
+  "source_system": "dbt",
+  "heading_depth": 2,
+  "chunk_position": 0.75,
+  "url": "https://docs.getdbt.com/docs/build/incremental-models",
+  "url_depth": 3,
+  "has_code_block": true,
+  "has_table": false,
+  "doc_length_tokens": 365,
+  "last_updated": null,
+  "parent_doc_id": "incremental-models_331abe84434e"
+}

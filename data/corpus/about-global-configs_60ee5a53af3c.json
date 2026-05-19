@@ -1,0 +1,16 @@
+{
+  "doc_id": "about-global-configs_60ee5a53af3c",
+  "title": "Common flag examples \u200b",
+  "content": "Use the --target flag to specify which target (environment) to use when running dbt commands. For example: ```--target``` ```dbt run --target dev dbt run --target prod dbt build --target staging``` ```dbt run --target dev dbt run --target prod dbt build --target staging``` The --target flag allows you to run the same dbt project against different environments without modifying your configuration files. Define the target in your profiles.yml file. Learn more about connection profiles and targets . ```--target``` ```profiles.yml``` Use this table to compare all available flags and how to configure them across interfaces: dbt CLI : Indicates whether the flag is supported in the dbt platform -supported CLI . Type / default : Shows the accepted value type and default. In project : Indicates whether you can set the flag in dbt_project.yml . Env var : Shows the corresponding environment variable name, when available. In general, v1.10 and earlier use the DBT_ prefix, while v1.11+ uses the DBT_ENGINE_ prefix. CLI flags : Lists command-line options for setting the flag for a specific invocation. dbt CLI : Indicates whether the flag is supported in the dbt platform -supported CLI . Type / default : Shows the accepted value type and default. In project : Indicates whether you can set the flag in dbt_project.yml . ```dbt_project.yml``` Env var : Shows the corresponding environment variable name, when available. In general, v1.10 and earlier use the DBT_ prefix, while v1.11+ uses the DBT_ENGINE_ prefix. ```DBT_``` ```DBT_ENGINE_``` CLI flags : Lists command-line options for setting the flag for a specific invocation.",
+  "section_type": "reference",
+  "source_system": "dbt",
+  "heading_depth": 3,
+  "chunk_position": 0.7143,
+  "url": "https://docs.getdbt.com/reference/global-configs/about-global-configs",
+  "url_depth": 3,
+  "has_code_block": true,
+  "has_table": false,
+  "doc_length_tokens": 256,
+  "last_updated": null,
+  "parent_doc_id": "about-global-configs_4bd14ce9ede5"
+}

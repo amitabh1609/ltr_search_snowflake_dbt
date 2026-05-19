@@ -1,0 +1,16 @@
+{
+  "doc_id": "snowflake-configs_8cdaebfd1e19",
+  "title": "Avoiding tmp relation conflicts \u200b",
+  "content": "To prevent name collisions across concurrent runs, override the snowflake__resolve_incremental_tmp_relation dispatch macro to redirect the tmp relation to a dedicated schema: ```snowflake__resolve_incremental_tmp_relation``` ```{ % macro snowflake__resolve_incremental_tmp_relation ( tmp_relation ) % } {{ return ( tmp_relation . incorporate ( schema = 'scratch' ) ) }} { % endmacro % }``` ```{ % macro snowflake__resolve_incremental_tmp_relation ( tmp_relation ) % } {{ return ( tmp_relation . incorporate ( schema = 'scratch' ) ) }} { % endmacro % }``` This macro receives the default tmp relation object and returns a modified version. Common overrides include appending a developer username, a CI job ID, or a target name to the schema to ensure isolation across concurrent runs. To append a target name to the schema: ```{ % macro snowflake__resolve_incremental_tmp_relation ( tmp_relation ) % } { % - set scratch_schema = target . schema ~ '_scratch_' ~ env_var ( 'DBT_JOB_ID' , target . name ) - % } {{ return ( tmp_relation . incorporate ( schema = scratch_schema ) ) }} { % endmacro % }``` ```{ % macro snowflake__resolve_incremental_tmp_relation ( tmp_relation ) % } { % - set scratch_schema = target . schema ~ '_scratch_' ~ env_var ( 'DBT_JOB_ID' , target . name ) - % } {{ return ( tmp_relation . incorporate ( schema = scratch_schema ) ) }} { % endmacro % }```",
+  "section_type": "reference",
+  "source_system": "dbt",
+  "heading_depth": 3,
+  "chunk_position": 0.4194,
+  "url": "https://docs.getdbt.com/reference/resource-configs/snowflake-configs",
+  "url_depth": 3,
+  "has_code_block": true,
+  "has_table": false,
+  "doc_length_tokens": 221,
+  "last_updated": null,
+  "parent_doc_id": "snowflake-configs_630692246a83"
+}

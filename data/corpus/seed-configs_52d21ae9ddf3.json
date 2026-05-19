@@ -1,0 +1,16 @@
+{
+  "doc_id": "seed-configs_52d21ae9ddf3",
+  "title": "Configuring seeds \u200b",
+  "content": "Seeds can only be configured from YAML files, either in dbt_project.yml or within an individual seed's YAML properties. It is not possible to configure a seed from within its CSV file. ```dbt_project.yml``` Seed configurations, like model configurations, are applied hierarchically \u2014 configurations applied to a marketing subdirectory will take precedence over configurations applied to the entire jaffle_shop project, and configurations defined in a specific seed's properties will override configurations defined in dbt_project.yml . ```marketing``` ```jaffle_shop``` ```dbt_project.yml```",
+  "section_type": "reference",
+  "source_system": "dbt",
+  "heading_depth": 2,
+  "chunk_position": 0.3333,
+  "url": "https://docs.getdbt.com/reference/seed-configs",
+  "url_depth": 2,
+  "has_code_block": true,
+  "has_table": false,
+  "doc_length_tokens": 76,
+  "last_updated": null,
+  "parent_doc_id": "seed-configs_6f80eb016df7"
+}

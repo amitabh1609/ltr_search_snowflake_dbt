@@ -1,0 +1,16 @@
+{
+  "doc_id": "incremental-models_a2ef5e87a406",
+  "title": "Defining a unique key \u200b",
+  "content": "Defining the optional unique_key parameter enables updating existing rows instead of just appending new rows. If new information arrives for an existing unique_key , that new information can replace the current information instead of being appended to the table. If a duplicate row arrives, it can be ignored. Refer to strategy specific configs for more options on managing this update behavior, like choosing only specific columns to update. ```unique_key``` ```unique_key``` If you don't specify a unique_key , most adapters will result in append -only behavior, which means dbt inserts all rows returned by the model's SQL into the preexisting target table without regard for whether the rows represent duplicates. ```unique_key``` ```append``` The optional unique_key parameter specifies a field (or combination of fields) that defines the grain of your model. That is, the field(s) identify a single unique row. You can define unique_key in a configuration block at the top of your model, and it can be a single column name or a list of column names. ```unique_key``` ```unique_key``` The unique_key should be supplied in your model definition as a string representing a single column or a list of single-quoted column names that can be used together, for example, ['col1', 'col2', \u2026]) . Columns used in this way should not contain any nulls, or the incremental model may fail to match rows and generate duplicate rows. Either ensure that each column has no nulls (for example with coalesce(COLUMN_NAME, 'VALUE_IF_NULL') ) or define a single-column surrogate key (for example with dbt_utils.generate_surrogate_key ). ```unique_key``` ```['col1', 'col2', \u2026])``` ```coalesce(COLUMN_NAME, 'VALUE_IF_NULL')``` ```dbt_utils.generate_surrogate_key``` In cases where you need multiple columns in combination to uniquely identify each row, we recommend you pass these columns as a list ( unique_key = ['user_id', 'session_number'] ), rather than a string expression ( unique_key = 'concat(user_id, session_number)' ). By using the first syntax, which is more universal, dbt can ensure that the columns will be templated into your incremental model materialization in a way that's appropriate to your database. When you pass a list in this way, please ensure that each column does not contain any nulls, or the incremental model run may fail. Alternatively, you can define a single-column surrogate key , for example with dbt_utils.generate_surrogate_key",
+  "section_type": "guide",
+  "source_system": "dbt",
+  "heading_depth": 3,
+  "chunk_position": 0.5,
+  "url": "https://docs.getdbt.com/docs/build/incremental-models",
+  "url_depth": 3,
+  "has_code_block": true,
+  "has_table": false,
+  "doc_length_tokens": 366,
+  "last_updated": null,
+  "parent_doc_id": "incremental-models_331abe84434e"
+}

@@ -1,0 +1,16 @@
+{
+  "doc_id": "warehouses-overview_f862818caee5",
+  "title": "Access control requirements \u00b6",
+  "content": "Privilege Object Notes USAGE SYSTEM$STREAMLIT_NOTEBOOK_WH By default, the PUBLIC role has USAGE privileges. ACCOUNTADMIN can grant and revoke USAGE privileges. MONITOR, OPERATE, APPLYBUDGET SYSTEM$STREAMLIT_NOTEBOOK_WH Available to the ACCOUNTADMIN and grantable by the ACCOUNTADMIN to other roles.",
+  "section_type": "guide",
+  "source_system": "snowflake",
+  "heading_depth": 4,
+  "chunk_position": 0.875,
+  "url": "https://docs.snowflake.com/en/user-guide/warehouses-overview",
+  "url_depth": 3,
+  "has_code_block": false,
+  "has_table": false,
+  "doc_length_tokens": 36,
+  "last_updated": null,
+  "parent_doc_id": "warehouses-overview_bd9b5536b57f"
+}

@@ -1,0 +1,16 @@
+{
+  "doc_id": "data-load-overview_fd3e13827cc5",
+  "title": "Alternatives to loading data \u00b6",
+  "content": "You can use the following option to query your data in cloud storage without loading it into Snowflake tables.",
+  "section_type": "guide",
+  "source_system": "snowflake",
+  "heading_depth": 2,
+  "chunk_position": 0.9,
+  "url": "https://docs.snowflake.com/en/user-guide/data-load-overview",
+  "url_depth": 3,
+  "has_code_block": false,
+  "has_table": false,
+  "doc_length_tokens": 19,
+  "last_updated": null,
+  "parent_doc_id": "data-load-overview_a76b77c2f1e9"
+}

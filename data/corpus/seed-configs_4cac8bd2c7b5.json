@@ -1,0 +1,16 @@
+{
+  "doc_id": "seed-configs_4cac8bd2c7b5",
+  "title": "Seed-specific configurations \u200b",
+  "content": "Resource-specific configurations are applicable to only one dbt resource type rather than multiple resource types. You can define these settings in the project file ( dbt_project.yml ), a property file ( models/properties.yml for models, similarly for other resources), or within the resource\u2019s file using the {{ config() }} macro. ```dbt_project.yml``` ```models/properties.yml``` ```{{ config() }}``` The following resource-specific configurations are only available to Seeds : Project file Property file Project file Property file Property file ```seeds : <resource-path> : + quote_columns : true | false + column_types : {column_name: datatype} + delimiter : <string>``` ```seeds : <resource-path> : + quote_columns : true | false + column_types : {column_name: datatype} + delimiter : <string>``` ```seeds : - name : [ <seed - name > ] config : quote_columns : true | false column_types : {column_name: datatype} delimiter : <string>``` ```seeds : - name : [ <seed - name > ] config : quote_columns : true | false column_types : {column_name: datatype} delimiter : <string>```",
+  "section_type": "reference",
+  "source_system": "dbt",
+  "heading_depth": 3,
+  "chunk_position": 0.1111,
+  "url": "https://docs.getdbt.com/reference/seed-configs",
+  "url_depth": 2,
+  "has_code_block": true,
+  "has_table": false,
+  "doc_length_tokens": 162,
+  "last_updated": null,
+  "parent_doc_id": "seed-configs_6f80eb016df7"
+}

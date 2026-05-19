@@ -1,0 +1,16 @@
+{
+  "doc_id": "snapshot-configs_3bf3a6a5c104",
+  "title": "Snapshot-specific configurations \u200b",
+  "content": "Resource-specific configurations are applicable to only one dbt resource type rather than multiple resource types. You can define these settings in the project file ( dbt_project.yml ), a property file ( models/properties.yml for models, similarly for other resources), or within the resource\u2019s file using the {{ config() }} macro. ```dbt_project.yml``` ```models/properties.yml``` ```{{ config() }}``` The following resource-specific configurations are only available to Snapshots : Project file Property file SQL file config Project file Property file SQL file config Property file SQL file config SQL file config Starting from the dbt Latest release track and dbt Core v1.9, defining snapshots in a .sql file using a config block is a legacy method. You can define snapshots in properties YAML files using the latest snapshot-specific configurations . For new snapshots, we recommend using these latest configs. If applying them to existing snapshots, you'll need to migrate over. ```.sql```",
+  "section_type": "reference",
+  "source_system": "dbt",
+  "heading_depth": 3,
+  "chunk_position": 0.25,
+  "url": "https://docs.getdbt.com/reference/snapshot-configs",
+  "url_depth": 2,
+  "has_code_block": true,
+  "has_table": false,
+  "doc_length_tokens": 146,
+  "last_updated": null,
+  "parent_doc_id": "snapshot-configs_c6946ebce9c5"
+}

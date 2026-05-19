@@ -1,0 +1,16 @@
+{
+  "doc_id": "snapshots_309bcec281ed",
+  "title": "How snapshots work \u200b",
+  "content": "When you run the dbt snapshot command : ```dbt snapshot``` On the first run: dbt will create the initial snapshot table \u2014 this will be the result set of your select statement, with additional columns including dbt_valid_from and dbt_valid_to . All records will have a dbt_valid_to = null or the value specified in dbt_valid_to_current (available in dbt Core 1.9+) if configured. On subsequent runs: dbt will check which records have changed or if any new records have been created: The dbt_valid_to column will be updated for any existing records that have changed. The updated record and any new records will be inserted into the snapshot table. These records will now have dbt_valid_to = null or the value configured in dbt_valid_to_current (available in dbt Core v1.9+). On the first run: dbt will create the initial snapshot table \u2014 this will be the result set of your select statement, with additional columns including dbt_valid_from and dbt_valid_to . All records will have a dbt_valid_to = null or the value specified in dbt_valid_to_current (available in dbt Core 1.9+) if configured. ```select``` ```dbt_valid_from``` ```dbt_valid_to``` ```dbt_valid_to = null``` ```dbt_valid_to_current``` On subsequent runs: dbt will check which records have changed or if any new records have been created: The dbt_valid_to column will be updated for any existing records that have changed. The updated record and any new records will be inserted into the snapshot table. These records will now have dbt_valid_to = null or the value configured in dbt_valid_to_current (available in dbt Core v1.9+). The dbt_valid_to column will be updated for any existing records that have changed. The updated record and any new records will be inserted into the snapshot table. These records will now have dbt_valid_to = null or the value configured in dbt_valid_to_current (available in dbt Core v1.9+). The dbt_valid_to column will be updated for any existing records that have changed. ```dbt_valid_to``` The updated record and any new records will be inserted into the snapshot table. These records will now have dbt_valid_to = null or the value configured in dbt_valid_to_current (available in dbt Core v1.9+). ```dbt_valid_to = null``` ```dbt_valid_to_current``` Snapshots can be referenced in downstream models the same way as referencing models \u2014 by using the ref function.",
+  "section_type": "guide",
+  "source_system": "dbt",
+  "heading_depth": 3,
+  "chunk_position": 0.3333,
+  "url": "https://docs.getdbt.com/docs/build/snapshots",
+  "url_depth": 3,
+  "has_code_block": true,
+  "has_table": false,
+  "doc_length_tokens": 363,
+  "last_updated": null,
+  "parent_doc_id": "snapshots_c58919026113"
+}

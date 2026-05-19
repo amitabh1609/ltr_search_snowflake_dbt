@@ -1,0 +1,16 @@
+{
+  "doc_id": "tasks-intro_539051d0829b",
+  "title": "Task functions \u00b6",
+  "content": "To support retrieving information about tasks, Snowflake provides the following set of functions: SYSTEM$CURRENT_USER_TASK_NAME SYSTEM$TASK_RUNTIME_INFO TASK_HISTORY TASK_DEPENDENTS SYSTEM$CURRENT_USER_TASK_NAME SYSTEM$TASK_RUNTIME_INFO TASK_HISTORY TASK_DEPENDENTS TaskContext.get_current_task_name TaskContext.get_runtime_info TaskResource.fetch_task_dependents TaskContext.get_current_task_name TaskContext.get_runtime_info TaskResource.fetch_task_dependents",
+  "section_type": "guide",
+  "source_system": "snowflake",
+  "heading_depth": 2,
+  "chunk_position": 0.9583,
+  "url": "https://docs.snowflake.com/en/user-guide/tasks-intro",
+  "url_depth": 3,
+  "has_code_block": false,
+  "has_table": false,
+  "doc_length_tokens": 27,
+  "last_updated": null,
+  "parent_doc_id": "tasks-intro_22cdaf82db39"
+}

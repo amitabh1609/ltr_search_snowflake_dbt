@@ -1,0 +1,16 @@
+{
+  "doc_id": "snowflake-configs_27f79d77b3d6",
+  "title": "Target lag \u200b",
+  "content": "Snowflake allows two configuration scenarios for scheduling automatic refreshes: Time-based \u2014 Provide a value of the form <int> { seconds | minutes | hours | days } . For example, if the dynamic table needs to be updated every 30 minutes, use target_lag='30 minutes' . Downstream \u2014 Applicable when the dynamic table is referenced by other dynamic tables. In this scenario, target_lag='downstream' allows for refreshes to be controlled at the target, instead of at each layer. Time-based \u2014 Provide a value of the form <int> { seconds | minutes | hours | days } . For example, if the dynamic table needs to be updated every 30 minutes, use target_lag='30 minutes' . ```<int> { seconds | minutes | hours | days }``` ```target_lag='30 minutes'``` Downstream \u2014 Applicable when the dynamic table is referenced by other dynamic tables. In this scenario, target_lag='downstream' allows for refreshes to be controlled at the target, instead of at each layer. ```target_lag='downstream'``` Learn more about target_lag in Snowflake's docs . Please note that Snowflake supports a target lag of 1 minute or longer. ```target_lag```",
+  "section_type": "reference",
+  "source_system": "dbt",
+  "heading_depth": 3,
+  "chunk_position": 0.129,
+  "url": "https://docs.getdbt.com/reference/resource-configs/snowflake-configs",
+  "url_depth": 3,
+  "has_code_block": true,
+  "has_table": false,
+  "doc_length_tokens": 178,
+  "last_updated": null,
+  "parent_doc_id": "snowflake-configs_630692246a83"
+}

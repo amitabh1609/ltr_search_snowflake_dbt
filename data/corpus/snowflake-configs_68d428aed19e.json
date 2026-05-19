@@ -1,0 +1,16 @@
+{
+  "doc_id": "snowflake-configs_68d428aed19e",
+  "title": "Was this page helpful?",
+  "content": "This site is protected by reCAPTCHA and the Google Privacy Policy and Terms of Service apply. Snowflake dbt Fusion dbt Core Snowflake dbt Fusion dbt Core dbt Fusion dbt Core dbt Core",
+  "section_type": "reference",
+  "source_system": "dbt",
+  "heading_depth": 2,
+  "chunk_position": 0.9677,
+  "url": "https://docs.getdbt.com/reference/resource-configs/snowflake-configs",
+  "url_depth": 3,
+  "has_code_block": false,
+  "has_table": false,
+  "doc_length_tokens": 32,
+  "last_updated": null,
+  "parent_doc_id": "snowflake-configs_630692246a83"
+}

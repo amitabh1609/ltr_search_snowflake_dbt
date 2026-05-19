@@ -1,0 +1,16 @@
+{
+  "doc_id": "tasks-intro_f931f469b258",
+  "title": "Create a task using the serverless compute model \u00b6",
+  "content": "Use CREATE TASK to define the task. Don\u2019t include the WAREHOUSE parameter. The role that runs the task must have the global EXECUTE MANAGED TASK privilege. For more information, see Task security . The following example creates a task that runs every hour. ```CREATE TASK SCHEDULED_T1 SCHEDULE = '60 MINUTES' AS SELECT 1 ;``` ```from datetime import timedelta from snowflake.core.task import Cron, Task\n\ntasks = root.databases[ \"TEST_DB\" ].schemas[ \"TEST_SCHEMA\" ].tasks\n\ntask = tasks.create(\n    Task(\n        name= \"SCHEDULED_T1\" ,\n        definition= \"SELECT 1\" ,\n        schedule=timedelta(minutes= 60 ),\n        ),\n    )```",
+  "section_type": "guide",
+  "source_system": "snowflake",
+  "heading_depth": 4,
+  "chunk_position": 0.125,
+  "url": "https://docs.snowflake.com/en/user-guide/tasks-intro",
+  "url_depth": 3,
+  "has_code_block": true,
+  "has_table": false,
+  "doc_length_tokens": 86,
+  "last_updated": null,
+  "parent_doc_id": "tasks-intro_22cdaf82db39"
+}

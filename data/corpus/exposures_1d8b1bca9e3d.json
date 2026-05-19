@@ -1,0 +1,16 @@
+{
+  "doc_id": "exposures_1d8b1bca9e3d",
+  "title": "Add Exposures to your DAG",
+  "content": "Exposures make it possible to define and describe a downstream use of your dbt project, such as in a dashboard, application, or data science pipeline. By defining exposures, you can then: run, test, and list resources that feed into your exposure populate a dedicated page in the auto-generated documentation site with context relevant to data consumers run, test, and list resources that feed into your exposure populate a dedicated page in the auto-generated documentation site with context relevant to data consumers Exposures can be defined in two ways: Manual \u2014 Declared explicitly in your project\u2019s YAML files. Automatic \u2014 dbt creates and visualizes downstream exposures automatically for supported integrations, removing the need for manual YAML definitions. These downstream exposures are stored in dbt\u2019s metadata system, appear in Catalog , and behave like manual exposures. However, they don\u2019t exist in YAML files. Manual \u2014 Declared explicitly in your project\u2019s YAML files. Automatic \u2014 dbt creates and visualizes downstream exposures automatically for supported integrations, removing the need for manual YAML definitions. These downstream exposures are stored in dbt\u2019s metadata system, appear in Catalog , and behave like manual exposures. However, they don\u2019t exist in YAML files.",
+  "section_type": "guide",
+  "source_system": "dbt",
+  "heading_depth": 1,
+  "chunk_position": 0.1429,
+  "url": "https://docs.getdbt.com/docs/build/exposures",
+  "url_depth": 3,
+  "has_code_block": false,
+  "has_table": false,
+  "doc_length_tokens": 194,
+  "last_updated": null,
+  "parent_doc_id": "exposures_3fb70bf270c8"
+}

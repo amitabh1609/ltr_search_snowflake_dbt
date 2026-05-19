@@ -1,0 +1,16 @@
+{
+  "doc_id": "flatten_f630c425d795",
+  "title": "Syntax \u00b6",
+  "content": "```FLATTEN ( INPUT = > <expr> [ , PATH = > <constant_expr> ] [ , OUTER = > TRUE | FALSE ] [ , RECURSIVE = > TRUE | FALSE ] [ , MODE = > 'OBJECT' | 'ARRAY' | 'BOTH' ] )```",
+  "section_type": "reference",
+  "source_system": "snowflake",
+  "heading_depth": 2,
+  "chunk_position": 0.25,
+  "url": "https://docs.snowflake.com/en/sql-reference/functions/flatten",
+  "url_depth": 4,
+  "has_code_block": true,
+  "has_table": false,
+  "doc_length_tokens": 43,
+  "last_updated": null,
+  "parent_doc_id": "flatten_ca50a7997a17"
+}

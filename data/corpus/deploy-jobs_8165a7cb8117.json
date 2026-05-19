@@ -1,0 +1,16 @@
+{
+  "doc_id": "deploy-jobs_8165a7cb8117",
+  "title": "Create and schedule jobs \u200b",
+  "content": ". Completes on \u2014 Select the job run status(es) that will enqueue the deploy job. On your deployment environment page, click Create job > Deploy job to create a new deploy job. Options in the Job settings section: Job name \u2014 Specify the name for the deploy job. For example, Daily build . (Optional) Description \u2014 Provide a description of what the job does (for example, what the job consumes and what the job produces). Environment \u2014  By default, it\u2019s set to the deployment environment you created the deploy job from. Job name \u2014 Specify the name for the deploy job. For example, Daily build . (Optional) Description \u2014 Provide a description of what the job does (for example, what the job consumes and what the job produces). Environment \u2014  By default, it\u2019s set to the deployment environment you created the deploy job from. Job name \u2014 Specify the name for the deploy job. For example, Daily build . ```Daily build``` (Optional) Description \u2014 Provide a description of what the job does (for example, what the job consumes and what the job produces). Environment \u2014  By default, it\u2019s set to the deployment environment you created the deploy job from. Options in the Execution settings section: Commands \u2014 By default, it includes the dbt build command. Click Add command to add more commands that you want to be invoked when the job runs. During a job run, built-in commands are \"chained\" together and if one run step fails, the entire job fails with an \"Error\" status. Generate docs on run \u2014 Enable this option if you want to generate project docs when this deploy job runs. If the step fails, the job can succeed if subsequent steps pass. Run source freshness \u2014 Enable this option to invoke the dbt source freshness command before running the deploy job. If the step fails, the job can succeed if subsequent steps pass. Refer to Source freshness for more details. Commands \u2014 By default, it includes the dbt build command. Click Add command to add more commands that you want to be invoked when the job runs. During a job run, built-in commands are \"chained\" together and if one run step fails, the entire job fails with an \"Error\" status. Generate docs on run \u2014 Enable this option if you want to generate project docs when this deploy job runs. If the step fails, the job can succeed if subsequent steps pass. Run source freshness \u2014 Enable this option to invoke the dbt source freshness command before running the deploy job. If the step fails, the job can succeed if subsequent steps pass. Refer to Source freshness for more details",
+  "section_type": "guide",
+  "source_system": "dbt",
+  "heading_depth": 2,
+  "chunk_position": 0.2619,
+  "url": "https://docs.getdbt.com/docs/deploy/deploy-jobs",
+  "url_depth": 3,
+  "has_code_block": true,
+  "has_table": false,
+  "doc_length_tokens": 445,
+  "last_updated": null,
+  "parent_doc_id": "deploy-jobs_b4d299d10bda"
+}

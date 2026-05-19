@@ -1,0 +1,16 @@
+{
+  "doc_id": "tables-clustering-keys_bd227110bafd",
+  "title": "Dropping the Clustering Keys for a Table \u00b6",
+  "content": "At any time, you can drop the clustering key for a table using ALTER TABLE : ```ALTER TABLE <name> DROP CLUSTERING KEY``` For example: ```ALTER TABLE t1 DROP CLUSTERING KEY ; SHOW TABLES LIKE 't1' ; +-------------------------------+------+---------------+-------------+-------+---------+------------+------+-------+----------+----------------+----------------------+ | created_on | name | database_name | schema_name | kind | comment | cluster_by | rows | bytes | owner | retention_time | automatic_clustering | |-------------------------------+------+---------------+-------------+-------+---------+------------+------+-------+----------+----------------+----------------------| | 2019 - 06 - 20 12 : 06 : 07.517 - 0700 | T1 | TESTDB | PUBLIC | TABLE | | | 0 | 0 | SYSADMIN | 1 | OFF | +-------------------------------+------+---------------+-------------+-------+---------+------------+------+-------+----------+----------------+----------------------+``` Was this page helpful? On this page What is a Clustering Key? Benefits of Defining Clustering Keys (for Very Large Tables) Considerations for Choosing Clustering for a Table Strategies for Selecting Clustering Keys Reclustering Defining Clustered Tables What is a Clustering Key? Benefits of Defining Clustering Keys (for Very Large Tables) Considerations for Choosing Clustering for a Table Strategies for Selecting Clustering Keys Reclustering Defining Clustered Tables",
+  "section_type": "guide",
+  "source_system": "snowflake",
+  "heading_depth": 3,
+  "chunk_position": 0.9333,
+  "url": "https://docs.snowflake.com/en/user-guide/tables-clustering-keys",
+  "url_depth": 3,
+  "has_code_block": true,
+  "has_table": false,
+  "doc_length_tokens": 165,
+  "last_updated": null,
+  "parent_doc_id": "tables-clustering-keys_2db85972795c"
+}

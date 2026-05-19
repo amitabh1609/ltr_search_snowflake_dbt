@@ -1,0 +1,16 @@
+{
+  "doc_id": "cost-exploring-compute_6e328df47792",
+  "title": "Compute for Cortex Search \u00b6",
+  "content": "This query shows the credit consumption for each Cortex Search Service,\naggregated daily, including both serving and embed text token consumption. ```SELECT * FROM SNOWFLAKE . ACCOUNT_USAGE . CORTEX_SEARCH_DAILY_USAGE_HISTORY ;``` This query shows the serving credit consumption for each Cortex Search Service,\naggregated in one hour increments. ```SELECT * FROM SNOWFLAKE . ACCOUNT_USAGE . CORTEX_SEARCH_SERVING_USAGE_HISTORY ;```",
+  "section_type": "guide",
+  "source_system": "snowflake",
+  "heading_depth": 4,
+  "chunk_position": 0.8667,
+  "url": "https://docs.snowflake.com/en/user-guide/cost-exploring-compute",
+  "url_depth": 3,
+  "has_code_block": true,
+  "has_table": false,
+  "doc_length_tokens": 56,
+  "last_updated": null,
+  "parent_doc_id": "cost-exploring-compute_3adfcdc7b0e3"
+}

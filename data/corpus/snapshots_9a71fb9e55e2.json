@@ -1,0 +1,16 @@
+{
+  "doc_id": "snapshots_9a71fb9e55e2",
+  "title": "FAQs \u200b",
+  "content": "To run one snapshot, use the --select flag, followed by the name of the snapshot: ```--select``` ```$ dbt snapshot --select order_snapshot``` ```$ dbt snapshot --select order_snapshot``` Check out the model selection syntax documentation for more operators and examples. Snapshots are a batch-based approach to change data capture . The dbt snapshot command must be run on a schedule to ensure that changes to tables are actually recorded! While individual use-cases may vary, snapshots are intended to be run between hourly and daily. If you find yourself snapshotting more frequently than that, consider if there isn't a more appropriate way to capture changes in your source data tables. ```dbt snapshot``` When the columns of your source query changes, dbt will attempt to reconcile this change in the destination snapshot table . dbt does this by: Creating new columns from the source query in the destination table Expanding the size of string types where necessary (eg. varchar s on Redshift) Creating new columns from the source query in the destination table Expanding the size of string types where necessary (eg. varchar s on Redshift) ```varchar``` dbt will not delete columns in the destination snapshot table if they are removed from the source query. It will also not change the type of a column beyond expanding the size of varchar columns. That is, if a string column is changed to a date column in the snapshot source query, dbt will not attempt to change the type of the column in the destination table. ```string``` ```date``` Yes! The following hooks are available for snapshots: pre-hooks post-hooks on-run-start on-run-end pre-hooks post-hooks on-run-start on-run-end By default, dbt expects your snapshot files to be located in the snapshots subdirectory of your project. ```snapshots``` To change this, update the snapshot-paths configuration in your dbt_project.yml file, like so: ```dbt_project.yml``` ```snapshot-paths : [ \"snapshots\" ]``` ```snapshot-paths : [ \"snapshots\" ]``` Note that you cannot co-locate snapshots and models in the same directory. If you see the following error when you try executing the snapshot command: Snapshot target is not a snapshot table (missing dbt_scd_id , dbt_valid_from , dbt_valid_to ) ```dbt_scd_id``` ```dbt_valid_from``` ```dbt_valid_to``` Double check that you haven't inadvertently caused your snapshot to behave like table materializations by setting its materialized config to be table",
+  "section_type": "guide",
+  "source_system": "dbt",
+  "heading_depth": 2,
+  "chunk_position": 0.8333,
+  "url": "https://docs.getdbt.com/docs/build/snapshots",
+  "url_depth": 3,
+  "has_code_block": true,
+  "has_table": false,
+  "doc_length_tokens": 374,
+  "last_updated": null,
+  "parent_doc_id": "snapshots_c58919026113"
+}

@@ -1,0 +1,16 @@
+{
+  "doc_id": "tasks-intro_3919a72e5100",
+  "title": "Timeouts \u00b6",
+  "content": "If a task run exceeds the scheduled time or target completion interval, by default, the task continues to run until it is complete, it times out, or it fails. When both STATEMENT_TIMEOUT_IN_SECONDS and USER_TASK_TIMEOUT_MS are set, the timeout is the lowest non-zero value of the two parameters. When both STATEMENT_QUEUED_TIMEOUT_IN_SECONDS and USER_TASK_TIMEOUT_MS are set, the value of USER_TASK_TIMEOUT_MS takes precedence. For information about timeouts with task graphs, see Task graph timeouts .",
+  "section_type": "guide",
+  "source_system": "snowflake",
+  "heading_depth": 3,
+  "chunk_position": 0.5625,
+  "url": "https://docs.snowflake.com/en/user-guide/tasks-intro",
+  "url_depth": 3,
+  "has_code_block": false,
+  "has_table": false,
+  "doc_length_tokens": 72,
+  "last_updated": null,
+  "parent_doc_id": "tasks-intro_22cdaf82db39"
+}

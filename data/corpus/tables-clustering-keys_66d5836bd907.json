@@ -1,0 +1,16 @@
+{
+  "doc_id": "tables-clustering-keys_66d5836bd907",
+  "title": "Clustering Keys & Clustered Tables \u00b6",
+  "content": "In general, Snowflake produces well-clustered data in tables; however, over time, particularly as DML occurs on very large tables (as defined by the amount of data in the table,\nnot the number of rows), the data in some table rows might no longer cluster optimally on desired dimensions. To improve the clustering of the underlying table micro-partitions, you can always manually sort rows on key table columns and re-insert them into the table; however, performing\nthese tasks could be cumbersome and expensive. Instead, Snowflake supports automating these tasks by designating one or more table columns/expressions as a clustering key for the table. A table with a clustering key defined\nis considered to be clustered . You can cluster materialized views , as well as tables. The rules for\nclustering tables and materialized views are generally the same. For a few additional tips specific to materialized\nviews, see Materialized Views and Clustering and Best Practices for Materialized Views . Attention Clustering keys are not intended for all tables due to the costs of initially clustering the data and\nmaintaining the clustering. Clustering is optimal when either: You require the fastest possible response times, regardless of cost. Your improved query performance offsets the credits required to cluster and maintain the table. You require the fastest possible response times, regardless of cost. Your improved query performance offsets the credits required to cluster and maintain the table. For more information about choosing which tables to cluster, see: Considerations for Choosing Clustering for a Table .",
+  "section_type": "guide",
+  "source_system": "snowflake",
+  "heading_depth": 1,
+  "chunk_position": 0.0667,
+  "url": "https://docs.snowflake.com/en/user-guide/tables-clustering-keys",
+  "url_depth": 3,
+  "has_code_block": false,
+  "has_table": false,
+  "doc_length_tokens": 251,
+  "last_updated": null,
+  "parent_doc_id": "tables-clustering-keys_2db85972795c"
+}

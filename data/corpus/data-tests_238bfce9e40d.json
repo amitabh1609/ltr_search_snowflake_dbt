@@ -1,0 +1,16 @@
+{
+  "doc_id": "data-tests_238bfce9e40d",
+  "title": "Generic data tests \u200b",
+  "content": ". Older versions can set the <argument_name> as the top-level property. values : [ 'placed' , 'shipped' , 'completed' , 'returned' ] - name : customer_id data_tests : - relationships : arguments : to : ref('customers') field : id``` In plain English, these data tests translate to: unique : the order_id column in the orders model should be unique not_null : the order_id column in the orders model should not contain null values accepted_values : the status column in the orders model should be one of 'placed' , 'shipped' , 'completed' , or 'returned' relationships : each customer_id in the orders model exists as an id in the customers table (also known as referential integrity) unique : the order_id column in the orders model should be unique ```unique``` ```order_id``` ```orders``` not_null : the order_id column in the orders model should not contain null values ```not_null``` ```order_id``` ```orders``` accepted_values : the status column in the orders model should be one of 'placed' , 'shipped' , 'completed' , or 'returned' ```accepted_values``` ```status``` ```orders``` ```'placed'``` ```'shipped'``` ```'completed'``` ```'returned'``` relationships : each customer_id in the orders model exists as an id in the customers table (also known as referential integrity) ```relationships``` ```customer_id``` ```orders``` ```id``` ```customers``` Behind the scenes, dbt constructs a select query for each data test, using the parameterized query from the generic test block. These queries return the rows where your assertion is not true; if the test returns zero rows, your assertion passes. ```select``` You can find more information about these data tests, and additional configurations (including severity and tags ) in the reference section . You can also add descriptions to the Jinja macro that provides the core logic of a generic data test. Refer to the Add description to generic data test logic for more information. ```severity``` ```tags```",
+  "section_type": "guide",
+  "source_system": "dbt",
+  "heading_depth": 2,
+  "chunk_position": 0.3,
+  "url": "https://docs.getdbt.com/docs/build/data-tests",
+  "url_depth": 3,
+  "has_code_block": true,
+  "has_table": false,
+  "doc_length_tokens": 299,
+  "last_updated": null,
+  "parent_doc_id": "data-tests_8e5f6a1c2a0c"
+}

@@ -1,0 +1,16 @@
+{
+  "doc_id": "data-load-overview_526a4ac3b6be",
+  "title": "Schema detection of column definitions from staged semi-structured data files \u00b6",
+  "content": "Semi-structured data can include thousands of columns. Snowflake provides robust solutions for handling this data. Options include\nreferencing the data directly in cloud storage using external tables, loading the data into a single column of type VARIANT, or\ntransforming and loading the data into separate columns in a standard relational table. All of these options require some knowledge of the\ncolumn definitions in the data. A different solution involves automatically detecting the schema in a set of staged semi-structured data files and retrieving the column\ndefinitions. The column definitions include the names, data types, and ordering of columns in the files. Generate syntax in a format\nsuitable for creating Snowflake standard tables, external tables, or views. Note This feature supports Apache Parquet, Apache Avro, ORC, JSON, and CSV files. This support is implemented through the following SQL functions: Detects the column definitions in a set of staged data files and retrieves the metadata in a format suitable for creating Snowflake objects. Generates a list of columns from a set of staged files using the INFER_SCHEMA function output. These SQL functions support both internal and external stages. Create tables or external tables with the column definitions derived from a set of staged files using the CREATE TABLE \u2026 USING TEMPLATE or CREATE EXTERNAL TABLE \u2026 USING TEMPLATE syntax. The USING TEMPLATE clause accepts an expression that\ncalls the INFER_SCHEMA SQL function to detect the column definitions in the files. After the table is created, you can then use a COPY statement with the MATCH_BY_COLUMN_NAME option to load files directly into the structured table. ```MATCH_BY_COLUMN_NAME``` Schema detection can also be used in conjunction with table schema evolution , where the structure of tables evolves automatically to support the structure of new data received from the data sources.",
+  "section_type": "guide",
+  "source_system": "snowflake",
+  "heading_depth": 2,
+  "chunk_position": 0.8667,
+  "url": "https://docs.snowflake.com/en/user-guide/data-load-overview",
+  "url_depth": 3,
+  "has_code_block": true,
+  "has_table": false,
+  "doc_length_tokens": 295,
+  "last_updated": null,
+  "parent_doc_id": "data-load-overview_a76b77c2f1e9"
+}

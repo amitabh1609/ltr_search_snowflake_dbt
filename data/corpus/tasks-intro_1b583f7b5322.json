@@ -1,0 +1,16 @@
+{
+  "doc_id": "tasks-intro_1b583f7b5322",
+  "title": "Task Data Definition Language (DDL) operations \u00b6",
+  "content": "To support creating and managing tasks, Snowflake provides the following set of special DDL operations: CREATE TASK ALTER TASK DROP TASK DESCRIBE TASK SHOW TASKS CREATE TASK ALTER TASK DROP TASK DESCRIBE TASK SHOW TASKS TaskCollection.create TaskResource.create_or_alter TaskResource.drop TaskResource.fetch TaskCollection.iter TaskCollection.create TaskResource.create_or_alter TaskResource.drop TaskResource.fetch TaskCollection.iter In addition, providers can view, grant, or revoke access to the necessary database objects for ELT using the following standard access",
+  "section_type": "guide",
+  "source_system": "snowflake",
+  "heading_depth": 2,
+  "chunk_position": 0.9375,
+  "url": "https://docs.snowflake.com/en/user-guide/tasks-intro",
+  "url_depth": 3,
+  "has_code_block": false,
+  "has_table": false,
+  "doc_length_tokens": 66,
+  "last_updated": null,
+  "parent_doc_id": "tasks-intro_22cdaf82db39"
+}

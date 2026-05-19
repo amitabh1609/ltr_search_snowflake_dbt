@@ -1,0 +1,16 @@
+{
+  "doc_id": "sources_a32b5a091a89",
+  "title": "Related reference docs \u200b",
+  "content": "Source properties Source configurations {{ source() }} Jinja function source freshness command Source properties Source configurations {{ source() }} Jinja function ```{{ source() }}``` source freshness command ```source freshness```",
+  "section_type": "guide",
+  "source_system": "dbt",
+  "heading_depth": 2,
+  "chunk_position": 0.0667,
+  "url": "https://docs.getdbt.com/docs/build/sources",
+  "url_depth": 3,
+  "has_code_block": true,
+  "has_table": false,
+  "doc_length_tokens": 29,
+  "last_updated": null,
+  "parent_doc_id": "sources_1373c9f830d5"
+}

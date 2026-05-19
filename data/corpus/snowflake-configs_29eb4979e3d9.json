@@ -1,0 +1,16 @@
+{
+  "doc_id": "snowflake-configs_29eb4979e3d9",
+  "title": "Dynamic tables \u200b",
+  "content": "The Snowflake adapter supports dynamic tables .\nThis materialization is specific to Snowflake, which means that any model configuration that\nwould normally come along for the ride from dbt-core (e.g. as with a view ) may not be available\nfor dynamic tables. This gap will decrease in future patches and versions.\nWhile this materialization is specific to Snowflake, it very much follows the implementation\nof materialized views .\nIn particular, dynamic tables have access to the on_configuration_change setting.\nDynamic tables are supported with the following configuration parameters: ```dbt-core``` ```view``` ```on_configuration_change``` Learn more about these parameters in Snowflake's docs :",
+  "section_type": "reference",
+  "source_system": "dbt",
+  "heading_depth": 2,
+  "chunk_position": 0.0968,
+  "url": "https://docs.getdbt.com/reference/resource-configs/snowflake-configs",
+  "url_depth": 3,
+  "has_code_block": true,
+  "has_table": false,
+  "doc_length_tokens": 99,
+  "last_updated": null,
+  "parent_doc_id": "snowflake-configs_630692246a83"
+}

@@ -1,0 +1,16 @@
+{
+  "doc_id": "resource-monitors_a4595accf382",
+  "title": "Access control privileges for resource monitors \u00b6",
+  "content": "By default, resource monitors can only be created by account administrators and, therefore, can only be viewed and maintained by them. However, roles that have been granted the following privileges on specific resource monitors can view and modify the resource monitor as\nneeded using SQL: MONITOR MODIFY MONITOR MODIFY For more information, see Access control privileges and GRANT <privileges> \u2026 TO ROLE . Note that only account administrators can view and manage resource monitors via the Snowsight.",
+  "section_type": "guide",
+  "source_system": "snowflake",
+  "heading_depth": 2,
+  "chunk_position": 0.5,
+  "url": "https://docs.snowflake.com/en/user-guide/resource-monitors",
+  "url_depth": 3,
+  "has_code_block": false,
+  "has_table": false,
+  "doc_length_tokens": 77,
+  "last_updated": null,
+  "parent_doc_id": "resource-monitors_b5d67d8bad28"
+}

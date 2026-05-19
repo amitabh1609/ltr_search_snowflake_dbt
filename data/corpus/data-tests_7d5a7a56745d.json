@@ -1,0 +1,16 @@
+{
+  "doc_id": "data-tests_7d5a7a56745d",
+  "title": "Overview \u200b",
+  "content": "Data tests are assertions you make about your models and other resources in your dbt project (for example, sources, seeds, and snapshots). When you run dbt test , dbt will tell you if each test in your project passes or fails. ```dbt test``` You can use data tests to improve the integrity of the SQL in each model by making assertions about the results generated. Out of the box, you can test whether a specified column in a model only contains non-null values, unique values, or values that have a corresponding value in another model (for example, a customer_id for an order corresponds to an id in the customers model), and values from a specified list. You can extend data tests to suit business logic specific to your organization \u2013 any assertion that you can make about your model in the form of a select query can be turned into a data test. ```customer_id``` ```order``` ```id``` ```customers``` Data tests return a set of failing records. Generic data tests (also known as schema tests) are defined using test blocks. ```test``` Like almost everything in dbt, data tests are SQL queries. In particular, they are select statements that seek to grab \"failing\" records, ones that disprove your assertion. If you assert that a column is unique in a model, the test query selects for duplicates; if you assert that a column is never null, the test seeks nulls. If the data test returns zero failing rows, it passes, and your assertion has been validated. ```select``` There are two ways of defining data tests in dbt: A singular data test, in its simplest form, is when you write a SQL query that returns failing rows, you can save that query in a .sql file within your test directory . It's now a data test, and it will be executed by the dbt test command. A generic data test is a parameterized query that accepts arguments. The test query is defined in a special test block (like a macro ). Once defined, you can reference the generic test by name throughout your .yml files\u2014define it on models, columns, sources, snapshots, and seeds. dbt ships with four generic data tests built in, and we think you should use them! A singular data test, in its simplest form, is when you write a SQL query that returns failing rows, you can save that query in a .sql file within your test directory . It's now a data test, and it will be executed by the dbt test command. ```.sql``` ```dbt test``` A generic data test is a parameterized query that accepts arguments. The test query is defined in a special test block (like a macro )",
+  "section_type": "guide",
+  "source_system": "dbt",
+  "heading_depth": 2,
+  "chunk_position": 0.1333,
+  "url": "https://docs.getdbt.com/docs/build/data-tests",
+  "url_depth": 3,
+  "has_code_block": true,
+  "has_table": false,
+  "doc_length_tokens": 450,
+  "last_updated": null,
+  "parent_doc_id": "data-tests_8e5f6a1c2a0c"
+}

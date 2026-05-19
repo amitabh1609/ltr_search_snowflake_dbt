@@ -1,0 +1,16 @@
+{
+  "doc_id": "dynamic-tables-intro_c1b1bfe00109",
+  "title": "Target lag \u00b6",
+  "content": "Use target lag to set how fresh you want your data to be. Usually, the table data freshness won\u2019t be more than that far behind the base table\ndata freshness. With target lag, you control how often the table refreshes and how up-to-date the data stays. Target lag affects\nrefresh frequency and compute costs. For more information, see Understanding dynamic table target lag . For guidance on balancing data freshness with\nperformance, see Optimize queries for incremental refresh .",
+  "section_type": "guide",
+  "source_system": "snowflake",
+  "heading_depth": 3,
+  "chunk_position": 0.5,
+  "url": "https://docs.snowflake.com/en/user-guide/dynamic-tables-intro",
+  "url_depth": 3,
+  "has_code_block": false,
+  "has_table": false,
+  "doc_length_tokens": 79,
+  "last_updated": null,
+  "parent_doc_id": "dynamic-tables-intro_1e0f35d19382"
+}

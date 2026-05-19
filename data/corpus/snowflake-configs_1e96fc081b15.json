@@ -1,0 +1,16 @@
+{
+  "doc_id": "snowflake-configs_1e96fc081b15",
+  "title": "Using cluster_by \u200b",
+  "content": "The cluster_by config accepts either a string, or a list of strings to use as clustering keys. The following example will create a sessions table that is clustered by the session_start column. ```cluster_by``` ```session_start``` ```{{ config ( materialized = 'table' , cluster_by = [ 'session_start' ] ) }} select session_id , min ( event_time ) as session_start , max ( event_time ) as session_end , count ( * ) as count_pageviews from {{ source ( 'snowplow' , 'event' ) }} group by 1``` ```{{ config ( materialized = 'table' , cluster_by = [ 'session_start' ] ) }} select session_id , min ( event_time ) as session_start , max ( event_time ) as session_end , count ( * ) as count_pageviews from {{ source ( 'snowplow' , 'event' ) }} group by 1``` The code above will be compiled to SQL that looks (approximately) like this: ```create or replace table my_database . my_schema . my_table as ( select * from ( select session_id , min ( event_time ) as session_start , max ( event_time ) as session_end , count ( * ) as count_pageviews from {{ source ( 'snowplow' , 'event' ) }} group by 1 ) -- this order by is added by dbt in order to create the -- table in an already-clustered manner. order by session_start ) ; alter table my_database . my_schema . my_table cluster by ( session_start ) ;``` ```create or replace table my_database . my_schema . my_table as ( select * from ( select session_id , min ( event_time ) as session_start , max ( event_time ) as session_end , count ( * ) as count_pageviews from {{ source ( 'snowplow' , 'event' ) }} group by 1 ) -- this order by is added by dbt in order to create the -- table in an already-clustered manner. order by session_start ) ; alter table my_database . my_schema . my_table cluster by ( session_start ) ;```",
+  "section_type": "reference",
+  "source_system": "dbt",
+  "heading_depth": 3,
+  "chunk_position": 0.6774,
+  "url": "https://docs.getdbt.com/reference/resource-configs/snowflake-configs",
+  "url_depth": 3,
+  "has_code_block": true,
+  "has_table": false,
+  "doc_length_tokens": 321,
+  "last_updated": null,
+  "parent_doc_id": "snowflake-configs_630692246a83"
+}

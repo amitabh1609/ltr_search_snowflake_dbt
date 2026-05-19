@@ -1,0 +1,16 @@
+{
+  "doc_id": "resource-monitors_69138269b824",
+  "title": "Replicating resource monitors \u00b6",
+  "content": "Business Critical Feature Resource monitor replication requires Business Critical (or higher). To inquire about upgrading, please contact Snowflake Support . Resource monitors can be replicated from a source account to target accounts using a replication or failover group . For more information, see Resource monitor replication . Was this page helpful? On this page Resource monitor properties Assignment of resource monitors Warehouse suspension and resumption Resource monitor notifications DDL for resource monitors Access control privileges for resource monitors Enabling receipt of notifications Creating resource monitors Modifying a resource monitor Send resource monitor notifications to non-administrator users Setting a resource monitor for your account Assigning warehouses to a resource monitor Viewing resource monitors Replicating resource monitors Resource monitor properties Assignment of resource monitors Warehouse suspension and resumption Resource monitor notifications DDL for resource monitors Access control privileges for resource monitors Enabling receipt of notifications Creating resource monitors Modifying a resource monitor Send resource monitor notifications to non-administrator users Setting a resource monitor for your account Assigning warehouses to a resource monitor Viewing resource monitors Replicating resource monitors Related content Understanding compute cost Virtual warehouses Monitor credit usage with budgets Understanding compute cost Virtual warehouses Monitor credit usage with budgets",
+  "section_type": "guide",
+  "source_system": "snowflake",
+  "heading_depth": 2,
+  "chunk_position": 0.9545,
+  "url": "https://docs.snowflake.com/en/user-guide/resource-monitors",
+  "url_depth": 3,
+  "has_code_block": false,
+  "has_table": false,
+  "doc_length_tokens": 198,
+  "last_updated": null,
+  "parent_doc_id": "resource-monitors_b5d67d8bad28"
+}

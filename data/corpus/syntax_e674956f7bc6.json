@@ -1,0 +1,16 @@
+{
+  "doc_id": "syntax_e674956f7bc6",
+  "title": "Shorthand \u200b",
+  "content": "Select resources to build (run, test, seed, snapshot) or check freshness: --select , -s ```--select``` ```-s```",
+  "section_type": "reference",
+  "source_system": "dbt",
+  "heading_depth": 2,
+  "chunk_position": 0.5,
+  "url": "https://docs.getdbt.com/reference/node-selection/syntax",
+  "url_depth": 3,
+  "has_code_block": true,
+  "has_table": false,
+  "doc_length_tokens": 16,
+  "last_updated": null,
+  "parent_doc_id": "syntax_4696531ebbff"
+}

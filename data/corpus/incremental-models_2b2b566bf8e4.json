@@ -1,0 +1,16 @@
+{
+  "doc_id": "incremental-models_2b2b566bf8e4",
+  "title": "What if the columns of my incremental model change? \u200b",
+  "content": ". It does not track nested column changes. For example, on BigQuery, adding, removing, or modifying a nested column will not trigger a schema change, even if on_schema_change is set appropriately. ```on_schema_change``` ```on_schema_change```",
+  "section_type": "guide",
+  "source_system": "dbt",
+  "heading_depth": 2,
+  "chunk_position": 0.7917,
+  "url": "https://docs.getdbt.com/docs/build/incremental-models",
+  "url_depth": 3,
+  "has_code_block": true,
+  "has_table": false,
+  "doc_length_tokens": 33,
+  "last_updated": null,
+  "parent_doc_id": "incremental-models_331abe84434e"
+}

@@ -1,0 +1,16 @@
+{
+  "doc_id": "exposures_b135c6046de6",
+  "title": "Declaring an exposure \u200b",
+  "content": "Exposures are defined in .yml files nested under an exposures: key. ```.yml``` ```exposures:``` The following example shows an exposure definition in a models/<filename>.yml file: ```models/<filename>.yml``` ```exposures : - name : weekly_jaffle_metrics label : Jaffles by the Week type : dashboard maturity : high url : https : //bi.tool/dashboards/1 description : > Did someone say \"exponential growth\"? depends_on : - ref('fct_orders') - ref('dim_customers') - source('gsheets' , 'goals') - metric('count_orders') owner : name : Callum McData email : data@jaffleshop.com``` ```exposures : - name : weekly_jaffle_metrics label : Jaffles by the Week type : dashboard maturity : high url : https : //bi.tool/dashboards/1 description : > Did someone say \"exponential growth\"? depends_on : - ref('fct_orders') - ref('dim_customers') - source('gsheets' , 'goals') - metric('count_orders') owner : name : Callum McData email : data@jaffleshop.com```",
+  "section_type": "guide",
+  "source_system": "dbt",
+  "heading_depth": 3,
+  "chunk_position": 0.2857,
+  "url": "https://docs.getdbt.com/docs/build/exposures",
+  "url_depth": 3,
+  "has_code_block": true,
+  "has_table": false,
+  "doc_length_tokens": 129,
+  "last_updated": null,
+  "parent_doc_id": "exposures_3fb70bf270c8"
+}

@@ -1,0 +1,16 @@
+{
+  "doc_id": "tables-storage-considerations_14ca14dddd72",
+  "title": "Cloned table, schema, and database storage \u00b6",
+  "content": "Snowflake\u2019s zero-copy cloning feature provides a convenient way to quickly take a \u201csnapshot\u201d of any table, schema, or database and create a derived copy of that object which initially shares the\nunderlying storage. This can be extremely useful for creating instant backups that do not incur any additional costs (until changes are made to the cloned object). However, cloning makes calculating total storage usage more complex because each clone has its own separate life-cycle. This means that changes can be made to the original object or the clone\nindependently of each other and these changes are protected through CDP. For example, when a clone is created of a table, the clone utilizes no data storage because it shares all the existing micro-partitions of the original table at the time it was cloned; however,\nrows can then be added, deleted, or updated in the clone independently from the original table. Each change to the clone results in new micro-partitions that are owned exclusively by the clone\nand are protected through CDP. In addition, clones can be cloned, with no limitations on the number or iterations of clones that can be created (e.g. you can create a clone of a clone of a clone, and so on), which results\nin a n-level hierarchy of cloned objects, each with their own portion of shared and independent data storage. Note This storage behavior applies to standard tables but not hybrid tables. When you clone a database that contains hybrid tables, additional storage costs are incurred. See Clone databases that contain hybrid tables .",
+  "section_type": "guide",
+  "source_system": "snowflake",
+  "heading_depth": 2,
+  "chunk_position": 0.4167,
+  "url": "https://docs.snowflake.com/en/user-guide/tables-storage-considerations",
+  "url_depth": 3,
+  "has_code_block": false,
+  "has_table": false,
+  "doc_length_tokens": 259,
+  "last_updated": null,
+  "parent_doc_id": "tables-storage-considerations_b33bd928a4c4"
+}

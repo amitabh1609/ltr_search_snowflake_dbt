@@ -1,0 +1,16 @@
+{
+  "doc_id": "data-load-overview_4ec34fe3509e",
+  "title": "Bulk loading using the COPY command \u00b6",
+  "content": "This option enables loading batches of data from files already available in cloud storage, or copying (i.e. staging ) data files from a local machine to an internal (i.e. Snowflake) cloud storage location before loading the data into tables using the COPY command.",
+  "section_type": "guide",
+  "source_system": "snowflake",
+  "heading_depth": 3,
+  "chunk_position": 0.2,
+  "url": "https://docs.snowflake.com/en/user-guide/data-load-overview",
+  "url_depth": 3,
+  "has_code_block": false,
+  "has_table": false,
+  "doc_length_tokens": 43,
+  "last_updated": null,
+  "parent_doc_id": "data-load-overview_a76b77c2f1e9"
+}

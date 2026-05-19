@@ -1,0 +1,16 @@
+{
+  "doc_id": "resource-monitors_3718a4625fcd",
+  "title": "Working with resource monitors \u00b6",
+  "content": "A resource monitor can help control costs and avoid unexpected credit usage caused by running warehouses. A virtual warehouse consumes Snowflake credits while it runs. You can use a resource monitor\nto monitor credit usage by virtual warehouses and the cloud services needed to support those warehouses. You can also set up a resource\nmonitor to suspend a user-managed virtual warehouse when it reaches a credit limit. Important Resource monitors work for warehouses only. You can\u2019t use a resource monitor to track spending associated with serverless\nfeatures and AI services. To monitor credit consumption by these features, use a budget instead. The number of credits consumed depends on the size of the warehouse and how long it runs. For more information on warehouse credit usage,\nsee Virtual warehouse credit usage . Credit usage limits can be set for a specified interval or date range. When a limit is reached and/or reaches a specified threshold,\nthe resource monitor can trigger various actions, such as sending alert notifications and/or suspending user-managed warehouses. Only users with the ACCOUNTADMIN role can create a resource monitor, but an account administrator can grant privileges to other roles\nto allow other users to view and modify resource monitors.",
+  "section_type": "guide",
+  "source_system": "snowflake",
+  "heading_depth": 1,
+  "chunk_position": 0.0455,
+  "url": "https://docs.snowflake.com/en/user-guide/resource-monitors",
+  "url_depth": 3,
+  "has_code_block": false,
+  "has_table": false,
+  "doc_length_tokens": 201,
+  "last_updated": null,
+  "parent_doc_id": "resource-monitors_b5d67d8bad28"
+}

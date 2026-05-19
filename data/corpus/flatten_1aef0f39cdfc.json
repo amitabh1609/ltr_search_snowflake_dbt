@@ -1,0 +1,16 @@
+{
+  "doc_id": "flatten_1aef0f39cdfc",
+  "title": "Examples \u00b6",
+  "content": ". The following simple example flattens one record (note that the middle element of the array is missing): ```SELECT * FROM TABLE ( FLATTEN ( INPUT = > PARSE_JSON ( '[1, ,77]' ) ) ) f ;``` ```+-----+------+------+-------+-------+------+ | SEQ | KEY | PATH | INDEX | VALUE | THIS | |-----+------+------+-------+-------+------| | 1 | NULL | [ 0 ] | 0 | 1 | [ | | | | | | | 1 , | | | | | | | , | | | | | | | 77 | | | | | | | ] | | 1 | NULL | [ 2 ] | 2 | 77 | [ | | | | | | | 1 , | | | | | | | , | | | | | | | 77 | | | | | | | ] | +-----+------+------+-------+-------+------+``` The next two queries show the effect of the PATH parameter: ```SELECT * FROM TABLE ( FLATTEN ( INPUT = > PARSE_JSON ( '{\"a\":1, \"b\":[77,88]}' ) , OUTER = > TRUE ) ) f ;``` ```+-----+-----+------+-------+-------+-----------+ | SEQ | KEY | PATH | INDEX | VALUE | THIS | |-----+-----+------+-------+-------+-----------| | | | | | | \"a\" : 1 , | | | | | | | \"b\" : [ | | | | | | | 77 , | | | | | | | 88 | | | | | | | ] | | | | | | | } | | 1 | b | b | NULL | [ | { | | | | | | 77 , | \"a\" : 1 , | | | | | | 88 | \"b\" : [ | | | | | | ] | 77 , | | | | | | | 88 | | | | | | | ] | | | | | | | } | +-----+-----+------+-------+-------+-----------+``` ```SELECT * FROM TABLE ( FLATTEN ( INPUT = > PARSE_JSON ( '{\"a\":1, \"b\":[77,88]}' ) , PATH = > 'b' ) ) f ;``` ```+-----+------+------+-------+-------+-------+ | SEQ | KEY | PATH | INDEX | VALUE | THIS | |-----+------+------+-------+-------+-------| | 1 | NULL | b [ 0 ] | 0 | 77 | [ | | | | | | | 77 , | | | | | | | 88 | | | | | | | ] | | 1 | NULL | b [ 1 ] | 1 | 88 | [ | | | | | | | 77 , | | | | | | | 88 | | | | | | | ] | +-----+------+------+-------+-------+-------+``` The next two queries show the effect of the OUTER parameter: ```SELECT * FROM TABLE ( FLATTEN ( INPUT = > PARSE_JSON ( '[]' ) ) ) f ;``` ```+-----+-----+------+-------+-------+------+ | SEQ | KEY | PATH | INDEX | VALUE | THIS | |-----+-----+------+-------+-------+------| +-----+-----+------+-------+-------+------+``` ```SELECT * FROM TABLE ( FLATTEN ( INPUT = > PARSE_JSON ( '[]' ) , OUTER = > TRUE ) ) f ;``` ```+-----+------+------+-------+-------+------+ | SEQ | KEY | PATH | INDEX | VALUE | THIS | |-----+------+------+-------+-------+------| | 1 | NULL | | NULL | NULL | [ ] | +-----+------+------+-------+-------+------+``` The next two queries show the effect of the RECURSIVE parameter: ```SELECT * FROM TABLE ( FLATTEN ( INPUT = > PARSE_JSON ( '{\"a\":1, \"b\":[77,88], \"c\": {\"d\":\"X\"}}' ) ) ) f ;``` ```+-----+-----+------+-------+------------+--------------+ | SEQ |",
+  "section_type": "reference",
+  "source_system": "snowflake",
+  "heading_depth": 2,
+  "chunk_position": 0.775,
+  "url": "https://docs.snowflake.com/en/sql-reference/functions/flatten",
+  "url_depth": 4,
+  "has_code_block": true,
+  "has_table": false,
+  "doc_length_tokens": 580,
+  "last_updated": null,
+  "parent_doc_id": "flatten_ca50a7997a17"
+}

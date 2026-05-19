@@ -1,0 +1,16 @@
+{
+  "doc_id": "resource-monitors_0318994063a7",
+  "title": "Creating a resource monitor with a default schedule \u00b6",
+  "content": "canceling all currently executing queries. This prevents all warehouses in the account from consuming credits. To create a monitor that is similar to the first example, but lets the assigned warehouse exceed the quota by 10% and also includes two\nnotification actions to alert account administrators as the used credits reach the halfway and three-quarters points for the quota: Copy code Expand code block USE ROLE ACCOUNTADMIN ; CREATE OR REPLACE RESOURCE MONITOR limit1 WITH CREDIT_QUOTA = 1000 TRIGGERS ON 50 PERCENT DO NOTIFY ON 75 PERCENT DO NOTIFY ON 100 PERCENT DO SUSPEND ON 110 PERCENT DO SUSPEND_IMMEDIATE ; ALTER WAREHOUSE wh1 SET RESOURCE_MONITOR = limit1 ; Show less See more Scroll to top In this example: When 50% and 75% usage is reached, an alert notification is sent to all account administrators who have enabled notifications, but no\nother actions are performed. When 100% usage is reached, the assigned warehouse is suspended. If the warehouse is still running when 110% usage is reached, it is suspended immediately. To create a monitor that is similar to the first example, but lets the assigned warehouse exceed the quota by 10% and also includes two\nnotification actions to alert account administrators as the used credits reach the halfway and three-quarters points for the quota: ```USE ROLE ACCOUNTADMIN ; CREATE OR REPLACE RESOURCE MONITOR limit1 WITH CREDIT_QUOTA = 1000 TRIGGERS ON 50 PERCENT DO NOTIFY ON 75 PERCENT DO NOTIFY ON 100 PERCENT DO SUSPEND ON 110 PERCENT DO SUSPEND_IMMEDIATE ; ALTER WAREHOUSE wh1 SET RESOURCE_MONITOR = limit1 ;``` In this example: When 50% and 75% usage is reached, an alert notification is sent to all account administrators who have enabled notifications, but no\nother actions are performed. When 100% usage is reached, the assigned warehouse is suspended. If the warehouse is still running when 110% usage is reached, it is suspended immediately. When 50% and 75% usage is reached, an alert notification is sent to all account administrators who have enabled notifications, but no\nother actions are performed. When 100% usage is reached, the assigned warehouse is suspended. If the warehouse is still running when 110% usage is reached, it is suspended immediately.",
+  "section_type": "guide",
+  "source_system": "snowflake",
+  "heading_depth": 3,
+  "chunk_position": 0.6727,
+  "url": "https://docs.snowflake.com/en/user-guide/resource-monitors",
+  "url_depth": 3,
+  "has_code_block": true,
+  "has_table": false,
+  "doc_length_tokens": 362,
+  "last_updated": null,
+  "parent_doc_id": "resource-monitors_b5d67d8bad28"
+}

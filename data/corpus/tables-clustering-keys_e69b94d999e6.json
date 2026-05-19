@@ -1,0 +1,16 @@
+{
+  "doc_id": "tables-clustering-keys_e69b94d999e6",
+  "title": "Important Usage Notes \u00b6",
+  "content": "When adding a clustering key to a table already populated with data, not all expressions are allowed to be specified in the key. You can check whether a specific function is supported using SHOW FUNCTIONS : show functions like ' function_name '; The output includes a column, valid_for_clustering , at the end of the output. This column displays whether the function can be used in a clustering key for a populated table. Changing the clustering key for a table does not affect existing records in the table until the table has been reclustered by Snowflake. When adding a clustering key to a table already populated with data, not all expressions are allowed to be specified in the key. You can check whether a specific function is supported using SHOW FUNCTIONS : show functions like ' function_name '; The output includes a column, valid_for_clustering , at the end of the output. This column displays whether the function can be used in a clustering key for a populated table. When adding a clustering key to a table already populated with data, not all expressions are allowed to be specified in the key. You can check whether a specific function is supported using SHOW FUNCTIONS : ```show functions like ' function_name ';``` The output includes a column, valid_for_clustering , at the end of the output. This column displays whether the function can be used in a clustering key for a populated table. ```valid_for_clustering``` Changing the clustering key for a table does not affect existing records in the table until the table has been reclustered by Snowflake. Changing the clustering key for a table does not affect existing records in the table until the table has been reclustered by Snowflake.",
+  "section_type": "guide",
+  "source_system": "snowflake",
+  "heading_depth": 4,
+  "chunk_position": 0.8667,
+  "url": "https://docs.snowflake.com/en/user-guide/tables-clustering-keys",
+  "url_depth": 3,
+  "has_code_block": true,
+  "has_table": false,
+  "doc_length_tokens": 286,
+  "last_updated": null,
+  "parent_doc_id": "tables-clustering-keys_2db85972795c"
+}

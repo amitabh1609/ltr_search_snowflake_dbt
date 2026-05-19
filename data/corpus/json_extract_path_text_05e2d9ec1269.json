@@ -1,0 +1,16 @@
+{
+  "doc_id": "json_extract_path_text_05e2d9ec1269",
+  "title": "Arguments \u00b6",
+  "content": "```column_identifier``` The name of the column with the data that you want to extract. ```path_name``` A string that contains the path to the element that you want to extract.",
+  "section_type": "reference",
+  "source_system": "snowflake",
+  "heading_depth": 2,
+  "chunk_position": 0.375,
+  "url": "https://docs.snowflake.com/en/sql-reference/functions/json_extract_path_text",
+  "url_depth": 4,
+  "has_code_block": true,
+  "has_table": false,
+  "doc_length_tokens": 29,
+  "last_updated": null,
+  "parent_doc_id": "json_extract_path_text_acf08d85710a"
+}

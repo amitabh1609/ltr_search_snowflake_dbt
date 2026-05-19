@@ -1,0 +1,16 @@
+{
+  "doc_id": "get_path_8e50732d948f",
+  "title": "Examples \u00b6",
+  "content": ". object_inner_key1a AS object_inner_key1a_values FROM get_path_demo ;``` ```+----+---------------------------+ | ID | OBJECT_INNER_KEY1A_VALUES | |----+---------------------------| | 1 | \"object_x1\" | | 2 | \"object_y1\" | +----+---------------------------+``` This example is the same as the previous example, but uses SQL-style double-quoted identifiers: ```SELECT id , v : \"object_outer_key1\" : \"object_inner_key1a\" AS object_inner_key1a_values FROM get_path_demo ;``` ```+----+---------------------------+ | ID | OBJECT_INNER_KEY1A_VALUES | |----+---------------------------| | 1 | \"object_x1\" | | 2 | \"object_y1\" | +----+---------------------------+``` Was this page helpful?",
+  "section_type": "reference",
+  "source_system": "snowflake",
+  "heading_depth": 2,
+  "chunk_position": 0.8333,
+  "url": "https://docs.snowflake.com/en/sql-reference/functions/get_path",
+  "url_depth": 4,
+  "has_code_block": true,
+  "has_table": false,
+  "doc_length_tokens": 74,
+  "last_updated": null,
+  "parent_doc_id": "get_path_dd25dff11933"
+}

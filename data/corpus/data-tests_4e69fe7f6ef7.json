@@ -1,0 +1,16 @@
+{
+  "doc_id": "data-tests_4e69fe7f6ef7",
+  "title": "FAQs \u200b",
+  "content": "Out of the box, dbt ships with the following data tests: unique not_null accepted_values relationships (for example, referential integrity) unique ```unique``` not_null ```not_null``` accepted_values ```accepted_values``` relationships (for example, referential integrity) ```relationships``` You can also write your own custom generic tests . Some additional generic tests have been open-sourced in the dbt-utils package . Check out the docs on packages to learn how to make these tests available in your project. Running tests on one model looks very similar to running a model: use the --select flag (or -s flag), followed by the name of the model: ```--select``` ```-s``` ```dbt test --select customers``` ```dbt test --select customers``` Check out the model selection syntax documentation for full syntax, and test selection examples in particular. To debug a failing test, find the SQL that dbt ran by: dbt : Within the test output, click on the failed test, and then select \"Details\". dbt Core : Open the file path returned as part of the error message. Navigate to the target/compiled/schema_tests directory for all compiled test queries. dbt : Within the test output, click on the failed test, and then select \"Details\". dbt : Within the test output, click on the failed test, and then select \"Details\". Within the test output, click on the failed test, and then select \"Details\". dbt Core : Open the file path returned as part of the error message. Navigate to the target/compiled/schema_tests directory for all compiled test queries. dbt Core : Open the file path returned as part of the error message. Navigate to the target/compiled/schema_tests directory for all compiled test queries. Open the file path returned as part of the error message. Navigate to the target/compiled/schema_tests directory for all compiled test queries. ```target/compiled/schema_tests``` Copy the SQL into a query editor (in dbt , you can paste it into a new Statement ), and run the query to find the records that failed. ```Statement``` We recommend that every model has a data test on a primary key , that is, a column that is unique and not_null . ```unique``` ```not_null``` We also recommend that you test any assumptions on your source data. For example, if you believe that your payments can only be one of three payment methods, you should test that assumption regularly \u2014 a new payment method may introduce logic errors in your SQL",
+  "section_type": "guide",
+  "source_system": "dbt",
+  "heading_depth": 2,
+  "chunk_position": 0.6667,
+  "url": "https://docs.getdbt.com/docs/build/data-tests",
+  "url_depth": 3,
+  "has_code_block": true,
+  "has_table": false,
+  "doc_length_tokens": 388,
+  "last_updated": null,
+  "parent_doc_id": "data-tests_8e5f6a1c2a0c"
+}

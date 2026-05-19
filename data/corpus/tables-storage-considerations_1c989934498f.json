@@ -1,0 +1,16 @@
+{
+  "doc_id": "tables-storage-considerations_1c989934498f",
+  "title": "Storage for your account (account administrators only) \u00b6",
+  "content": "If you have been assigned the ACCOUNTADMIN role (i.e. you serve as the top-level administrator for your Snowflake account), you can use Snowsight to view data storage across your entire\naccount: In the navigation menu, select Admin \u00bb Cost management , and then select Consumption . This page displays the total average data storage for your account, as well as the total for all databases, internal and named stages, and data in Fail-safe. For more information, see Exploring storage cost .",
+  "section_type": "guide",
+  "source_system": "snowflake",
+  "heading_depth": 3,
+  "chunk_position": 0.1667,
+  "url": "https://docs.snowflake.com/en/user-guide/tables-storage-considerations",
+  "url_depth": 3,
+  "has_code_block": false,
+  "has_table": false,
+  "doc_length_tokens": 81,
+  "last_updated": null,
+  "parent_doc_id": "tables-storage-considerations_b33bd928a4c4"
+}

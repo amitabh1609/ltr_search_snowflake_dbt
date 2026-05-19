@@ -1,0 +1,16 @@
+{
+  "doc_id": "querying-semistructured_3b29f7949554",
+  "title": "Using FLATTEN to List Distinct Key Names \u00b6",
+  "content": "When working with unfamiliar semi-structured data, you might not know the key names in an OBJECT. You can use the FLATTEN function\nwith the RECURSIVE argument to return the list of distinct key names in all nested elements in an OBJECT: ```SELECT REGEXP_REPLACE ( f . path , '\\\\[[0-9]+\\\\]' , '[]' ) AS \"Path\" , TYPEOF ( f . value ) AS \"Type\" , COUNT ( * ) AS \"Count\" FROM < table > , LATERAL FLATTEN ( < variant_column > , RECURSIVE = > true ) f GROUP BY 1 , 2 ORDER BY 1 , 2 ;``` The REGEXP_REPLACE function removes the array index values (e.g. [0] ) and replaces them with brackets ( [] ) to group array elements. ```[0]``` ```[]``` For example: ```{ \"a\" : 1 , \"b\" : 2 , \"special\" : \"data\" } < --- row 1 of VARIANT column { \"c\" : 3 , \"d\" : 4 , \"normal\" : \"data\" } < ----row 2 of VARIANT column Output from query : +---------+---------+-------+ | Path | Type | Count | |---------+---------+-------| | a | INTEGER | 1 | | b | INTEGER | 1 | | c | INTEGER | 1 | | d | INTEGER | 1 | | normal | VARCHAR | 1 | | special | VARCHAR | 1 | +---------+---------+-------+```",
+  "section_type": "guide",
+  "source_system": "snowflake",
+  "heading_depth": 2,
+  "chunk_position": 0.4286,
+  "url": "https://docs.snowflake.com/en/user-guide/querying-semistructured",
+  "url_depth": 3,
+  "has_code_block": true,
+  "has_table": false,
+  "doc_length_tokens": 221,
+  "last_updated": null,
+  "parent_doc_id": "querying-semistructured_b882afcb9db3"
+}

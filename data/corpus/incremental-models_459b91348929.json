@@ -1,0 +1,16 @@
+{
+  "doc_id": "incremental-models_459b91348929",
+  "title": "Configure incremental models",
+  "content": ". Also common is wanting to capture both new and updated records. For updated records, you'll need to define a unique key to ensure you don't bring in modified records as duplicates. Your is_incremental() code will check for rows created or modified since the last time dbt ran this model. For example, a model that includes a computationally slow transformation on a column can be built incrementally, as follows: models/stg_events.sql {{ config ( materialized = 'incremental' ) }} select * , my_slow_function ( my_column ) from {{ ref ( 'app_data_events' ) }} { % if is_incremental ( ) % } -- this filter will only be applied on an incremental run -- (uses >= to include records whose timestamp occurred since the last run of this model) -- (If event_time is NULL or the table is truncated, the condition will always be true and load all records) where event_time >= ( select coalesce ( max ( event_time ) , '1900-01-01' ) from {{ this }} ) { % endif % } Optimizing your incremental model For more complex incremental models that make use of Common Table Expressions (CTEs), you should consider the impact of the position of the is_incremental() macro on query performance. In some warehouses, filtering your records early can vastly improve the run time of your query! About incremental_predicates \u200b incremental_predicates is an advanced use of incremental models, where data volume is large enough to justify additional investments in performance. This config accepts a list of any valid SQL expression(s). dbt does not check the syntax of the SQL statements. This an example of a model configuration in a yml file you might expect to see on Snowflake: models : - name : my_incremental_model config : materialized : incremental unique_key : id # this will affect how the data is stored on disk, and indexed to limit scans cluster_by : [ 'session_start' ] incremental_strategy : merge # this limits the scan of the existing table to the last 7 days of data incremental_predicates : [ \"DBT_INTERNAL_DEST.session_start > dateadd(day, -7, current_date)\" ] # `incremental_predicates` accepts a list of SQL statements. # `DBT_INTERNAL_DEST` and `DBT_INTERNAL_SOURCE` are the standard aliases for the target table and temporary table, respectively, during an incremental run using the merge strategy",
+  "section_type": "guide",
+  "source_system": "dbt",
+  "heading_depth": 1,
+  "chunk_position": 0.0985,
+  "url": "https://docs.getdbt.com/docs/build/incremental-models",
+  "url_depth": 3,
+  "has_code_block": false,
+  "has_table": false,
+  "doc_length_tokens": 375,
+  "last_updated": null,
+  "parent_doc_id": "incremental-models_331abe84434e"
+}

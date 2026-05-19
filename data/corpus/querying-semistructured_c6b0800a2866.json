@@ -1,0 +1,16 @@
+{
+  "doc_id": "querying-semistructured_c6b0800a2866",
+  "title": "Sample Data Used in Examples \u00b6",
+  "content": "Except where noted, the examples in this topic refer to a table named car_sales that contains a single VARIANT column named src . This VARIANT contains nested ARRAYs and OBJECTs . ```car_sales``` ```src``` Create the table and load it: ```CREATE OR REPLACE TABLE car_sales ( src variant ) AS SELECT PARSE_JSON ( column1 ) AS src FROM VALUES ( '{\n    \"date\" : \"2017-04-28\",\n    \"dealership\" : \"Valley View Auto Sales\",\n    \"salesperson\" : {\n      \"id\": \"55\",\n      \"name\": \"Frank Beasley\"\n    },\n    \"customer\" : [\n      {\"name\": \"Joyce Ridgely\", \"phone\": \"16504378889\", \"address\": \"San Francisco, CA\"}\n    ],\n    \"vehicle\" : [\n      {\"make\": \"Honda\", \"model\": \"Civic\", \"year\": \"2017\", \"price\": \"20275\", \"extras\":[\"ext warranty\", \"paint protection\"]}\n    ]\n}' ) , ( '{\n    \"date\" : \"2017-04-28\",\n    \"dealership\" : \"Tindel Toyota\",\n    \"salesperson\" : {\n      \"id\": \"274\",\n      \"name\": \"Greg Northrup\"\n    },\n    \"customer\" : [\n      {\"name\": \"Bradley Greenbloom\", \"phone\": \"12127593751\", \"address\": \"New York, NY\"}\n    ],\n    \"vehicle\" : [\n      {\"make\": \"Toyota\", \"model\": \"Camry\", \"year\": \"2017\", \"price\": \"23500\", \"extras\":[\"ext warranty\", \"rust proofing\", \"fabric protection\"]}\n    ]\n}' ) v ;``` Select the data: ```SELECT * FROM car_sales ; +-------------------------------------------+ | SRC | |-------------------------------------------| | { | | \"customer\" : [ | | { | | \"address\" : \"San Francisco, CA\" , | | \"name\" : \"Joyce Ridgely\" , | | \"phone\" : \"16504378889\" | | } | | ] , | | \"date\" : \"2017-04-28\" , | | \"dealership\" : \"Valley View Auto Sales\" , | | \"salesperson\" : { | | \"id\" : \"55\" , | | \"name\" : \"Frank Beasley\" | | } , | | \"vehicle\" : [ | | { | | \"extras\" : [ | | \"ext warranty\" , | | \"paint protection\" | | ] , | | \"make\" : \"Honda\" , | | \"model\" : \"Civic\" , | | \"price\" : \"20275\" , | | \"year\" : \"2017\" | | } | | ] | | } | | { | | \"customer\" : [ | | { | | \"address\" : \"New York, NY\" , | | \"name\" : \"Bradley Greenbloom\" , | | \"phone\" : \"12127593751\" | | } | | ] , | | \"date\" : \"2017-04-28\" , | | \"dealership\" : \"Tindel Toyota\" , | | \"salesperson\" : { | | \"id\" : \"274\" , | | \"name\" : \"Greg Northrup\" | | } , | | \"vehicle\" : [ | | { | | \"extras\" : [ | | \"ext warranty\" , | | \"rust proofing\" , | | \"fabric protection\" | | ] , | | \"make\" : \"Toyota\" , | | \"model\" : \"Camry\" , | | \"price\" : \"23500\" , | | \"year\" : \"2017\" | | } | | ] | | } | +-------------------------------------------+```",
+  "section_type": "guide",
+  "source_system": "snowflake",
+  "heading_depth": 2,
+  "chunk_position": 0.0952,
+  "url": "https://docs.snowflake.com/en/user-guide/querying-semistructured",
+  "url_depth": 3,
+  "has_code_block": true,
+  "has_table": true,
+  "doc_length_tokens": 444,
+  "last_updated": null,
+  "parent_doc_id": "querying-semistructured_b882afcb9db3"
+}

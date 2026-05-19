@@ -1,0 +1,16 @@
+{
+  "doc_id": "resource-monitors_489cda1c1fe8",
+  "title": "Credit quota \u00b6",
+  "content": "Credit quota specifies the number of Snowflake credits allocated to the monitor for the specified frequency interval. Any number can be specified. In addition, Snowflake tracks the used credits/quota within the specified frequency interval by all warehouses assigned to the monitor.\nAt the specified interval, this number resets to 0 . ```0``` Credit quota accounts for credits consumed by both user-managed virtual warehouses and virtual warehouses used by cloud services. For example, your resource monitor limit is set at 1000 credits. If your warehouse consumes 700 credits, and cloud services consume 300\ncredits within a specified interval or date range, an alert will be triggered. Note Resource monitor limits do not take into account the daily 10% adjustment for cloud services. Snowflake uses all credit consumption by\nthe cloud services layer to calculate whether a limit has been reached, even if that consumption is never billed. For more information\nabout how cloud services credits and adjustments are calculated, see Understanding billing for cloud services usage . For instructions on how to view your cloud services credit usage, see Exploring compute cost .",
+  "section_type": "guide",
+  "source_system": "snowflake",
+  "heading_depth": 3,
+  "chunk_position": 0.1364,
+  "url": "https://docs.snowflake.com/en/user-guide/resource-monitors",
+  "url_depth": 3,
+  "has_code_block": true,
+  "has_table": false,
+  "doc_length_tokens": 182,
+  "last_updated": null,
+  "parent_doc_id": "resource-monitors_b5d67d8bad28"
+}

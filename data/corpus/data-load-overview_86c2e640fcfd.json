@@ -1,0 +1,16 @@
+{
+  "doc_id": "data-load-overview_86c2e640fcfd",
+  "title": "Metadata for error logging \u00b6",
+  "content": "To determine whether error logging is turned on for a table, you can run the GET_DDL function and pass in the name of the base table: ```SELECT GET_DDL ( 'TABLE' , '[<namespace>.]<base_table_name>' ) ;``` For example, for a base table named test_dml_error_logging in the current schema, run the following statement: ```test_dml_error_logging``` ```SELECT GET_DDL ( 'TABLE' , 'test_dml_error_logging' ) ;``` ```+--------------------------------------------------+ | GET_DDL ( 'TABLE' , 'TEST_DML_ERROR_LOGGING' ) | |--------------------------------------------------| | create or replace TABLE TEST_DML_ERROR_LOGGING ( | | N NUMBER ( 4 , 0 ) NOT NULL , | | T VARCHAR ( 5 ) | | ) ERROR_LOGGING = true | | ; | +--------------------------------------------------+``` Metrics for error tables are recorded in the following views: STORAGE_USAGE view TABLE_STORAGE_METRICS view STORAGE_USAGE view TABLE_STORAGE_METRICS view",
+  "section_type": "guide",
+  "source_system": "snowflake",
+  "heading_depth": 3,
+  "chunk_position": 0.7667,
+  "url": "https://docs.snowflake.com/en/user-guide/data-load-overview",
+  "url_depth": 3,
+  "has_code_block": true,
+  "has_table": true,
+  "doc_length_tokens": 124,
+  "last_updated": null,
+  "parent_doc_id": "data-load-overview_a76b77c2f1e9"
+}

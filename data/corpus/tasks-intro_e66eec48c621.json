@@ -1,0 +1,16 @@
+{
+  "doc_id": "tasks-intro_e66eec48c621",
+  "title": "Versioning of task runs \u00b6",
+  "content": "When a standalone task is first resumed or manually run, an initial version of the task is set. The standalone task runs using this version.\nAfter a task is suspended and modified, a new version is set when the standalone task is resumed or manually run. When the task is suspended, all future scheduled runs of the task are cancelled; however, currently running tasks continue to run using the current version. For example, suppose the task is suspended, but a scheduled run of this task has already started.\nThe owner of the task modifies the SQL code called by the task while the task is still running.\nThe task runs the SQL code in its definition using the version of the task that was current when the task started its run.\nWhen the task is resumed or is manually run, a new version of the task is set. This new version includes the modifications to the task. To retrieve the history of task versions, query TASK_VERSIONS Account Usage view (in the SNOWFLAKE shared database).",
+  "section_type": "guide",
+  "source_system": "snowflake",
+  "heading_depth": 3,
+  "chunk_position": 0.4583,
+  "url": "https://docs.snowflake.com/en/user-guide/tasks-intro",
+  "url_depth": 3,
+  "has_code_block": false,
+  "has_table": false,
+  "doc_length_tokens": 174,
+  "last_updated": null,
+  "parent_doc_id": "tasks-intro_22cdaf82db39"
+}

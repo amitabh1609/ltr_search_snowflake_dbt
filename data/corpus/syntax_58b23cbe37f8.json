@@ -1,0 +1,16 @@
+{
+  "doc_id": "syntax_58b23cbe37f8",
+  "title": "How does selection work? \u200b",
+  "content": "dbt gathers all the resources that are matched by one or more of the --select criteria, in the order of selection methods (e.g. tag: ), then graph operators (e.g. + ), then finally set operators ( unions , intersections , exclusions ). dbt gathers all the resources that are matched by one or more of the --select criteria, in the order of selection methods (e.g. tag: ), then graph operators (e.g. + ), then finally set operators ( unions , intersections , exclusions ). ```--select``` ```tag:``` ```+``` You can combine multiple selector methods in one --select command by separating them with commas ( , ) without whitespace (for example, dbt run --select \"marts.finance,tag:nightly\" ). This only selects resources that satisfy all arguments. In this example, the command runs models that are in the marts/finance subdirectory and tagged nightly . For more information, see Set operators . ```--select``` ```,``` ```dbt run --select \"marts.finance,tag:nightly\"``` ```marts/finance``` ```nightly``` The selected resources may be models, sources, seeds, snapshots, tests. (Tests can also be selected \"indirectly\" via their parents; see test selection examples for details.) dbt now has a list of still-selected resources of varying types. As a final step, it tosses away any resource that does not match the resource type of the current task. (Only seeds are kept for dbt seed , only models for dbt run , only tests for dbt test , and so on.) The selected resources may be models, sources, seeds, snapshots, tests. (Tests can also be selected \"indirectly\" via their parents; see test selection examples for details.) The selected resources may be models, sources, seeds, snapshots, tests. (Tests can also be selected \"indirectly\" via their parents; see test selection examples for details.) dbt now has a list of still-selected resources of varying types. As a final step, it tosses away any resource that does not match the resource type of the current task. (Only seeds are kept for dbt seed , only models for dbt run , only tests for dbt test , and so on.) dbt now has a list of still-selected resources of varying types. As a final step, it tosses away any resource that does not match the resource type of the current task. (Only seeds are kept for dbt seed , only models for dbt run , only tests for dbt test , and so on.) ```dbt seed``` ```dbt run``` ```dbt test```",
+  "section_type": "reference",
+  "source_system": "dbt",
+  "heading_depth": 3,
+  "chunk_position": 0.375,
+  "url": "https://docs.getdbt.com/reference/node-selection/syntax",
+  "url_depth": 3,
+  "has_code_block": true,
+  "has_table": false,
+  "doc_length_tokens": 397,
+  "last_updated": null,
+  "parent_doc_id": "syntax_4696531ebbff"
+}

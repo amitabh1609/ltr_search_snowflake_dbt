@@ -1,0 +1,16 @@
+{
+  "doc_id": "querying-semistructured_4e747f6b86be",
+  "title": "Parsing Text as VARIANT Values Using the PARSE _ JSON Function \u00b6",
+  "content": "Parse text as a JSON document using the PARSE_JSON function. If the input is NULL, the output will also be NULL. However, if the input string is null , it is interpreted as a VARIANT null value; that is, the result is not a SQL NULL but a real value used to represent a null value in semi-structured formats. ```null``` ```null``` For an example, see Sample Data Used in Examples in this topic.",
+  "section_type": "guide",
+  "source_system": "snowflake",
+  "heading_depth": 2,
+  "chunk_position": 0.619,
+  "url": "https://docs.snowflake.com/en/user-guide/querying-semistructured",
+  "url_depth": 3,
+  "has_code_block": true,
+  "has_table": false,
+  "doc_length_tokens": 73,
+  "last_updated": null,
+  "parent_doc_id": "querying-semistructured_b882afcb9db3"
+}

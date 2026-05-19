@@ -1,0 +1,16 @@
+{
+  "doc_id": "tables-clustering-micropartiti_696a94c923b9",
+  "title": "Introduction",
+  "content": "Overview Snowflake Horizon Catalog Applications and tools for connecting to Snowflake Virtual warehouses Databases, Tables, & Views Table Structures Micro-Partitions & Data Clustering Cluster Keys & Clustered Tables Automatic Clustering Temporary And Transient Tables External Tables Hybrid Tables Interactive tables Working with tables in Snowsight Search optimization service Views Views Secure Views Materialized Views Semantic Views Working with Views in Snowsight Considerations Views, Materialized Views, and Dynamic Tables Table Design Cloning Data Storage Data types Data Integration Snowflake Openflow Apache Iceberg\u2122 Apache Iceberg\u2122 Tables Snowflake Open Catalog Zero-Copy Connectors About SAP\u00ae and Snowflake Data engineering Data loading Dynamic tables Streams and tasks Row timestamps DCM Projects dbt Projects on Snowflake Data Unloading Storage lifecycle policies Migrations Queries Listings Collaboration Snowflake AI & ML Snowflake Postgres Alerts & Notifications Security Data Governance Privacy Organizations & Accounts Business continuity & data recovery Performance optimization Cost & Billing Overview Snowflake Horizon Catalog Applications and tools for connecting to Snowflake Virtual warehouses Databases, Tables, & Views Table Structures Micro-Partitions & Data Clustering Cluster Keys & Clustered Tables Automatic Clustering Temporary And Transient Tables External Tables Hybrid Tables Interactive tables Working with tables in Snowsight Search optimization service Views Views Secure Views Materialized Views Semantic Views Working with Views in Snowsight Considerations Views, Materialized Views, and Dynamic Tables Table Design Cloning Data Storage Table Structures Micro-Partitions & Data Clustering Cluster Keys & Clustered Tables Automatic Clustering Temporary And Transient Tables External Tables Hybrid Tables Interactive tables Working with tables in Snowsight Search optimization service Views Views Secure Views Materialized Views Semantic Views Working with Views in Snowsight Considerations Views, Materialized Views, and Dynamic Tables Table Design Cloning Data Storage Table Structures Micro-Partitions & Data Clustering Cluster Keys & Clustered Tables Automatic Clustering Temporary And Transient Tables External Tables Hybrid Tables Interactive tables Working with tables in Snowsight Search optimization service Views Views Secure Views Materialized Views Semantic Views Working with Views in Snowsight Considerations Views, Materialized Views, and Dynamic Tables Table Design Cloning Data Storage Table Structures",
+  "section_type": "guide",
+  "source_system": "snowflake",
+  "heading_depth": 1,
+  "chunk_position": 0.0,
+  "url": "https://docs.snowflake.com/en/user-guide/tables-clustering-micropartitions",
+  "url_depth": 3,
+  "has_code_block": false,
+  "has_table": false,
+  "doc_length_tokens": 332,
+  "last_updated": null,
+  "parent_doc_id": "tables-clustering-micropartiti_696a94c923b9"
+}

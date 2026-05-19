@@ -1,0 +1,16 @@
+{
+  "doc_id": "data-load-overview_b16d8c4d2df4",
+  "title": "Log errors when inserting rows directly \u00b6",
+  "content": "error table: ```INSERT INTO test_dml_error_logging VALUES ( 'invalid_cast' , '1' ) , ( 10 , 'valid' ) , ( NULL , 'toolong' ) ;``` ```100038 ( 22018 ) : DML operation to table TEST_DML_ERROR_LOGGING failed on column N with error : Numeric value 'invalid_cast' is not recognized```",
+  "section_type": "guide",
+  "source_system": "snowflake",
+  "heading_depth": 4,
+  "chunk_position": 0.5944,
+  "url": "https://docs.snowflake.com/en/user-guide/data-load-overview",
+  "url_depth": 3,
+  "has_code_block": true,
+  "has_table": false,
+  "doc_length_tokens": 47,
+  "last_updated": null,
+  "parent_doc_id": "data-load-overview_a76b77c2f1e9"
+}

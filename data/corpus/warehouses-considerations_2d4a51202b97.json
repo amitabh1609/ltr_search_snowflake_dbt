@@ -1,0 +1,16 @@
+{
+  "doc_id": "warehouses-considerations_2d4a51202b97",
+  "title": "Automating warehouse suspension \u00b6",
+  "content": "Warehouses can be set to automatically suspend when there\u2019s no activity after a specified period of time. Auto-suspend is enabled by\nspecifying the time period (minutes, hours, etc.) of inactivity for the warehouse. We recommend setting auto-suspend according to your workload and your requirements for warehouse availability: If you enable auto-suspend, we recommend setting it to a low value (for example, 5 or 10 minutes or less) because Snowflake utilizes per-second\nbilling. This will help keep your warehouses from running (and consuming credits) when not in use. However, the value you set should match the gaps, if any, in your query workload. For example, if you have regular gaps of 2 or 3 minutes\nbetween incoming queries, it doesn\u2019t make sense to set auto-suspend to 1 or 2 minutes because your warehouse will be in a continual state\nof suspending and resuming (if auto-resume is also enabled) and each time it resumes, you are billed for the minimum credit usage (that is, 60 seconds). You might want to consider disabling auto-suspend for a warehouse if: You have a heavy, steady workload for the warehouse. You require the warehouse to be available with no delay or lag time. Warehouse provisioning is generally very fast (e.g. 1 or 2\nseconds); however, depending on the size of the warehouse and the availability of compute resources to provision, it can take longer. If you enable auto-suspend, we recommend setting it to a low value (for example, 5 or 10 minutes or less) because Snowflake utilizes per-second\nbilling. This will help keep your warehouses from running (and consuming credits) when not in use. However, the value you set should match the gaps, if any, in your query workload. For example, if you have regular gaps of 2 or 3 minutes\nbetween incoming queries, it doesn\u2019t make sense to set auto-suspend to 1 or 2 minutes because your warehouse will be in a continual state\nof suspending and resuming (if auto-resume is also enabled) and each time it resumes, you are billed for the minimum credit usage (that is, 60 seconds). If you enable auto-suspend, we recommend setting it to a low value (for example, 5 or 10 minutes or less) because Snowflake utilizes per-second\nbilling. This will help keep your warehouses from running (and consuming credits) when not in use. However, the value you set should match the gaps, if any, in your query workload. For example, if you have regular gaps of 2 or 3 minutes",
+  "section_type": "guide",
+  "source_system": "snowflake",
+  "heading_depth": 3,
+  "chunk_position": 0.6429,
+  "url": "https://docs.snowflake.com/en/user-guide/warehouses-considerations",
+  "url_depth": 3,
+  "has_code_block": false,
+  "has_table": false,
+  "doc_length_tokens": 412,
+  "last_updated": null,
+  "parent_doc_id": "warehouses-considerations_4be2ed55638b"
+}

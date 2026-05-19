@@ -1,0 +1,16 @@
+{
+  "doc_id": "warehouses-overview_a2541a7bfee0",
+  "title": "Warehouse size \u00b6",
+  "content": "Size specifies the amount of compute resources available per cluster in a warehouse. Snowflake supports the following warehouse sizes: Warehouse size Credits\u00a0/\u00a0hour (Gen1 warehouses) Credits\u00a0/\u00a0second (Gen1 warehouses) Notes X-Small 1 0.0003 Default size for warehouses created in Snowsight and using CREATE WAREHOUSE . Small 2 0.0006 Medium 4 0.0011 Large 8 0.0022 X-Large 16 0.0044 Default size for warehouses created using Snowsight. 2X-Large 32 0.0089 3X-Large 64 0.0178 4X-Large 128 0.0356 5X-Large 256 0.0711 Generally available in Amazon Web Services (AWS) and Microsoft Azure\nregions, and in preview in US Government regions. 6X-Large 512 0.1422 Generally available in Amazon Web Services (AWS) and Microsoft Azure\nregions, and in preview in US Government regions. Default size for warehouses created in Snowsight and using CREATE WAREHOUSE . Generally available in Amazon Web Services (AWS) and Microsoft Azure\nregions, and in preview in US Government regions. Generally available in Amazon Web Services (AWS) and Microsoft Azure\nregions, and in preview in US Government regions. The numbers in the preceding table refer to the first generation (Gen1) of Snowflake standard warehouses.\nFor usage information about the newer Gen2 warehouses, see Snowflake generation 2 standard warehouses .\nFor information about credit consumption for generation 2 standard warehouses,\nsee the Snowflake Service Consumption Table .\nGen2 warehouses aren\u2019t yet available for all cloud service providers or for all regions, and currently are not the default\nwhen you create a standard warehouse. Tip For information about cost implications of changing the RESOURCE_CONSTRAINT property, see considerations for changing RESOURCE_CONSTRAINT while a warehouse is running or suspended . Another way that you can scale the capacity of Snowflake warehouses without changing the warehouse size is by using\nmulti-cluster warehouses. For more information about that feature, see Multi-cluster warehouses .",
+  "section_type": "guide",
+  "source_system": "snowflake",
+  "heading_depth": 2,
+  "chunk_position": 0.125,
+  "url": "https://docs.snowflake.com/en/user-guide/warehouses-overview",
+  "url_depth": 3,
+  "has_code_block": false,
+  "has_table": false,
+  "doc_length_tokens": 294,
+  "last_updated": null,
+  "parent_doc_id": "warehouses-overview_bd9b5536b57f"
+}

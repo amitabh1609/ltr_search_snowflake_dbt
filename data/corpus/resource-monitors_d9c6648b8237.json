@@ -1,0 +1,16 @@
+{
+  "doc_id": "resource-monitors_d9c6648b8237",
+  "title": "Assignment of resource monitors \u00b6",
+  "content": "resource monitor or the warehouse resource monitor reaches its defined threshold and a suspend action has been defined, the warehouse is\nsuspended. An account-level resource monitor does not control credit usage by the Snowflake-provided compute resources for serverless features (for\nexample, Snowpipe, automatic reclustering, and materialized views).",
+  "section_type": "guide",
+  "source_system": "snowflake",
+  "heading_depth": 2,
+  "chunk_position": 0.3409,
+  "url": "https://docs.snowflake.com/en/user-guide/resource-monitors",
+  "url_depth": 3,
+  "has_code_block": false,
+  "has_table": false,
+  "doc_length_tokens": 47,
+  "last_updated": null,
+  "parent_doc_id": "resource-monitors_b5d67d8bad28"
+}

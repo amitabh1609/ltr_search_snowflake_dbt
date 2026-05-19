@@ -1,0 +1,16 @@
+{
+  "doc_id": "cost-exploring-compute_7a647d542b43",
+  "title": "Example queries \u00b6",
+  "content": "The following queries drill-down into data in ACCOUNT_USAGE views to gain insight into compute costs. Note Queries executed against views in the Account Usage schema can be modified to gain insight into cost for the entire organization by",
+  "section_type": "guide",
+  "source_system": "snowflake",
+  "heading_depth": 3,
+  "chunk_position": 0.2667,
+  "url": "https://docs.snowflake.com/en/user-guide/cost-exploring-compute",
+  "url_depth": 3,
+  "has_code_block": false,
+  "has_table": false,
+  "doc_length_tokens": 38,
+  "last_updated": null,
+  "parent_doc_id": "cost-exploring-compute_3adfcdc7b0e3"
+}

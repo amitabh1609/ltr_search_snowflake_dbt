@@ -1,0 +1,16 @@
+{
+  "doc_id": "querying-semistructured_264b34e0c7b7",
+  "title": "Limitations \u00b6",
+  "content": "and uncorrelated scalar subqueries. They don\u2019t support user-defined functions created in languages other than SQL,\nreferencing nested context (such as Snowflake Scripting variables), CTE expressions, arguments in user-defined functions,\nor correlated subqueries. Was this page helpful? On this page Sample Data Used in Examples Traversing Semi-structured Data Retrieving a Single Instance of a Repeating Element Explicitly Casting Values Using FLATTEN to Filter the Results in a WHERE Clause Using FLATTEN to List Distinct Key Names Using FLATTEN to List Paths in an OBJECT Using the FLATTEN Function to Parse Arrays Using the FLATTEN Function to Parse Nested Arrays Parsing Text as VARIANT Values Using the PARSE_JSON Function Extracting Values Using the GET Function Extracting Values by Path Using the GET_PATH Function Parsing Arrays Directly from a Staged Data File Use lambda functions on data with Snowflake higher-order functions Sample Data Used in Examples Traversing Semi-structured Data Retrieving a Single Instance of a Repeating Element Explicitly Casting Values Using FLATTEN to Filter the Results in a WHERE Clause Using FLATTEN to List Distinct Key Names Using FLATTEN to List Paths in an OBJECT Using the FLATTEN Function to Parse Arrays Using the FLATTEN Function to Parse Nested Arrays Parsing Text as VARIANT Values Using the PARSE_JSON Function Extracting Values Using the GET Function Extracting Values by Path Using the GET_PATH Function Parsing Arrays Directly from a Staged Data File Use lambda functions on data with Snowflake higher-order functions Related content Semi-structured data types Supported formats for semi-structured data Semi-structured and structured data functions Tutorial: JSON basics for Snowflake Semi-structured data types Supported formats for semi-structured data Semi-structured and structured data functions Tutorial: JSON basics for Snowflake",
+  "section_type": "guide",
+  "source_system": "snowflake",
+  "heading_depth": 3,
+  "chunk_position": 0.9762,
+  "url": "https://docs.snowflake.com/en/user-guide/querying-semistructured",
+  "url_depth": 3,
+  "has_code_block": false,
+  "has_table": false,
+  "doc_length_tokens": 275,
+  "last_updated": null,
+  "parent_doc_id": "querying-semistructured_b882afcb9db3"
+}

@@ -1,0 +1,16 @@
+{
+  "doc_id": "tables-storage-considerations_c23bb0851bec",
+  "title": "Individual table storage \u00b6",
+  "content": "Any user with the appropriate privileges can view data storage for individual tables. Snowflake provides the following methods for viewing table data storage: In the navigation menu, select Catalog \u00bb Database Explorer . Then select the <db_name> \u00bb Tables . Execute a SHOW TABLES command. or Query either of the following: TABLE_STORAGE_METRICS view (in the Snowflake Information Schema ). TABLE_STORAGE_METRICS view view (in Account Usage ). TABLE_STORAGE_METRICS view (in the Snowflake Information Schema ). TABLE_STORAGE_METRICS view view (in Account Usage ). Of the three methods, TABLE_STORAGE_METRICS provides the most detailed information because it includes a breakdown of the physical storage\n(in bytes) for table data in the following three states of the CDP life-cycle: Active (ACTIVE_BYTES column) Time Travel (TIME_TRAVEL_BYTES column) Fail-safe (FAILSAFE_BYTES column) Active (ACTIVE_BYTES column) Time Travel (TIME_TRAVEL_BYTES column) Fail-safe (FAILSAFE_BYTES column) The view also provides columns for distinguishing between owned storage and referenced storage that occurs when cloning tables (see section below).",
+  "section_type": "guide",
+  "source_system": "snowflake",
+  "heading_depth": 3,
+  "chunk_position": 0.25,
+  "url": "https://docs.snowflake.com/en/user-guide/tables-storage-considerations",
+  "url_depth": 3,
+  "has_code_block": false,
+  "has_table": false,
+  "doc_length_tokens": 155,
+  "last_updated": null,
+  "parent_doc_id": "tables-storage-considerations_b33bd928a4c4"
+}

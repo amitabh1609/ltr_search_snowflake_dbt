@@ -1,0 +1,16 @@
+{
+  "doc_id": "data-load-overview_01c4a36a343e",
+  "title": "Access control requirements for error tables \u00b6",
+  "content": "run the following statement: ```mybasetable``` ```myrole``` ```GRANT SELECT ERROR TABLE ON TABLE mybasetable TO ROLE myrole ;``` Alternatively, to grant other roles access to an error table, the base table owner can also create a view\nbased on the error table and grant access to that view.",
+  "section_type": "guide",
+  "source_system": "snowflake",
+  "heading_depth": 4,
+  "chunk_position": 0.75,
+  "url": "https://docs.snowflake.com/en/user-guide/data-load-overview",
+  "url_depth": 3,
+  "has_code_block": true,
+  "has_table": false,
+  "doc_length_tokens": 47,
+  "last_updated": null,
+  "parent_doc_id": "data-load-overview_a76b77c2f1e9"
+}

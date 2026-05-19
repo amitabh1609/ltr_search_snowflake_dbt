@@ -1,0 +1,16 @@
+{
+  "doc_id": "tables-clustering-keys_719e42b3b8fe",
+  "title": "Reclustering \u00b6",
+  "content": "As DML operations (INSERT, UPDATE, DELETE, MERGE, COPY) are performed on a clustered table, the data in the table might become less clustered. Periodic/regular reclustering of the table is required to\nmaintain optimal clustering. During reclustering, Snowflake uses the clustering key for a clustered table to reorganize the column data, so that related records are relocated to the same micro-partition. This DML operation deletes the\naffected records and re-inserts them, grouped according to the clustering key. Note Reclustering in Snowflake is automatic; no maintenance is needed. For more details, see Automatic Clustering . However, for certain accounts, manual reclustering has been deprecated, but is still allowed. For more details see Manual Reclustering .",
+  "section_type": "guide",
+  "source_system": "snowflake",
+  "heading_depth": 2,
+  "chunk_position": 0.4,
+  "url": "https://docs.snowflake.com/en/user-guide/tables-clustering-keys",
+  "url_depth": 3,
+  "has_code_block": false,
+  "has_table": false,
+  "doc_length_tokens": 113,
+  "last_updated": null,
+  "parent_doc_id": "tables-clustering-keys_2db85972795c"
+}

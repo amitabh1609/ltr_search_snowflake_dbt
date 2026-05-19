@@ -1,0 +1,16 @@
+{
+  "doc_id": "materializations_a858d10be544",
+  "title": "Table \u200b",
+  "content": "When using the table materialization, your model is rebuilt as a table on each run, via a create table as statement. ```table``` ```create table as``` Pros: Tables are fast to query Cons: Tables can take a long time to rebuild, especially for complex transformations New records in underlying source data are not automatically added to the table Advice: Use the table materialization for any models being queried by BI tools, to give your end user a faster experience Also use the table materialization for any slower transformations that are used by many downstream models Pros: Tables are fast to query Cons: Tables can take a long time to rebuild, especially for complex transformations New records in underlying source data are not automatically added to the table Tables can take a long time to rebuild, especially for complex transformations New records in underlying source data are not automatically added to the table Tables can take a long time to rebuild, especially for complex transformations New records in underlying source data are not automatically added to the table Advice: Use the table materialization for any models being queried by BI tools, to give your end user a faster experience Also use the table materialization for any slower transformations that are used by many downstream models Use the table materialization for any models being queried by BI tools, to give your end user a faster experience Also use the table materialization for any slower transformations that are used by many downstream models Use the table materialization for any models being queried by BI tools, to give your end user a faster experience Also use the table materialization for any slower transformations that are used by many downstream models",
+  "section_type": "guide",
+  "source_system": "dbt",
+  "heading_depth": 3,
+  "chunk_position": 0.3333,
+  "url": "https://docs.getdbt.com/docs/build/materializations",
+  "url_depth": 3,
+  "has_code_block": true,
+  "has_table": false,
+  "doc_length_tokens": 285,
+  "last_updated": null,
+  "parent_doc_id": "materializations_303aab121b77"
+}

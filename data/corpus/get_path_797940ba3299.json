@@ -1,0 +1,16 @@
+{
+  "doc_id": "get_path_797940ba3299",
+  "title": "Arguments \u00b6",
+  "content": "```column_identifier``` An expression that evaluates to a VARIANT, OBJECT, or ARRAY column. ```path_name``` An expression that evaluates to a VARCHAR value. This value specifies the path to the field or element\nthat you want to extract. For structured types , you must specify a string constant.",
+  "section_type": "reference",
+  "source_system": "snowflake",
+  "heading_depth": 2,
+  "chunk_position": 0.375,
+  "url": "https://docs.snowflake.com/en/sql-reference/functions/get_path",
+  "url_depth": 4,
+  "has_code_block": true,
+  "has_table": false,
+  "doc_length_tokens": 46,
+  "last_updated": null,
+  "parent_doc_id": "get_path_dd25dff11933"
+}

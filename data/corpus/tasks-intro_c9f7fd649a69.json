@@ -1,0 +1,16 @@
+{
+  "doc_id": "tasks-intro_c9f7fd649a69",
+  "title": "Run a task whenever a stream has new data \u00b6",
+  "content": "To run tasks whenever a defined stream has new data, use Triggered tasks .\nThis approach is useful for Extract, Load, Transform (ELT) workflows, because it eliminates frequent polling of the source when new data arrival is unpredictable.\nIt also reduces latency by processing data immediately. For example: ```CREATE TASK triggered_task_stream WHEN SYSTEM $ STREAM_HAS_DATA ( 'orders_stream' ) AS INSERT INTO completed_promotions SELECT order_id , order_total , order_time , promotion_id FROM orders_stream ;``` For more information, see Triggered tasks .",
+  "section_type": "guide",
+  "source_system": "snowflake",
+  "heading_depth": 3,
+  "chunk_position": 0.3125,
+  "url": "https://docs.snowflake.com/en/user-guide/tasks-intro",
+  "url_depth": 3,
+  "has_code_block": true,
+  "has_table": false,
+  "doc_length_tokens": 80,
+  "last_updated": null,
+  "parent_doc_id": "tasks-intro_22cdaf82db39"
+}

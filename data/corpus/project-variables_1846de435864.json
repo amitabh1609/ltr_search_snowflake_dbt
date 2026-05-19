@@ -1,0 +1,16 @@
+{
+  "doc_id": "project-variables_1846de435864",
+  "title": "Variable precedence \u200b",
+  "content": "If dbt is unable to find a definition for a variable after checking all possible variable declaration places, then a compilation error will be raised. Note: Variable scope is based on the node ultimately using that variable. Imagine the case where a model defined in the root project is calling a macro defined in an installed package. That macro, in turn, uses the value of a variable. The variable will be resolved based on the root project's scope, rather than the package's scope. Was this page helpful? Yes No Privacy policy Create a GitHub issue This site is protected by reCAPTCHA and the Google Privacy Policy and Terms of Service apply.",
+  "section_type": "guide",
+  "source_system": "dbt",
+  "heading_depth": 3,
+  "chunk_position": 0.6667,
+  "url": "https://docs.getdbt.com/docs/build/project-variables",
+  "url_depth": 3,
+  "has_code_block": false,
+  "has_table": false,
+  "doc_length_tokens": 111,
+  "last_updated": null,
+  "parent_doc_id": "project-variables_d55deb1753b9"
+}

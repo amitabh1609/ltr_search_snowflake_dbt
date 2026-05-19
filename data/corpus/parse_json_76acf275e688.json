@@ -1,0 +1,16 @@
+{
+  "doc_id": "parse_json_76acf275e688",
+  "title": "Returns \u00b6",
+  "content": "Returns a value of type VARIANT that contains a JSON document. If the input is NULL, the function returns NULL. This function doesn\u2019t return a structured type .",
+  "section_type": "reference",
+  "source_system": "snowflake",
+  "heading_depth": 2,
+  "chunk_position": 0.3077,
+  "url": "https://docs.snowflake.com/en/sql-reference/functions/parse_json",
+  "url_depth": 4,
+  "has_code_block": false,
+  "has_table": false,
+  "doc_length_tokens": 28,
+  "last_updated": null,
+  "parent_doc_id": "parse_json_33118f2e3a22"
+}

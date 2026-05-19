@@ -1,0 +1,16 @@
+{
+  "doc_id": "tasks-intro_a7ded29313f6",
+  "title": "Task costs \u00b6",
+  "content": "function. Execute the following statement as the task owner, where <database_name> is the database that contains the task and <task_name> is the name of the task: ```<database_name>``` ```<task_name>``` ```SET num_credits = ( SELECT SUM ( credits_used ) FROM TABLE ( < database_name > . information_schema . serverless_task_history ( date_range_start = > dateadd ( D , - 1 , current_timestamp ( ) ) , date_range_end = > dateadd ( D , 1 , current_timestamp ( ) ) , task_name = > '<task_name>' ) ) ) ;``` To retrieve the current credit usage for all serverless tasks, query the SERVERLESS_TASK_HISTORY view. Execute the following statement as an account administrator: ```SELECT start_time , end_time , task_id , task_name , credits_used , schema_id , schema_name , database_id , database_name FROM snowflake . account_usage . serverless_task_history ORDER BY start_time , task_id ;```",
+  "section_type": "guide",
+  "source_system": "snowflake",
+  "heading_depth": 2,
+  "chunk_position": 0.5104,
+  "url": "https://docs.snowflake.com/en/user-guide/tasks-intro",
+  "url_depth": 3,
+  "has_code_block": true,
+  "has_table": false,
+  "doc_length_tokens": 137,
+  "last_updated": null,
+  "parent_doc_id": "tasks-intro_22cdaf82db39"
+}

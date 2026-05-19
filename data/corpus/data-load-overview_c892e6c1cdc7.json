@@ -1,0 +1,16 @@
+{
+  "doc_id": "data-load-overview_c892e6c1cdc7",
+  "title": "Log errors when inserting rows from one table into another table \u00b6",
+  "content": "The following example logs errors when inserting rows from one table into another table: Create a source table and insert values: Copy code Expand code block CREATE TABLE dml_error_logging_source ( col1 INT ) ; INSERT INTO dml_error_logging_source VALUES ( 1 ) , ( 0 ) , ( - 1 ) ; Show less See more Scroll to top Create a target table with the same definition as the source table: Copy code Expand code block CREATE TABLE dml_error_logging_target ( col1 INT ) ; Show less See more Scroll to top Turn on DML error logging on the dml_error_logging_target table: Copy code Expand code block ALTER TABLE dml_error_logging_target SET ERROR_LOGGING = true ; Show less See more Scroll to top Insert values into the target table by querying the source table so that one of the inserts\nresults in a division by zero error: Copy code Expand code block INSERT INTO dml_error_logging_target ( col1 ) SELECT 1 / col1 FROM dml_error_logging_source ; Show less See more Scroll to top Expand code block +-------------------------+ | number of rows inserted | |-------------------------| | 2 | +-------------------------+ Show less See more Scroll to top Query the table to confirm that two valid rows were inserted: Copy code Expand code block SELECT * FROM dml_error_logging_target ; Show less See more Scroll to top Expand code block +------+ | COL1 | |------| | 1 | | - 1 | +------+ Show less See more Scroll to top Query the error table for the dml_error_logging_target base table to view the errors that",
+  "section_type": "guide",
+  "source_system": "snowflake",
+  "heading_depth": 4,
+  "chunk_position": 0.6,
+  "url": "https://docs.snowflake.com/en/user-guide/data-load-overview",
+  "url_depth": 3,
+  "has_code_block": false,
+  "has_table": true,
+  "doc_length_tokens": 255,
+  "last_updated": null,
+  "parent_doc_id": "data-load-overview_a76b77c2f1e9"
+}

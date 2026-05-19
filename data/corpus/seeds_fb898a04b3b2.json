@@ -1,0 +1,16 @@
+{
+  "doc_id": "seeds_fb898a04b3b2",
+  "title": "Configuring seeds \u200b",
+  "content": "Seeds are configured in your dbt_project.yml , check out the seed configurations docs for a full list of available configurations. ```dbt_project.yml```",
+  "section_type": "guide",
+  "source_system": "dbt",
+  "heading_depth": 2,
+  "chunk_position": 0.4444,
+  "url": "https://docs.getdbt.com/docs/build/seeds",
+  "url_depth": 3,
+  "has_code_block": true,
+  "has_table": false,
+  "doc_length_tokens": 21,
+  "last_updated": null,
+  "parent_doc_id": "seeds_40653c6bab9c"
+}

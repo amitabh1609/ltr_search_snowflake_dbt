@@ -1,0 +1,16 @@
+{
+  "doc_id": "incremental-models_4407b6152e87",
+  "title": "Configure incremental models",
+  "content": ". As such, on each dbt run, your model gets built incrementally. Using an incremental model limits the amount of data that needs to be transformed, vastly reducing the runtime of your transformations. This improves warehouse performance and reduces compute costs.",
+  "section_type": "guide",
+  "source_system": "dbt",
+  "heading_depth": 1,
+  "chunk_position": 0.1591,
+  "url": "https://docs.getdbt.com/docs/build/incremental-models",
+  "url_depth": 3,
+  "has_code_block": false,
+  "has_table": false,
+  "doc_length_tokens": 41,
+  "last_updated": null,
+  "parent_doc_id": "incremental-models_331abe84434e"
+}

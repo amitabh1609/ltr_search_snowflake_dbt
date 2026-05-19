@@ -1,0 +1,16 @@
+{
+  "doc_id": "exposures_a84ecd084556",
+  "title": "Available properties \u200b",
+  "content": "Required: name : a unique exposure name written in snake case type : one of dashboard , notebook , analysis , ml , application (used to organize in docs site) owner : name or email required; additional properties allowed name : a unique exposure name written in snake case type : one of dashboard , notebook , analysis , ml , application (used to organize in docs site) ```dashboard``` ```notebook``` ```analysis``` ```ml``` ```application``` owner : name or email required; additional properties allowed ```name``` ```email``` Expected: depends_on : list of refable nodes, including metric , ref , and source . While possible, it is highly unlikely you will ever need an exposure to depend on a source directly. tip Do not confuse this depends_on YAML property with the -- depends_on a SQL comment directive defined at the top of a model SQL file, which explicitly adds dependencies to the DAG and ensures the referenced resources are built before the model executes. depends_on : list of refable nodes, including metric , ref , and source . While possible, it is highly unlikely you will ever need an exposure to depend on a source directly. tip Do not confuse this depends_on YAML property with the -- depends_on a SQL comment directive defined at the top of a model SQL file, which explicitly adds dependencies to the DAG and ensures the referenced resources are built before the model executes. depends_on : list of refable nodes, including metric , ref , and source . While possible, it is highly unlikely you will ever need an exposure to depend on a source directly. ```metric``` ```ref``` ```source``` ```exposure``` ```source``` Do not confuse this depends_on YAML property with the -- depends_on a SQL comment directive defined at the top of a model SQL file, which explicitly adds dependencies to the DAG and ensures the referenced resources are built before the model executes. ```depends_on``` ```-- depends_on``` Optional: label :  May contain spaces, capital letters, or special characters. url :  Activates and populates the link to View this exposure in the upper right corner of the generated documentation site maturity : Indicates the level of confidence or stability in the exposure. One of high , medium , or low . For example, you could use high maturity for a well-established dashboard, widely used and trusted within your organization. Use low maturity for a new or experimental analysis. label :  May contain spaces, capital letters, or special characters",
+  "section_type": "guide",
+  "source_system": "dbt",
+  "heading_depth": 3,
+  "chunk_position": 0.4286,
+  "url": "https://docs.getdbt.com/docs/build/exposures",
+  "url_depth": 3,
+  "has_code_block": true,
+  "has_table": false,
+  "doc_length_tokens": 407,
+  "last_updated": null,
+  "parent_doc_id": "exposures_3fb70bf270c8"
+}

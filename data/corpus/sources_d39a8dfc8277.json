@@ -1,0 +1,16 @@
+{
+  "doc_id": "sources_d39a8dfc8277",
+  "title": "FAQs \u200b",
+  "content": "Some tables in a data source may be updated infrequently. If you've set a freshness property at the source level, this table is likely to fail checks. ```freshness``` To work around this, you can set the table's freshness to null ( freshness: null ) to \"unset\" the freshness for a particular table: ```freshness: null``` ```sources : - name : jaffle_shop database : raw schema : jaffle_shop config : freshness : warn_after : { count : 12 , period : hour } error_after : { count : 24 , period : hour } loaded_at_field : _etl_loaded_at tables : - name : orders - name : product_skus config : freshness : null # do not check freshness for this table``` ```sources : - name : jaffle_shop database : raw schema : jaffle_shop config : freshness : warn_after : { count : 12 , period : hour } error_after : { count : 24 , period : hour } loaded_at_field : _etl_loaded_at tables : - name : orders - name : product_skus config : freshness : null # do not check freshness for this table``` Use the --select flag to snapshot freshness for specific sources. Eg: ```--select``` ```# Snapshot freshness for all Jaffle Shop tables: $ dbt source freshness --select source:jaffle_shop # Snapshot freshness for a particular source <Term id=\"table\" />: $ dbt source freshness --select source:jaffle_shop.orders # Snapshot freshness for multiple particular source tables: $ dbt source freshness --select source:jaffle_shop.orders source:jaffle_shop.customers``` ```# Snapshot freshness for all Jaffle Shop tables: $ dbt source freshness --select source:jaffle_shop # Snapshot freshness for a particular source <Term id=\"table\" />: $ dbt source freshness --select source:jaffle_shop.orders # Snapshot freshness for multiple particular source tables: $ dbt source freshness --select source:jaffle_shop.orders source:jaffle_shop.customers``` See the source freshness command reference for more information. ```source freshness``` Yes! The dbt source freshness command will output a pass/warning/error status for each table selected in the freshness snapshot. ```dbt source freshness``` Additionally, dbt will write the freshness results to a file in the target/ directory called sources.json by default. You can also override this destination, use the -o flag to the dbt source freshness command. ```target/``` ```sources.json``` ```-o``` ```dbt source freshness``` After enabling source freshness within a job, configure Artifacts in your Project Details page, which you can find by selecting your account name on the left side menu in dbt and clicking Account settings",
+  "section_type": "guide",
+  "source_system": "dbt",
+  "heading_depth": 3,
+  "chunk_position": 0.8667,
+  "url": "https://docs.getdbt.com/docs/build/sources",
+  "url_depth": 3,
+  "has_code_block": true,
+  "has_table": false,
+  "doc_length_tokens": 391,
+  "last_updated": null,
+  "parent_doc_id": "sources_1373c9f830d5"
+}

@@ -1,0 +1,16 @@
+{
+  "doc_id": "warehouses-overview_e3550b8994bd",
+  "title": "Default warehouse for client utilities/drivers/connectors \u00b6",
+  "content": "In addition to default warehouses for users, any of the Snowflake clients (Snowflake CLI, SnowSQL, JDBC driver, ODBC driver, Python connector, etc.) can\nhave a default warehouse: Snowflake CLI and SnowSQL support both a configuration file and command line options for specifying a default warehouse. The drivers and connectors support specifying a default warehouse as a connection parameter when initiating a session. Snowflake CLI and SnowSQL support both a configuration file and command line options for specifying a default warehouse. The drivers and connectors support specifying a default warehouse as a connection parameter when initiating a session. For more information, see Applications and tools for connecting to Snowflake .",
+  "section_type": "guide",
+  "source_system": "snowflake",
+  "heading_depth": 3,
+  "chunk_position": 0.6875,
+  "url": "https://docs.snowflake.com/en/user-guide/warehouses-overview",
+  "url_depth": 3,
+  "has_code_block": false,
+  "has_table": false,
+  "doc_length_tokens": 109,
+  "last_updated": null,
+  "parent_doc_id": "warehouses-overview_bd9b5536b57f"
+}

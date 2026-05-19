@@ -1,0 +1,16 @@
+{
+  "doc_id": "querying-semistructured_b55bc5beb841",
+  "title": "Querying Semi-structured Data \u00b6",
+  "content": "This topic explains how to use special operators and functions to query complex hierarchical data stored in a VARIANT. (For simple examples of how to extract values from ARRAYs and OBJECTs, see Accessing elements of an array by index or by slice and Accessing elements of an OBJECT value by key .) Typically, hierarchical data has been imported into a VARIANT from one of the following supported data formats: JSON Avro ORC Parquet JSON Avro ORC Parquet For information about querying XML data (for example, data that originated in XML data format and was converted to an OBJECT\nvalue by calling PARSE_XML ), see Examples of querying XML data and XMLGET . Tip You can use the search optimization service to improve query performance.\nFor details, see Search optimization service .",
+  "section_type": "guide",
+  "source_system": "snowflake",
+  "heading_depth": 1,
+  "chunk_position": 0.0476,
+  "url": "https://docs.snowflake.com/en/user-guide/querying-semistructured",
+  "url_depth": 3,
+  "has_code_block": false,
+  "has_table": false,
+  "doc_length_tokens": 131,
+  "last_updated": null,
+  "parent_doc_id": "querying-semistructured_b882afcb9db3"
+}

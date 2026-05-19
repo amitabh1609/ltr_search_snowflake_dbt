@@ -1,0 +1,16 @@
+{
+  "doc_id": "warehouses-considerations_26856e6833e7",
+  "title": "Warehouse resizing improves performance \u00b6",
+  "content": "Resizing a warehouse generally improves query performance, particularly for larger, more complex queries. It can also help reduce the\nqueuing that occurs if a warehouse does not have enough compute resources to process all the queries that are submitted concurrently. Note\nthat warehouse resizing is not intended for handling concurrency issues; instead, use additional warehouses to handle the workload or use a\nmulti-cluster warehouse (if this feature is available for your account). Snowflake supports resizing a warehouse at any time, even while running. If a query is running slowly and you have additional queries of\nsimilar size and complexity that you want to run on the same warehouse, you might choose to resize the warehouse while it is running; however,\nnote the following: As stated earlier about warehouse size, larger is not necessarily faster; for smaller, basic queries that are already executing quickly,\nyou may not see any significant improvement after resizing. Resizing a running warehouse does not impact queries that are already being processed by the warehouse; the additional compute resources,\nonce fully provisioned, are only used for queued and new queries. Resizing between a 5XL or 6XL warehouse to a 4XL or smaller warehouse results in a brief period during which the customer is charged\nfor both the new warehouse and the old warehouse while the old warehouse is quiesced. As stated earlier about warehouse size, larger is not necessarily faster; for smaller, basic queries that are already executing quickly,\nyou may not see any significant improvement after resizing. Resizing a running warehouse does not impact queries that are already being processed by the warehouse; the additional compute resources,\nonce fully provisioned, are only used for queued and new queries. Resizing between a 5XL or 6XL warehouse to a 4XL or smaller warehouse results in a brief period during which the customer is charged\nfor both the new warehouse and the old warehouse while the old warehouse is quiesced. Tip Decreasing the size of a running warehouse removes compute resources from the warehouse. When the computer resources are removed, the\ncache associated with those resources is dropped, which can impact performance in the same way that suspending the warehouse can impact\nperformance after it is resumed. Keep this in mind when choosing whether to decrease the size of a running warehouse or keep it at the current size. In other words, there\nis a trade-off with regards to saving credits versus maintaining the cache.",
+  "section_type": "guide",
+  "source_system": "snowflake",
+  "heading_depth": 3,
+  "chunk_position": 0.8571,
+  "url": "https://docs.snowflake.com/en/user-guide/warehouses-considerations",
+  "url_depth": 3,
+  "has_code_block": false,
+  "has_table": false,
+  "doc_length_tokens": 406,
+  "last_updated": null,
+  "parent_doc_id": "warehouses-considerations_4be2ed55638b"
+}

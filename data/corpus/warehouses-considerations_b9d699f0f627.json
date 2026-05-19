@@ -1,0 +1,16 @@
+{
+  "doc_id": "warehouses-considerations_b9d699f0f627",
+  "title": "Scaling up vs scaling out \u00b6",
+  "content": "Snowflake supports two ways to scale warehouses: Scale up by resizing a warehouse. Scale out by adding clusters to a multi-cluster warehouse (requires Snowflake Enterprise Edition or\nhigher). Scale up by resizing a warehouse. Scale out by adding clusters to a multi-cluster warehouse (requires Snowflake Enterprise Edition or\nhigher).",
+  "section_type": "guide",
+  "source_system": "snowflake",
+  "heading_depth": 2,
+  "chunk_position": 0.7857,
+  "url": "https://docs.snowflake.com/en/user-guide/warehouses-considerations",
+  "url_depth": 3,
+  "has_code_block": false,
+  "has_table": false,
+  "doc_length_tokens": 49,
+  "last_updated": null,
+  "parent_doc_id": "warehouses-considerations_4be2ed55638b"
+}

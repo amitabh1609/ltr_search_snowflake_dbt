@@ -1,0 +1,16 @@
+{
+  "doc_id": "tables-storage-considerations_2d9963ca4866",
+  "title": "Transient tables \u00b6",
+  "content": "Transient tables are unique to Snowflake. They have characteristics of both permanent and temporary tables: In contrast to temporary tables, transient tables are not associated with a session; they are visible to all users who have permissions to access that table. Also, similar to permanent tables,\nthey persist beyond the session in which they were created. In keeping with temporary tables, transient tables have no Fail-safe and have a Time Travel retention period of only 0 or 1 day. In contrast to temporary tables, transient tables are not associated with a session; they are visible to all users who have permissions to access that table. Also, similar to permanent tables,\nthey persist beyond the session in which they were created. In keeping with temporary tables, transient tables have no Fail-safe and have a Time Travel retention period of only 0 or 1 day. Thus, the maximum total CDP charges incurred for a transient table are 1 day. During this period, Time Travel can be performed on the table.",
+  "section_type": "guide",
+  "source_system": "snowflake",
+  "heading_depth": 3,
+  "chunk_position": 0.8333,
+  "url": "https://docs.snowflake.com/en/user-guide/tables-storage-considerations",
+  "url_depth": 3,
+  "has_code_block": false,
+  "has_table": false,
+  "doc_length_tokens": 168,
+  "last_updated": null,
+  "parent_doc_id": "tables-storage-considerations_b33bd928a4c4"
+}

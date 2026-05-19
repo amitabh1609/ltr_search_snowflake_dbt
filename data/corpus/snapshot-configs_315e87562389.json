@@ -1,0 +1,16 @@
+{
+  "doc_id": "snapshot-configs_315e87562389",
+  "title": "Related documentation \u200b",
+  "content": "Snapshots The dbt snapshot command Snapshots The dbt snapshot command ```dbt snapshot```",
+  "section_type": "reference",
+  "source_system": "dbt",
+  "heading_depth": 2,
+  "chunk_position": 0.1667,
+  "url": "https://docs.getdbt.com/reference/snapshot-configs",
+  "url_depth": 2,
+  "has_code_block": true,
+  "has_table": false,
+  "doc_length_tokens": 12,
+  "last_updated": null,
+  "parent_doc_id": "snapshot-configs_c6946ebce9c5"
+}

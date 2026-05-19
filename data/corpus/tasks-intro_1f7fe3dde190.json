@@ -1,0 +1,16 @@
+{
+  "doc_id": "tasks-intro_1f7fe3dde190",
+  "title": "Task duration \u00b6",
+  "content": "Task duration includes the time from when a task is scheduled to start to when it completes. This duration includes both of the following: Queuing time: The time a task spends waiting for compute resources to become available before it begins. To calculate queueing time, query TASK_HISTORY view and compare SCHEDULED_TIME with QUERY_START_TIME. Execution time: The time taken by the task to run its SQL statements or other operations. To calculate run time, query TASK_HISTORY view , and compare QUERY_START_TIME with COMPLETED_TIME. Queuing time: The time a task spends waiting for compute resources to become available before it begins. To calculate queueing time, query TASK_HISTORY view and compare SCHEDULED_TIME with QUERY_START_TIME. Execution time: The time taken by the task to run its SQL statements or other operations. To calculate run time, query TASK_HISTORY view , and compare QUERY_START_TIME with COMPLETED_TIME. For example, the following diagram shows a serverless task that is scheduled to run every 15 seconds. The total duration of this task run is 12 seconds, which includes 5 seconds of queuing time and 7 seconds of run time.",
+  "section_type": "guide",
+  "source_system": "snowflake",
+  "heading_depth": 2,
+  "chunk_position": 0.5417,
+  "url": "https://docs.snowflake.com/en/user-guide/tasks-intro",
+  "url_depth": 3,
+  "has_code_block": false,
+  "has_table": false,
+  "doc_length_tokens": 180,
+  "last_updated": null,
+  "parent_doc_id": "tasks-intro_22cdaf82db39"
+}

@@ -1,0 +1,16 @@
+{
+  "doc_id": "incremental-models_91ee50e6f757",
+  "title": "Defining a unique key \u200b",
+  "content": ". If you're having issues running an incremental model, it's a good idea to double check that the unique key is truly unique in both your existing database table and your new incremental rows. You can learn more about surrogate keys here . While common incremental strategies, such as delete+insert + merge , might use unique_key , others don't. For example, the insert_overwrite strategy does not use unique_key , because it operates on partitions of data rather than individual rows. For more information, see About incremental_strategy . ```delete+insert``` ```merge``` ```unique_key``` ```insert_overwrite``` ```unique_key```",
+  "section_type": "guide",
+  "source_system": "dbt",
+  "heading_depth": 3,
+  "chunk_position": 0.5556,
+  "url": "https://docs.getdbt.com/docs/build/incremental-models",
+  "url_depth": 3,
+  "has_code_block": true,
+  "has_table": false,
+  "doc_length_tokens": 92,
+  "last_updated": null,
+  "parent_doc_id": "incremental-models_331abe84434e"
+}

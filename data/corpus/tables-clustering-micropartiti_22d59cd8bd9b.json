@@ -1,0 +1,16 @@
+{
+  "doc_id": "tables-clustering-micropartiti_22d59cd8bd9b",
+  "title": "Monitoring Clustering Information for Tables \u00b6",
+  "content": "To view/monitor the clustering metadata for a table, Snowflake provides the following system functions: SYSTEM$CLUSTERING_DEPTH SYSTEM$CLUSTERING_INFORMATION (including clustering depth) SYSTEM$CLUSTERING_DEPTH SYSTEM$CLUSTERING_INFORMATION (including clustering depth) For more details about how these functions use clustering metadata, see Clustering Depth Illustrated (in this topic). Was this page helpful? On this page What are Micro-partitions? Benefits of Micro-partitioning Impact of Micro-partitions What is Data Clustering? Clustering Information Maintained for Micro-partitions Monitoring Clustering Information for Tables What are Micro-partitions? Benefits of Micro-partitioning Impact of Micro-partitions What is Data Clustering? Clustering Information Maintained for Micro-partitions Monitoring Clustering Information for Tables",
+  "section_type": "guide",
+  "source_system": "snowflake",
+  "heading_depth": 2,
+  "chunk_position": 0.9167,
+  "url": "https://docs.snowflake.com/en/user-guide/tables-clustering-micropartitions",
+  "url_depth": 3,
+  "has_code_block": false,
+  "has_table": false,
+  "doc_length_tokens": 94,
+  "last_updated": null,
+  "parent_doc_id": "tables-clustering-micropartiti_696a94c923b9"
+}

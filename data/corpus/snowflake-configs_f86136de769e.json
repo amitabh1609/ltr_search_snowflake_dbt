@@ -1,0 +1,16 @@
+{
+  "doc_id": "snowflake-configs_f86136de769e",
+  "title": "Semantic Views \u200b",
+  "content": "Snowflake Semantic Views provide a native schema-level object for centralizing metric definitions and reducing fragmented metric logic across BI and analytics tools. Use the dbt_semantic_view package to define and manage Snowflake Semantic Views in your dbt project. This lets you keep Semantic View definitions in version control and apply your existing testing and CI/CD workflows to your Semantic Layer . ```dbt_semantic_view```",
+  "section_type": "reference",
+  "source_system": "dbt",
+  "heading_depth": 2,
+  "chunk_position": 0.2258,
+  "url": "https://docs.getdbt.com/reference/resource-configs/snowflake-configs",
+  "url_depth": 3,
+  "has_code_block": true,
+  "has_table": false,
+  "doc_length_tokens": 61,
+  "last_updated": null,
+  "parent_doc_id": "snowflake-configs_630692246a83"
+}

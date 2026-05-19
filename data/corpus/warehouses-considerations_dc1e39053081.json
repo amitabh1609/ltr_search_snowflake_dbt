@@ -1,0 +1,16 @@
+{
+  "doc_id": "warehouses-considerations_dc1e39053081",
+  "title": "How does warehouse caching impact queries? \u00b6",
+  "content": "Each warehouse, when running, maintains a cache of table data accessed as queries are processed by the warehouse. This enables improved\nperformance for subsequent queries if they are able to read from the cache instead of from the table(s) in the query. The size of the cache\nis determined by the compute resources in the warehouse (that is, the larger the warehouse and, therefore, more compute resources in the\nwarehouse, the larger the cache). This cache is dropped when the warehouse is suspended, which might result in slower initial performance for some queries after the warehouse\nis resumed. As the resumed warehouse runs and processes more queries, the cache is rebuilt, and queries that are able to take advantage of\nthe cache will experience improved performance. Keep this in mind when deciding whether to suspend a warehouse or leave it running. In other words, consider the trade-off between saving\ncredits by suspending a warehouse versus maintaining the cache of data from previous queries to help with performance.",
+  "section_type": "guide",
+  "source_system": "snowflake",
+  "heading_depth": 2,
+  "chunk_position": 0.2857,
+  "url": "https://docs.snowflake.com/en/user-guide/warehouses-considerations",
+  "url_depth": 3,
+  "has_code_block": false,
+  "has_table": false,
+  "doc_length_tokens": 167,
+  "last_updated": null,
+  "parent_doc_id": "warehouses-considerations_4be2ed55638b"
+}

@@ -1,0 +1,16 @@
+{
+  "doc_id": "data-tests_f5be0cf19322",
+  "title": "Singular data tests \u200b",
+  "content": ". Singular data tests placed in the tests directory are automatically executed when running dbt test . Don't reference singular tests in model_name.yml , as they are not treated as generic tests or macros, and doing so will result in an error. ```dbt test``` ```model_name.yml``` To add a description to a singular data test in your project, add a .yml file to your tests directory, for example, tests/schema.yml with the following content: ```.yml``` ```tests``` ```tests/schema.yml``` ```data_tests : - name : assert_total_payment_amount_is_positive description : > Refunds have a negative amount, so the total amount should always be >= 0. Therefore return records where total amount < 0 to make the test fail.``` ```data_tests : - name : assert_total_payment_amount_is_positive description : > Refunds have a negative amount, so the total amount should always be >= 0. Therefore return records where total amount < 0 to make the test fail.``` Singular data tests are so easy that you may find yourself writing the same basic structure repeatedly, only changing the name of a column or model. By that point, the test isn't so singular! In that case, we recommend generic data tests.",
+  "section_type": "guide",
+  "source_system": "dbt",
+  "heading_depth": 2,
+  "chunk_position": 0.2333,
+  "url": "https://docs.getdbt.com/docs/build/data-tests",
+  "url_depth": 3,
+  "has_code_block": true,
+  "has_table": false,
+  "doc_length_tokens": 189,
+  "last_updated": null,
+  "parent_doc_id": "data-tests_8e5f6a1c2a0c"
+}

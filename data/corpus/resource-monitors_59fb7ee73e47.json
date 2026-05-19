@@ -1,0 +1,16 @@
+{
+  "doc_id": "resource-monitors_59fb7ee73e47",
+  "title": "Setting a resource monitor for your account \u00b6",
+  "content": "A resource monitor can be set for your account through the web interface or SQL. Note Only users with the ACCOUNTADMIN role can set a resource monitor to monitor the account. You can set the monitor type to account when you create a resource monitor. For more information,",
+  "section_type": "guide",
+  "source_system": "snowflake",
+  "heading_depth": 2,
+  "chunk_position": 0.8182,
+  "url": "https://docs.snowflake.com/en/user-guide/resource-monitors",
+  "url_depth": 3,
+  "has_code_block": false,
+  "has_table": false,
+  "doc_length_tokens": 48,
+  "last_updated": null,
+  "parent_doc_id": "resource-monitors_b5d67d8bad28"
+}

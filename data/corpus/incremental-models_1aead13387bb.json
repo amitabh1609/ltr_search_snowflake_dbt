@@ -1,0 +1,16 @@
+{
+  "doc_id": "incremental-models_1aead13387bb",
+  "title": "Understand the is_incremental() macro \u200b",
+  "content": "The is_incremental() macro powers incremental materializations. It will return True if all of the following conditions are met: ```is_incremental()``` ```True``` The model must already exist as a table in the database The full-refresh flag is not passed The running model is configured with materialized='incremental' The model must already exist as a table in the database The full-refresh flag is not passed ```full-refresh``` The running model is configured with materialized='incremental' ```materialized='incremental'``` Note that the SQL in your model needs to be valid whether is_incremental() evaluates to True or False . ```is_incremental()``` ```True``` ```False```",
+  "section_type": "guide",
+  "source_system": "dbt",
+  "heading_depth": 3,
+  "chunk_position": 0.25,
+  "url": "https://docs.getdbt.com/docs/build/incremental-models",
+  "url_depth": 3,
+  "has_code_block": true,
+  "has_table": false,
+  "doc_length_tokens": 92,
+  "last_updated": null,
+  "parent_doc_id": "incremental-models_331abe84434e"
+}

@@ -1,0 +1,16 @@
+{
+  "doc_id": "tasks-intro_2eb1262692e9",
+  "title": "Run on a schedule, but only if a stream has new data \u00b6",
+  "content": "You can combine a scheduled task with a triggered task.\nFor example, the following code creates a task that checks a stream for new data every hour: ```CREATE TASK triggered_task_stream SCHEDULE = '1 HOUR' WHEN SYSTEM $ STREAM_HAS_DATA ( 'orders_stream' ) AS SELECT 1 ;```",
+  "section_type": "guide",
+  "source_system": "snowflake",
+  "heading_depth": 3,
+  "chunk_position": 0.3333,
+  "url": "https://docs.snowflake.com/en/user-guide/tasks-intro",
+  "url_depth": 3,
+  "has_code_block": true,
+  "has_table": false,
+  "doc_length_tokens": 45,
+  "last_updated": null,
+  "parent_doc_id": "tasks-intro_22cdaf82db39"
+}

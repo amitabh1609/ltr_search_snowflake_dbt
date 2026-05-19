@@ -1,0 +1,16 @@
+{
+  "doc_id": "tables-storage-considerations_541ad65c31e1",
+  "title": "Staged file storage (for data loading) \u00b6",
+  "content": "To support bulk loading of data into tables, Snowflake utilizes stages where the files containing the data to be loaded are stored. Snowflake supports both internal stages and external stages. Data files staged in Snowflake internal stages are not subject to the additional costs associated with Time Travel and Fail-safe, but they do incur standard data storage costs. As such, to help\nmanage your storage costs, Snowflake recommends that you monitor these files and remove them from the stages once the data has been loaded and the files are no longer needed. You can choose to\nremove these files either during data loading (using the COPY INTO <table> command) or afterwards (using the REMOVE command). For more information, see Data loading considerations . Tip Periodic purging of staged files can have other benefits, such as improved data loading performance.",
+  "section_type": "guide",
+  "source_system": "snowflake",
+  "heading_depth": 3,
+  "chunk_position": 0.3333,
+  "url": "https://docs.snowflake.com/en/user-guide/tables-storage-considerations",
+  "url_depth": 3,
+  "has_code_block": false,
+  "has_table": true,
+  "doc_length_tokens": 139,
+  "last_updated": null,
+  "parent_doc_id": "tables-storage-considerations_b33bd928a4c4"
+}

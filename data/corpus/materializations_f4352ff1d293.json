@@ -1,0 +1,16 @@
+{
+  "doc_id": "materializations_f4352ff1d293",
+  "title": "Configuring materializations \u200b",
+  "content": "By default, dbt models are materialized as \"views\". Models can be configured with a different materialization by supplying the materialized configuration parameter as shown in the following tabs. ```materialized``` Project file Model file Property file Project file Model file Property file Model file Property file Property file ```# The following dbt_project.yml configures a project that looks like this: # . # \u2514\u2500\u2500 models #     \u251c\u2500\u2500 csvs #     \u2502\u00a0\u00a0 \u251c\u2500\u2500 employees.sql #     \u2502\u00a0\u00a0 \u2514\u2500\u2500 goals.sql #     \u2514\u2500\u2500 events #         \u251c\u2500\u2500 stg_event_log.sql #         \u2514\u2500\u2500 stg_event_sessions.sql name : my_project version : 1.0.0 config-version : 2 models : my_project : events : # materialize all models in models/events as tables +materialized : table csvs : # this is redundant, and does not need to be set +materialized : view``` ```# The following dbt_project.yml configures a project that looks like this: # . # \u2514\u2500\u2500 models #     \u251c\u2500\u2500 csvs #     \u2502\u00a0\u00a0 \u251c\u2500\u2500 employees.sql #     \u2502\u00a0\u00a0 \u2514\u2500\u2500 goals.sql #     \u2514\u2500\u2500 events #         \u251c\u2500\u2500 stg_event_log.sql #         \u2514\u2500\u2500 stg_event_sessions.sql name : my_project version : 1.0.0 config-version : 2 models : my_project : events : # materialize all models in models/events as tables +materialized : table csvs : # this is redundant, and does not need to be set +materialized : view``` Alternatively, materializations can be configured directly inside of the model SQL files. This can be useful if you are also setting [Performance Optimization] configs for specific models (for example, Redshift specific configurations or BigQuery specific configurations ). models/events/stg_event_log.sql {{ config ( materialized = 'table' , sort = 'timestamp' , dist = 'user_id' ) }} select * from . . . ```{{ config ( materialized = 'table' , sort = 'timestamp' , dist = 'user_id' ) }} select * from . . .``` ```{{ config ( materialized = 'table' , sort = 'timestamp' , dist = 'user_id' ) }} select * from . . .``` Materializations can also be configured in the model's properties.yml file.  The following example shows the table materialization type. For a complete list of materialization types, refer to materializations . models/properties.yml models : - name : events config : materialized : table ```properties.yml``` ```table``` ```models : - name : events config : materialized : table``` ```models : - name : events config : materialized : table```",
+  "section_type": "guide",
+  "source_system": "dbt",
+  "heading_depth": 2,
+  "chunk_position": 0.1667,
+  "url": "https://docs.getdbt.com/docs/build/materializations",
+  "url_depth": 3,
+  "has_code_block": true,
+  "has_table": false,
+  "doc_length_tokens": 372,
+  "last_updated": null,
+  "parent_doc_id": "materializations_303aab121b77"
+}

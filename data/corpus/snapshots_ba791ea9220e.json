@@ -1,0 +1,16 @@
+{
+  "doc_id": "snapshots_ba791ea9220e",
+  "title": "Check strategy \u200b",
+  "content": "The check strategy is useful for tables which do not have a reliable updated_at column. This strategy works by comparing a list of columns between their current and historical values. If any of these columns have changed, then dbt will invalidate the old record and record the new one. If the column values are identical, then dbt will not take any action. ```check``` ```updated_at``` The check strategy requires the following configurations: ```check``` Config Description Example check_cols A list of columns to check for changes, or all to check all columns [\"name\", \"email\"] ```all``` ```[\"name\", \"email\"]``` Loading table... The check snapshot strategy can be configured to track changes to all columns by supplying check_cols = 'all' . It is better to explicitly enumerate the columns that you want to check. Consider using a surrogate key to condense many columns into a single column. ```check``` ```check_cols = 'all'```",
+  "section_type": "guide",
+  "source_system": "dbt",
+  "heading_depth": 3,
+  "chunk_position": 0.5833,
+  "url": "https://docs.getdbt.com/docs/build/snapshots",
+  "url_depth": 3,
+  "has_code_block": true,
+  "has_table": false,
+  "doc_length_tokens": 146,
+  "last_updated": null,
+  "parent_doc_id": "snapshots_c58919026113"
+}

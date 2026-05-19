@@ -1,0 +1,16 @@
+{
+  "doc_id": "snowflake-configs_6c204708eafb",
+  "title": "Configuring transience for a specific model \u200b",
+  "content": "A specific model can be configured to be transient by setting the transient model config to true . ```transient``` ```true``` ```{{ config ( materialized = 'table' , transient = true ) }} select * from . . .``` ```{{ config ( materialized = 'table' , transient = true ) }} select * from . . .```",
+  "section_type": "reference",
+  "source_system": "dbt",
+  "heading_depth": 3,
+  "chunk_position": 0.5161,
+  "url": "https://docs.getdbt.com/reference/resource-configs/snowflake-configs",
+  "url_depth": 3,
+  "has_code_block": true,
+  "has_table": false,
+  "doc_length_tokens": 56,
+  "last_updated": null,
+  "parent_doc_id": "snowflake-configs_630692246a83"
+}

@@ -1,0 +1,16 @@
+{
+  "doc_id": "job-scheduler_1e250db7d3d1",
+  "title": "Treatment of merge jobs \u200b",
+  "content": "When triggered by a merged Git pull request, the scheduler queues a merge job to be processed. Will the merge job run consume a run slot? \u2014 Yes, merge jobs do consume run slots. Does this same job have a run already in progress? \u2014 A merge job can only have one run in progress at a time. If there are multiple runs queued up, the scheduler will enqueue the most recent run and cancel all the other runs. If there is a run in progress, it will wait until the run completes before queuing the next run. Will the merge job run consume a run slot? \u2014 Yes, merge jobs do consume run slots. Does this same job have a run already in progress? \u2014 A merge job can only have one run in progress at a time. If there are multiple runs queued up, the scheduler will enqueue the most recent run and cancel all the other runs. If there is a run in progress, it will wait until the run completes before queuing the next run.",
+  "section_type": "guide",
+  "source_system": "dbt",
+  "heading_depth": 3,
+  "chunk_position": 0.3333,
+  "url": "https://docs.getdbt.com/docs/deploy/job-scheduler",
+  "url_depth": 3,
+  "has_code_block": false,
+  "has_table": false,
+  "doc_length_tokens": 179,
+  "last_updated": null,
+  "parent_doc_id": "job-scheduler_079156bbc40a"
+}

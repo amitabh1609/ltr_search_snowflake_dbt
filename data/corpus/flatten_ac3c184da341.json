@@ -1,0 +1,16 @@
+{
+  "doc_id": "flatten_ac3c184da341",
+  "title": "Examples \u00b6",
+  "content": "contact: [\n         { business:[\n           { type: \"phone\", content:\"555-1234\" },\n           { type: \"email\", content:\"j.smith@example.com\" } ] } ] }' ) , ( 98127771 , '{ name:  { first: \"Jane\", last: \"Doe\"},\n         contact: [\n         { business:[\n           { type: \"phone\", content:\"555-1236\" },\n           { type: \"email\", content:\"j.doe@example.com\" } ] } ] }' ) v ;``` The following query uses multiple LATERAL FLATTEN calls. LATERAL is required here because the second\nFLATTEN references the output of the first ( f.value:business ) call. Without LATERAL, the second FLATTEN\ncould not access columns from the first call. ```f.value:business``` ```SELECT id as \"ID\" , f . value AS \"Contact\" , f1 . value :type AS \"Type\" , f1 . value :content AS \"Details\" FROM persons p , LATERAL FLATTEN ( INPUT = > p . c , PATH = > 'contact' ) f , LATERAL FLATTEN ( INPUT = > f . value :business ) f1 ;``` ```+----------+-----------------------------------------+---------+-----------------------+ | ID | Contact | Type | Details | |----------+-----------------------------------------+---------+-----------------------| | 12712555 | { | \"phone\" | \"555-1234\" | | | \"business\" : [ | | | | | { | | | | | \"content\" : \"555-1234\" , | | | | | \"type\" : \"phone\" | | | | | } , | | | | | { | | | | | \"content\" : \"j.smith@example.com\" , | | | | | \"type\" : \"email\" | | | | | } | | | | | ] | | | | | } | | | | 12712555 | { | \"email\" | \"j.smith@example.com\" | | | \"business\" : [ | | | | | { | | | | | \"content\" : \"555-1234\" , | | | | | \"type\" : \"phone\" | | | | | } , | | | | | { | | | | | \"content\" : \"j.smith@example.com\" , | | | | | \"type\" : \"email\" | | | | | } | | | | | ] | | | | | } | | | | 98127771 | { | \"phone\" | \"555-1236\" | | | \"business\" : [ | | | | | { | | | | | \"content\" : \"555-1236\" , | | | | | \"type\" : \"phone\" | | | | | } , | | | | | { | | | | | \"content\" : \"j.doe@example.com\" , | | | | | \"type\" : \"email\" | | | | | } | | | | | ] | | | | | } | | | | 98127771 | { | \"email\" | \"j.doe@example.com\" | | | \"business\" : [ | | | | | { | | | | | \"content\" : \"555-1236\" , | | | | | \"type\" : \"phone\" | | | | | } , | | | | | { | | | | | \"content\" : \"j.doe@example.com\" , | | | | | \"type\" : \"email\" | | | | | } | | | | | ] | | | | | } | | | +----------+-----------------------------------------+---------+-----------------------+``` Was this page helpful?",
+  "section_type": "reference",
+  "source_system": "snowflake",
+  "heading_depth": 2,
+  "chunk_position": 0.85,
+  "url": "https://docs.snowflake.com/en/sql-reference/functions/flatten",
+  "url_depth": 4,
+  "has_code_block": true,
+  "has_table": false,
+  "doc_length_tokens": 517,
+  "last_updated": null,
+  "parent_doc_id": "flatten_ca50a7997a17"
+}

@@ -1,0 +1,16 @@
+{
+  "doc_id": "data-load-overview_60d74c066799",
+  "title": "Introduction",
+  "content": "handlers Share with a secure view Troubleshooting Access data in other storage Amazon S3-compatible storage Query and transform data Query data in staged files Query metadata for staged files Transform data during load Enable automatic table schema evolution Integrate Snowflake into external applications Snowflake Connector for Microsoft Power apps About the connector Install and configure the connector About the connector Install and configure the connector About the connector Install and configure the connector Loading data from third-party systems Loading data using Native Applications Dynamic tables Streams and tasks Row timestamps DCM Projects dbt Projects on Snowflake Data Unloading Storage lifecycle policies Migrations Queries Listings Collaboration Snowflake AI & ML Snowflake Postgres Alerts & Notifications Security Data Governance Privacy Organizations & Accounts Business continuity & data recovery Performance optimization Cost & Billing",
+  "section_type": "guide",
+  "source_system": "snowflake",
+  "heading_depth": 1,
+  "chunk_position": 0.0286,
+  "url": "https://docs.snowflake.com/en/user-guide/data-load-overview",
+  "url_depth": 3,
+  "has_code_block": false,
+  "has_table": false,
+  "doc_length_tokens": 131,
+  "last_updated": null,
+  "parent_doc_id": "data-load-overview_a76b77c2f1e9"
+}

@@ -1,0 +1,16 @@
+{
+  "doc_id": "seeds_6ea435810ae1",
+  "title": "Example \u200b",
+  "content": "To load a seed file in your dbt project: Add the file to your seeds directory, with a .csv file extension, for example, seeds/country_codes.csv Add the file to your seeds directory, with a .csv file extension, for example, seeds/country_codes.csv ```seeds``` ```.csv``` ```seeds/country_codes.csv``` ```country_code,country_name US,United States CA,Canada GB,United Kingdom ...``` ```country_code,country_name US,United States CA,Canada GB,United Kingdom ...``` Run the dbt seed command \u2014 a new table will be created in your warehouse in your target schema, named country_codes Run the dbt seed command \u2014 a new table will be created in your warehouse in your target schema, named country_codes ```dbt seed``` ```country_codes``` ```$ dbt seed Found 2 models, 3 tests, 0 archives, 0 analyses, 53 macros, 0 operations, 1 seed file 14:46:15 | Concurrency: 1 threads (target='dev') 14:46:15 | 14:46:15 | 1 of 1 START seed file analytics.country_codes........................... [RUN] 14:46:15 | 1 of 1 OK loaded seed file analytics.country_codes....................... [INSERT 3 in 0.01s] 14:46:16 | 14:46:16 | Finished running 1 seed in 0.14s. Completed successfully Done. PASS=1 ERROR=0 SKIP=0 TOTAL=1``` ```$ dbt seed Found 2 models, 3 tests, 0 archives, 0 analyses, 53 macros, 0 operations, 1 seed file 14:46:15 | Concurrency: 1 threads (target='dev') 14:46:15 | 14:46:15 | 1 of 1 START seed file analytics.country_codes........................... [RUN] 14:46:15 | 1 of 1 OK loaded seed file analytics.country_codes....................... [INSERT 3 in 0.01s] 14:46:16 | 14:46:16 | Finished running 1 seed in 0.14s. Completed successfully Done. PASS=1 ERROR=0 SKIP=0 TOTAL=1``` Refer to seeds in downstream models using the ref function. Refer to seeds in downstream models using the ref function. ```ref``` ```-- This refers to the table created from seeds/country_codes.csv select * from {{ ref ( 'country_codes' ) }}``` ```-- This refers to the table created from seeds/country_codes.csv select * from {{ ref ( 'country_codes' ) }}```",
+  "section_type": "guide",
+  "source_system": "dbt",
+  "heading_depth": 2,
+  "chunk_position": 0.3333,
+  "url": "https://docs.getdbt.com/docs/build/seeds",
+  "url_depth": 3,
+  "has_code_block": true,
+  "has_table": false,
+  "doc_length_tokens": 294,
+  "last_updated": null,
+  "parent_doc_id": "seeds_40653c6bab9c"
+}

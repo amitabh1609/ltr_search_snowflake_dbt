@@ -1,0 +1,16 @@
+{
+  "doc_id": "snapshots_d6ac6d8557ab",
+  "title": "Example usage with updated_at \u200b",
+  "content": "```updated_at``` When using the check strategy, dbt tracks changes by comparing values in check_cols . By default, dbt uses the timestamp to update dbt_updated_at , dbt_valid_from and dbt_valid_to fields. Optionally you can set an updated_at column: ```check``` ```check_cols``` ```dbt_updated_at``` ```dbt_valid_from``` ```dbt_valid_to``` ```updated_at``` If updated_at is configured, the check strategy uses this column instead, as with the timestamp strategy. If updated_at value is null, dbt defaults to using the current timestamp. If updated_at is configured, the check strategy uses this column instead, as with the timestamp strategy. ```updated_at``` ```check``` If updated_at value is null, dbt defaults to using the current timestamp. ```updated_at``` Check out the following example, which shows how to use the check strategy with updated_at : ```check``` ```updated_at``` ```snapshots : - name : orders_snapshot relation : ref('stg_orders') config : schema : snapshots unique_key : order_id strategy : check check_cols : - status - is_cancelled updated_at : updated_at``` ```snapshots : - name : orders_snapshot relation : ref('stg_orders') config : schema : snapshots unique_key : order_id strategy : check check_cols : - status - is_cancelled updated_at : updated_at``` In this example: If at least one of the specified check_cols changes, the snapshot creates a new row. If the updated_at column has a value (is not null), the snapshot uses it; otherwise, it defaults to the timestamp. If updated_at isn\u2019t set, then dbt automatically falls back to using the current timestamp to track changes. Use this approach when your updated_at column isn't reliable for tracking record updates, but you still want to use it \u2014 rather than the snapshot's execution time \u2014 whenever row changes are detected. If at least one of the specified check_cols changes, the snapshot creates a new row. If the updated_at column has a value (is not null), the snapshot uses it; otherwise, it defaults to the timestamp. ```check_cols``` ```updated_at``` If updated_at isn\u2019t set, then dbt automatically falls back to using the current timestamp to track changes. ```updated_at``` Use this approach when your updated_at column isn't reliable for tracking record updates, but you still want to use it \u2014 rather than the snapshot's execution time \u2014 whenever row changes are detected. ```updated_at```",
+  "section_type": "guide",
+  "source_system": "dbt",
+  "heading_depth": 4,
+  "chunk_position": 0.6667,
+  "url": "https://docs.getdbt.com/docs/build/snapshots",
+  "url_depth": 3,
+  "has_code_block": true,
+  "has_table": false,
+  "doc_length_tokens": 354,
+  "last_updated": null,
+  "parent_doc_id": "snapshots_c58919026113"
+}

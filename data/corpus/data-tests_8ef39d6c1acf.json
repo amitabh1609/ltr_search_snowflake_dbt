@@ -1,0 +1,16 @@
+{
+  "doc_id": "data-tests_8ef39d6c1acf",
+  "title": "FAQs \u200b",
+  "content": ". ```unique``` ```not_null``` We also recommend that you test any assumptions on your source data. For example, if you believe that your payments can only be one of three payment methods, you should test that assumption regularly \u2014 a new payment method may introduce logic errors in your SQL. In advanced dbt projects, we recommend using sources and running these source data-integrity tests against the sources rather than models. You should run your data tests whenever you are writing new code (to ensure you haven't broken any existing models by changing SQL), and whenever you run your transformations in production (to ensure that your assumptions about your source data are still valid). By default, dbt expects your singular data test files to be located in the tests subdirectory of your project, and generic data test definitions to be located in tests/generic or macros . ```tests``` ```tests/generic``` ```macros``` To change this, update the test-paths configuration in your dbt_project.yml file, like so: ```dbt_project.yml``` ```test-paths : [ \"my_cool_tests\" ]``` ```test-paths : [ \"my_cool_tests\" ]``` Then, you can define generic data tests in my_cool_tests/generic/ , and singular data tests everywhere else in my_cool_tests/ . ```my_cool_tests/generic/``` ```my_cool_tests/``` To run data tests on all sources, use the following command: ```dbt test --select \"source:*\"``` ```dbt test --select \"source:*\"``` (You can also use the -s shorthand here instead of --select ) ```-s``` ```--select``` To run data tests on one source (and all of its tables): ```$ dbt test --select source:jaffle_shop``` ```$ dbt test --select source:jaffle_shop``` And, to run data tests on one source table only: ```$ dbt test --select source:jaffle_shop.orders``` ```$ dbt test --select source:jaffle_shop.orders``` You can use the error_if and warn_if configs to set custom failure thresholds in your tests. For more details, see reference for more information. ```error_if``` ```warn_if``` You can also try the following solutions: Setting the severity to warn or error Writing a custom generic test that accepts a threshold argument ( example ) Setting the severity to warn or error ```warn``` ```error``` Writing a custom generic test that accepts a threshold argument ( example ) Yes, there's a few different options for testing the uniqueness of two columns. Consider an orders table that contains records from multiple countries, and the combination of ID and country code is unique: order_id country_code 1 AU 2 AU ... ... 1 US 2 US ... ..",
+  "section_type": "guide",
+  "source_system": "dbt",
+  "heading_depth": 2,
+  "chunk_position": 0.6889,
+  "url": "https://docs.getdbt.com/docs/build/data-tests",
+  "url_depth": 3,
+  "has_code_block": true,
+  "has_table": false,
+  "doc_length_tokens": 389,
+  "last_updated": null,
+  "parent_doc_id": "data-tests_8e5f6a1c2a0c"
+}

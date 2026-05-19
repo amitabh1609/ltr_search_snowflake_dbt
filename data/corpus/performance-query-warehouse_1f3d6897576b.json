@@ -1,0 +1,16 @@
+{
+  "doc_id": "performance-query-warehouse_1f3d6897576b",
+  "title": "Introduction",
+  "content": "Overview Snowflake Horizon Catalog Applications and tools for connecting to Snowflake Virtual warehouses Databases, Tables, & Views Data types Data Integration Snowflake Openflow Apache Iceberg\u2122 Apache Iceberg\u2122 Tables Snowflake Open Catalog Zero-Copy Connectors About SAP\u00ae and Snowflake Data engineering Data loading Dynamic tables Streams and tasks Row timestamps DCM Projects dbt Projects on Snowflake Data Unloading Storage lifecycle policies Migrations Queries Listings Collaboration Snowflake AI & ML Snowflake Postgres Alerts & Notifications Security Data Governance Privacy Organizations & Accounts Business continuity & data recovery Performance optimization Exploring execution times Optimizing query performance Optimizing warehouses for performance Reducing queues Resolving memory spillage Increasing warehouse size Trying query acceleration Optimizing the cache Limiting concurrent queries Optimizing storage for performance Analyzing query workloads for performance Snowflake Optima Cost & Billing Overview Snowflake Horizon Catalog Applications and tools for connecting to Snowflake Virtual warehouses Databases, Tables, & Views Data types Data Integration Snowflake Openflow Apache Iceberg\u2122 Apache Iceberg\u2122 Tables Snowflake Open Catalog Zero-Copy Connectors About SAP\u00ae and Snowflake Snowflake Openflow Apache Iceberg\u2122 Apache Iceberg\u2122 Tables Snowflake Open Catalog Zero-Copy Connectors About SAP\u00ae and Snowflake Snowflake Openflow Apache Iceberg\u2122 Apache Iceberg\u2122 Tables Snowflake Open Catalog Apache Iceberg\u2122 Tables Snowflake Open Catalog Apache Iceberg\u2122 Tables Snowflake Open Catalog Zero-Copy Connectors About SAP\u00ae and Snowflake About SAP\u00ae and Snowflake About SAP\u00ae and Snowflake Data engineering Data loading Dynamic tables Streams and tasks Row timestamps DCM Projects dbt Projects on Snowflake Data Unloading Data loading Dynamic tables Streams and tasks Row timestamps DCM Projects dbt Projects on Snowflake Data Unloading Data loading Dynamic tables Streams and tasks Row timestamps DCM Projects dbt Projects on Snowflake Data Unloading Storage lifecycle policies Migrations Queries Listings Collaboration Snowflake AI & ML Snowflake Postgres Alerts & Notifications Security Data Governance Privacy Organizations & Accounts Business continuity & data recovery Performance optimization Exploring execution times Optimizing query performance Optimizing warehouses for performance Reducing queues Resolving memory spillage Increasing warehouse size Trying query acceleration Optimizing the cache Limiting concurrent queries Optimizing storage",
+  "section_type": "guide",
+  "source_system": "snowflake",
+  "heading_depth": 1,
+  "chunk_position": 0.0,
+  "url": "https://docs.snowflake.com/en/user-guide/performance-query-warehouse",
+  "url_depth": 3,
+  "has_code_block": false,
+  "has_table": false,
+  "doc_length_tokens": 328,
+  "last_updated": null,
+  "parent_doc_id": "performance-query-warehouse_1f3d6897576b"
+}

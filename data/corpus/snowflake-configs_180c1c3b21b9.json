@@ -1,0 +1,16 @@
+{
+  "doc_id": "snowflake-configs_180c1c3b21b9",
+  "title": "Copying grants \u200b",
+  "content": "When the copy_grants config is set to true , dbt will add the copy grants DDL qualifier when rebuilding tables and views . The default value is false . ```copy_grants``` ```true``` ```copy grants``` ```false``` ```models : +copy_grants : true``` ```models : +copy_grants : true```",
+  "section_type": "reference",
+  "source_system": "dbt",
+  "heading_depth": 2,
+  "chunk_position": 0.871,
+  "url": "https://docs.getdbt.com/reference/resource-configs/snowflake-configs",
+  "url_depth": 3,
+  "has_code_block": true,
+  "has_table": false,
+  "doc_length_tokens": 44,
+  "last_updated": null,
+  "parent_doc_id": "snowflake-configs_630692246a83"
+}

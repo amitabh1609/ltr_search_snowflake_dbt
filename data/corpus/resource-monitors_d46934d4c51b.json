@@ -1,0 +1,16 @@
+{
+  "doc_id": "resource-monitors_d46934d4c51b",
+  "title": "Schedule \u00b6",
+  "content": "The default schedule for a resource monitor specifies that it starts monitoring credit usage immediately and the used credits reset to 0 at the beginning of each calendar month (i.e. the start of the standard Snowflake billing cycle). ```0``` However, you can optionally customize the schedule for a resource monitor using the following properties: The interval at which the used credits reset relative to the specified start date. Supported values: Daily Weekly Monthly Yearly Never (used credits never reset; assigned warehouses continue using credits until the credit quota is reached) Daily Weekly Monthly Yearly Never (used credits never reset; assigned warehouses continue using credits until the credit quota is reached) Date and time (i.e. timestamp) when the resource monitor starts monitoring the assigned warehouses. Supported values: Immediately (i.e. current timestamp) Later (i.e. any future timestamp) Immediately (i.e. current timestamp) Later (i.e. any future timestamp) In addition, Snowflake uses this date to determine when to reset the used credits, based on the specified frequency. Note, however, that\nregardless of the time specified in the start date and time, resource monitors reset at 12:00 AM UTC. For example, if the start is\n15-July-2019 (Monday) at 8:00 AM: Frequency = Monthly: Used credits reset at 12:00 AM UTC on the 15th of each following month. Frequency = Weekly: Used credits reset at 12:00 AM UTC on each following Monday. Frequency = Monthly: Used credits reset at 12:00 AM UTC on the 15th of each following month. Frequency = Weekly: Used credits reset at 12:00 AM UTC on each following Monday. Note that, if you specify the last day of a month as the start date, Snowflake resets the used credits on the last day of all following\nmonths, regardless of the number of days in the month. For example, if you set the start date to January 31, Snowflake subsequently resets\nthe used credits for the resource monitor on February 28 (or February 29 in a leap year), March 31, April 30, and so on. Date and time (i.e. timestamp) when Snowflake suspends the warehouses associated with the resource monitor, regardless of whether the\nused credits reached any of the thresholds defined for the resource monitor\u2019s actions (see the next section in this topic). Supported values: Any future timestamp. Note that this property is not commonly used. Important If you choose to customize the schedule for a resource monitor, the frequency is relative to the specified start date, which is",
+  "section_type": "guide",
+  "source_system": "snowflake",
+  "heading_depth": 3,
+  "chunk_position": 0.2273,
+  "url": "https://docs.snowflake.com/en/user-guide/resource-monitors",
+  "url_depth": 3,
+  "has_code_block": true,
+  "has_table": false,
+  "doc_length_tokens": 407,
+  "last_updated": null,
+  "parent_doc_id": "resource-monitors_b5d67d8bad28"
+}

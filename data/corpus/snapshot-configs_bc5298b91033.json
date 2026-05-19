@@ -1,0 +1,16 @@
+{
+  "doc_id": "snapshot-configs_bc5298b91033",
+  "title": "Snapshot configurations",
+  "content": "Learn about using snapshot configurations in dbt, including snapshot-specific configurations and general configurations. Related documentation \u200b Snapshots The dbt snapshot command Learn by video! For video tutorials on Snapshots , go to dbt Learn and check out the Snapshots course . Available configurations \u200b Snapshot-specific configurations \u200b Resource-specific configurations are applicable to only one dbt resource type rather than multiple resource types. You can define these settings in the project file ( dbt_project.yml ), a property file ( models/properties.yml for models, similarly for other resources), or within the resource\u2019s file using the {{ config() }} macro. The following resource-specific configurations are only available to Snapshots : Project file Property file SQL file config info Starting from the dbt Latest release track and dbt Core v1.9, defining snapshots in a .sql file using a config block is a legacy method. You can define snapshots in properties YAML files using the latest snapshot-specific configurations . For new snapshots, we recommend using these latest configs. If applying them to existing snapshots, you'll need to migrate over. Snapshot configuration migration \u200b The latest snapshot configurations introduced in dbt Core v1.9 (such as snapshot_meta_column_names , dbt_valid_to_current , and hard_deletes ) are best suited for new snapshots, but you can also adopt them in existing snapshots by migrating your table schema and configs carefully to avoid any inconsistencies in your snapshots. Here's how you can do it: In your data platform, create a backup snapshot table. You can copy it to a new table: create table my_snapshot_table_backup as select * from my_snapshot_table ; This allows you to restore your snapshot if anything goes wrong during migration. If you want to use the new configs, add required columns to your existing snapshot table using alter statements as needed. Here's an example of what to add if you're going to use dbt_valid_to_current and snapshot_meta_column_names : alter table my_snapshot_table add column dbt_valid_from timestamp , add column dbt_valid_to timestamp ; Then update your snapshot config: snapshots : - name : orders_snapshot relation : source('something' , 'orders') config : strategy : timestamp updated_at : updated_at unique_key : id dbt_valid_to_current : \"to_date('9999-12-31')\" snapshot_meta_column_names : dbt_valid_from : start_date dbt_valid_to : end_date Test each change before adopting multiple new configs by running dbt snapshot in development or staging",
+  "section_type": "reference",
+  "source_system": "dbt",
+  "heading_depth": 1,
+  "chunk_position": 0.0833,
+  "url": "https://docs.getdbt.com/reference/snapshot-configs",
+  "url_depth": 2,
+  "has_code_block": false,
+  "has_table": false,
+  "doc_length_tokens": 374,
+  "last_updated": null,
+  "parent_doc_id": "snapshot-configs_c6946ebce9c5"
+}

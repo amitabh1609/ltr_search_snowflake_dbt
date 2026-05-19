@@ -1,0 +1,16 @@
+{
+  "doc_id": "snowflake-configs_303b66cbb69b",
+  "title": "Configuring table clustering \u200b",
+  "content": "dbt supports table clustering on Snowflake. To control clustering for a table or incremental model, use the cluster_by config. When this configuration is applied, dbt will do two things: ```cluster_by``` It will implicitly order the table results by the specified cluster_by fields. It will add the specified clustering keys to the target table. It will implicitly order the table results by the specified cluster_by fields. ```cluster_by``` It will add the specified clustering keys to the target table. By using the specified cluster_by fields to order the table, dbt minimizes the amount of work required by Snowflake's automatic clustering functionality. If an incremental model is configured to use table clustering, then dbt will also order the staged dataset before merging it into the destination table. As such, the dbt-managed table should always be in a mostly clustered state. ```cluster_by```",
+  "section_type": "reference",
+  "source_system": "dbt",
+  "heading_depth": 2,
+  "chunk_position": 0.6452,
+  "url": "https://docs.getdbt.com/reference/resource-configs/snowflake-configs",
+  "url_depth": 3,
+  "has_code_block": true,
+  "has_table": false,
+  "doc_length_tokens": 138,
+  "last_updated": null,
+  "parent_doc_id": "snowflake-configs_630692246a83"
+}

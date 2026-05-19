@@ -1,0 +1,25 @@
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+*.egg-info/
+
+# Qdrant local storage (large binary, rebuild with build_dense_index.py)
+data/qdrant_storage/
+
+# Pre-computed binaries (too large for git; regenerate with scripts)
+data/doc_features.pkl
+data/cross_encoder_scores.pkl
+
+# MLflow run artifacts
+mlruns/
+
+# Shadow log (runtime artifact)
+shadow_log.jsonl
+
+# Environment
+.env
+*.env
+
+# macOS
+.DS_Store

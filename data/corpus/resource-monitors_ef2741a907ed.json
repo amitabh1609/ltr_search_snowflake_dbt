@@ -1,0 +1,16 @@
+{
+  "doc_id": "resource-monitors_ef2741a907ed",
+  "title": "Schedule \u00b6",
+  "content": "different than the default schedule. Also, if you specify a frequency, you must also specify a start date and time, and vice versa (i.e. you cannot set one without setting the\nother).",
+  "section_type": "guide",
+  "source_system": "snowflake",
+  "heading_depth": 3,
+  "chunk_position": 0.25,
+  "url": "https://docs.snowflake.com/en/user-guide/resource-monitors",
+  "url_depth": 3,
+  "has_code_block": false,
+  "has_table": false,
+  "doc_length_tokens": 32,
+  "last_updated": null,
+  "parent_doc_id": "resource-monitors_b5d67d8bad28"
+}

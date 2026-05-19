@@ -1,0 +1,16 @@
+{
+  "doc_id": "sources_1373c9f830d5",
+  "title": "Introduction",
+  "content": "Build dbt projects Build your DAG Sources Build dbt projects Build your DAG Sources Build dbt projects Build your DAG Sources Build your DAG Sources Sources",
+  "section_type": "guide",
+  "source_system": "dbt",
+  "heading_depth": 1,
+  "chunk_position": 0.0,
+  "url": "https://docs.getdbt.com/docs/build/sources",
+  "url_depth": 3,
+  "has_code_block": false,
+  "has_table": false,
+  "doc_length_tokens": 26,
+  "last_updated": null,
+  "parent_doc_id": "sources_1373c9f830d5"
+}

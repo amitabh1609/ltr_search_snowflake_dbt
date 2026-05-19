@@ -1,0 +1,16 @@
+{
+  "doc_id": "parse_json_61f02ac3cc20",
+  "title": "Insert a JSON object with duplicate keys in a VARIANT value \u00b6",
+  "content": "Try to insert a JSON object with duplicate keys in a VARIANT value: ```INSERT INTO vartab SELECT column1 AS n , PARSE_JSON ( column2 ) AS v FROM VALUES ( 10 , '{ \"a\" : \"123\", \"b\" : \"456\", \"a\": \"789\"} ' ) AS vals ;``` An error is returned because duplicate keys aren\u2019t allowed by default: ```100069 ( 22P02 ) : Error parsing JSON : duplicate object attribute \"a\" , pos 31``` Insert a JSON object with duplicate keys in a VARIANT value, and specify the d parameter to allow\nduplicates: ```d``` ```INSERT INTO vartab SELECT column1 AS n , PARSE_JSON ( column2 , 'd' ) AS v FROM VALUES ( 10 , '{ \"a\" : \"123\", \"b\" : \"456\", \"a\": \"789\"} ' ) AS vals ;``` ```+-------------------------+ | number of rows inserted | |-------------------------| | 1 | +-------------------------+``` A query on the table shows that only the value of the last duplicate key was inserted: ```SELECT v FROM vartab WHERE n = 10 ;``` ```+---------------+ | V | |---------------| | { | | \"a\" : \"789\" , | | \"b\" : \"456\" | | } | +---------------+```",
+  "section_type": "reference",
+  "source_system": "snowflake",
+  "heading_depth": 3,
+  "chunk_position": 0.6154,
+  "url": "https://docs.snowflake.com/en/sql-reference/functions/parse_json",
+  "url_depth": 4,
+  "has_code_block": true,
+  "has_table": true,
+  "doc_length_tokens": 189,
+  "last_updated": null,
+  "parent_doc_id": "parse_json_33118f2e3a22"
+}

@@ -1,0 +1,16 @@
+{
+  "doc_id": "seeds_a8732492d1e9",
+  "title": "FAQs \u200b",
+  "content": "Seeds should not be used to load raw data (for example, large CSV exports from a production database). Since seeds are version controlled, they are best suited to files that contain business-specific logic, for example a list of country codes or user IDs of employees. Loading CSVs using dbt's seed functionality is not performant for large files. Consider using a different tool to load these CSVs into your data warehouse . By default, dbt expects your seed files to be located in the seeds subdirectory",
+  "section_type": "guide",
+  "source_system": "dbt",
+  "heading_depth": 2,
+  "chunk_position": 0.6667,
+  "url": "https://docs.getdbt.com/docs/build/seeds",
+  "url_depth": 3,
+  "has_code_block": false,
+  "has_table": false,
+  "doc_length_tokens": 85,
+  "last_updated": null,
+  "parent_doc_id": "seeds_40653c6bab9c"
+}

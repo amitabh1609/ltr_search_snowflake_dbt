@@ -1,0 +1,16 @@
+{
+  "doc_id": "sources_19820927e4c3",
+  "title": "Source data freshness \u200b",
+  "content": "With a couple of extra configs, dbt can optionally capture the \"freshness\" of the data in your source tables. This is useful for understanding if your data pipelines are in a healthy state, and is a critical component of defining Service Level Agreements (SLAs) for your warehouse.",
+  "section_type": "guide",
+  "source_system": "dbt",
+  "heading_depth": 2,
+  "chunk_position": 0.4667,
+  "url": "https://docs.getdbt.com/docs/build/sources",
+  "url_depth": 3,
+  "has_code_block": false,
+  "has_table": false,
+  "doc_length_tokens": 47,
+  "last_updated": null,
+  "parent_doc_id": "sources_1373c9f830d5"
+}

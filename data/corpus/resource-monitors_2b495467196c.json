@@ -1,0 +1,16 @@
+{
+  "doc_id": "resource-monitors_2b495467196c",
+  "title": "Resource monitor notifications \u00b6",
+  "content": "are enabled for an individual user. Notifications are sent as follows: For warehouse monitors, a notification is sent to the following users: All account administrators who have enabled resource monitor notifications. Non-administrator users in the notification list for the resource monitor. For account monitors, a notification is sent to the following users: The account administrator with the OWNERSHIP privilege on the resource monitor if they have enabled notifications. All account administrators who have enabled notifications using Snowsight. Note A non-administrator user can\u2019t be added to the notification list for an account monitor. For warehouse monitors, a notification is sent to the following users: All account administrators who have enabled resource monitor notifications. Non-administrator users in the notification list for the resource monitor. For warehouse monitors, a notification is sent to the following users: All account administrators who have enabled resource monitor notifications. Non-administrator users in the notification list for the resource monitor. All account administrators who have enabled resource monitor notifications. Non-administrator users in the notification list for the resource monitor. For account monitors, a notification is sent to the following users: The account administrator with the OWNERSHIP privilege on the resource monitor if they have enabled notifications. All account administrators who have enabled notifications using Snowsight. Note A non-administrator user can\u2019t be added to the notification list for an account monitor. For account monitors, a notification is sent to the following users: The account administrator with the OWNERSHIP privilege on the resource monitor if they have enabled notifications. All account administrators who have enabled notifications using Snowsight. The account administrator with the OWNERSHIP privilege on the resource monitor if they have enabled notifications. All account administrators who have enabled notifications using Snowsight. Note A non-administrator user can\u2019t be added to the notification list for an account monitor. Important Resource monitor notifications can be sent by email or in Snowsight, but are disabled by default. You must set up\nnotifications before they are sent. Users that do not have the ACCOUNTADMIN role can only be sent email notifications. To enable notifications, see Enabling receipt of notifications .",
+  "section_type": "guide",
+  "source_system": "snowflake",
+  "heading_depth": 2,
+  "chunk_position": 0.4318,
+  "url": "https://docs.snowflake.com/en/user-guide/resource-monitors",
+  "url_depth": 3,
+  "has_code_block": false,
+  "has_table": false,
+  "doc_length_tokens": 347,
+  "last_updated": null,
+  "parent_doc_id": "resource-monitors_b5d67d8bad28"
+}

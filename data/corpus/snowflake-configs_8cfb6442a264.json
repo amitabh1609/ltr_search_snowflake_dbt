@@ -1,0 +1,16 @@
+{
+  "doc_id": "snowflake-configs_8cfb6442a264",
+  "title": "Materialize models as Snowflake Semantic Views \u200b",
+  "content": ". STATE as S_STATE , STORE . STORECOUNTRY as S_COUNTRY , STORE . S_STORE_SK as s_store_sk , STORESALES . SS_CDEMO_SK as ss_cdemo_sk , STORESALES . SS_CUSTOMER_SK as ss_customer_sk , STORESALES . SS_ITEM_SK as ss_item_sk , STORESALES . SS_SOLD_DATE_SK as ss_sold_date_sk , STORESALES . SS_STORE_SK as ss_store_sk ) metrics ( STORESALES . TOTALCOST as SUM ( item . cost ) , STORESALES . TOTALSALESPRICE as SUM ( SS_SALES_PRICE ) , STORESALES . TOTALSALESQUANTITY as SUM ( SS_QUANTITY ) WITH SYNONYMS = ( 'total sales quantity' , 'total sales amount' ) )``` ```{{ config ( materialized = 'semantic_view' ) }} tables ( CUSTOMER as {{ SOURCE ( '<SOURCE_NAME>' , 'CUSTOMER' ) }} primary key ( C_CUSTOMER_SK ) , DATE as {{ SOURCE ( '<SOURCE_NAME>' , 'DATE_DIM' ) }} primary key ( D_DATE_SK ) , DEMO as {{ SOURCE ( '<SOURCE_NAME>' , 'CUSTOMER_DEMOGRAPHICS' ) }} primary key ( CD_DEMO_SK ) , ITEM as {{ SOURCE ( '<SOURCE_NAME>' , 'ITEM' ) }} primary key ( I_ITEM_SK ) , STORE as {{ SOURCE ( '<SOURCE_NAME>' , 'STORE' ) }} primary key ( S_STORE_SK ) , STORESALES as {{ SOURCE ( '<SOURCE_NAME>' , 'STORESALES' ) }} primary key ( SS_SOLD_DATE_SK , SS_CDEMO_SK , SS_ITEM_SK , SS_STORE_SK , SS_CUSTOMER_SK ) ) relationships ( SALESTOCUSTOMER as STORESALES ( SS_CUSTOMER_SK ) references CUSTOMER ( C_CUSTOMER_SK ) , SALESTODATE as STORESALES ( SS_SOLD_DATE_SK ) references DATE ( D_DATE_SK ) , SALESTODEMO as STORESALES ( SS_CDEMO_SK ) references DEMO ( CD_DEMO_SK ) , SALESTOITEM as STORESALES ( SS_ITEM_SK ) references ITEM ( I_ITEM_SK ) , SALETOSTORE as STORESALES ( SS_STORE_SK ) references STORE ( S_STORE_SK ) ) facts ( ITEM . COST as i_wholesale_cost , ITEM . PRICE as i_current_price , STORE . TAX_RATE as S_TAX_PERCENTAGE , STORESALES . SALES_QUANTITY as SS_QUANTITY ) dimensions ( CUSTOMER . BIRTHYEAR as C_BIRTH_YEAR , CUSTOMER . COUNTRY as C_BIRTH_COUNTRY , CUSTOMER . C_CUSTOMER_SK as c_customer_sk , DATE . DATE as D_DATE , DATE . D_DATE_SK as d_date_sk , DATE . MONTH as D_MOY , DATE . WEEK as D_WEEK_SEQ , DATE . YEAR as D_YEAR , DEMO . CD_DEMO_SK as cd_demo_sk , DEMO . CREDIT_RATING as CD_CREDIT_RATING , DEMO . MARITAL_STATUS as CD_MARITAL_STATUS , ITEM . BRAND as I_BRAND , ITEM . CATEGORY as I_CATEGORY , ITEM . CLASS as I_CLASS , ITEM . I_ITEM_SK as i_item_sk , STORE . MARKET as S_MARKET_ID , STORE . SQUAREFOOTAGE as S_FLOOR_SPACE , STORE . STATE as S_STATE , STORE . STORECOUNTRY as S_COUNTRY , STORE . S_STORE_SK as s_store_sk , STORESALES . SS_CDEMO_SK as ss_cdemo_sk , STORESALES . SS_CUSTOMER_SK as ss_customer_sk , STORESALES",
+  "section_type": "reference",
+  "source_system": "dbt",
+  "heading_depth": 4,
+  "chunk_position": 0.3333,
+  "url": "https://docs.getdbt.com/reference/resource-configs/snowflake-configs",
+  "url_depth": 3,
+  "has_code_block": true,
+  "has_table": false,
+  "doc_length_tokens": 427,
+  "last_updated": null,
+  "parent_doc_id": "snowflake-configs_630692246a83"
+}

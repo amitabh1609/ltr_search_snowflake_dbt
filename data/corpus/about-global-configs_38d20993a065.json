@@ -1,0 +1,16 @@
+{
+  "doc_id": "about-global-configs_38d20993a065",
+  "title": "Setting flags \u200b",
+  "content": ". Flags that tell dbt where to find project resources (for example, model-paths ) are set in dbt_project.yml , but as a top-level key, outside the flags dictionary; these configs are expected to be fully static and never vary based on the command or execution environment. Opt-in flags: Flags opting in or out of behavior changes can only be defined in dbt_project.yml . These are intended to be set in version control and migrated via pull/merge request. Their values should not diverge indefinitely across invocations, environments, or users. Flags setting file paths: Flags for file paths that are relevant to runtime execution (for example, --log-path or --state ) cannot be set in dbt_project.yml . To override defaults, pass CLI options or set environment variables ( ). Flags that tell dbt where to find project resources (for example, model-paths ) are set in dbt_project.yml , but as a top-level key, outside the flags dictionary; these configs are expected to be fully static and never vary based on the command or execution environment. ```--log-path``` ```--state``` ```dbt_project.yml``` ```model-paths``` ```dbt_project.yml``` ```flags``` Opt-in flags: Flags opting in or out of behavior changes can only be defined in dbt_project.yml . These are intended to be set in version control and migrated via pull/merge request. Their values should not diverge indefinitely across invocations, environments, or users. ```dbt_project.yml```",
+  "section_type": "reference",
+  "source_system": "dbt",
+  "heading_depth": 3,
+  "chunk_position": 0.3571,
+  "url": "https://docs.getdbt.com/reference/global-configs/about-global-configs",
+  "url_depth": 3,
+  "has_code_block": true,
+  "has_table": false,
+  "doc_length_tokens": 220,
+  "last_updated": null,
+  "parent_doc_id": "about-global-configs_4bd14ce9ede5"
+}
